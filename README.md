@@ -46,7 +46,9 @@
 
 ## 📌 1. Project Overview, Problem Statement & Objectives (نظرة عامة، المشكلة، والأهداف)
 
-$$\text{Requirements Analysis} \rightarrow \text{Design \& UML Modeling} \rightarrow \text{Implementation} \rightarrow \text{Testing} \rightarrow \text{Maintenance (OTA)}$$
+<div align="center">
+  <b>Requirements Analysis ➔ Design & UML Modeling ➔ Implementation ➔ Testing ➔ Maintenance (OTA)</b>
+</div>
 
 ### 1.1 Problem Statement (مشكلة البحث والنظام)
 *Conventional residential properties rely heavily on passive, disconnected, or manual safety measures, exposing families to life-threatening emergencies, severe property loss, and constant psychological anxiety when homes are unattended:*
