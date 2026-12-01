@@ -1,257 +1,260 @@
 <div align="center">
-    <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/e1810486-6cd7-4904-bc38-cc7987c7da7a" />
   <img width="822" height="711" alt="Safety Home System" src="https://github.com/user-attachments/assets/fcb4402e-3c98-46aa-9a4a-b676980ef016" />
 </div>
 
-# 🏠 Safety Home System | Software Engineering & Architecture Documentation
+# 🏠 Safety Home System (SafeHome) | Software Engineering & Architecture Documentation
 
-[![Platform](https://img.shields.io/badge/Hardware-ESP32%20%7C%20Sensors%20%7C%20Relays-blue)](#)
-[![IoT](https://img.shields.io/badge/IoT%20Platform-Blynk%20Cloud-00C7B7)](#)
-[![Language](https://img.shields.io/badge/Firmware-Arduino%20C%2B%2B-00599C)](#)
-[![UML](https://img.shields.io/badge/Modeling-UML%202.5%20%7C%20Draw.io%20%7C%20EdrawMax-purple)](#)
+[![Platform](https://img.shields.io/badge/Architecture-IoT%20Edge%20Hub%20%7C%20MQTT%20%7C%20Web%20%26%20Mobile-blue)](#)
+[![Security](https://img.shields.io/badge/Security-RBAC%20%7C%202FA%20%7C%20TLS%201.3%20%26%20AES--256-00C7B7)](#)
+[![UML](https://img.shields.io/badge/UML%202.5-12%20Use%20Cases%20%7C%207%20Activity%20Diagrams-purple)](#)
+[![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
 
-> **EN:** **Safety Home** is a safety-critical IoT and Embedded Software System designed for homes and facilities to provide early detection and automated fail-safe response against combustible gas leaks, smoke, sudden temperature spikes, and direct flames.  
-> **AR:** **Safety Home** هو نظام ذكي وحرج للسلامة (Safety-Critical System) يعتمد على إنترنت الأشياء (IoT) والأنظمة المدمجة لحماية المنازل والمنشآت عبر الكشف المبكر والاستجابة التلقائية الفورية ضد تسريبات الغاز، الدخان، الارتفاع المفاجئ في الحرارة، والحرائق المباشرة.
+> **EN:** **Safety Home (SafeHome)** is an integrated, IoT-enabled web and mobile platform designed to transform traditional residences into proactive, intelligent, and secure living environments. The system continuously monitors critical environmental and physical parameters—including **smoke, fire, rapid heat spikes, toxic/flammable gas leaks (LPG/CO), water flooding, and unauthorized intrusions**—executing automated local countermeasures in under $500\text{ ms}$ while dispatching multi-channel alerts within $2\text{ s}$. Access is strictly governed by **Role-Based Access Control (RBAC)** and **Two-Factor Authentication (2FA)**, with **TLS 1.3 / AES-256** end-to-end encryption and immutable audit logging, targeting a **$90\%$ reduction in emergency response latency**.  
+> **AR:** **Safety Home (SafeHome)** هو منصة متكاملة لإنترنت الأشياء (ويب وموبايل) تهدف إلى تحويل المنازل التقليدية إلى بيئات ذكية وآمنة واستباقية. يراقب النظام باستمرار المؤشرات البيئية والأمنية الحرجة—بما في ذلك **الدخان، الحرائق، ارتفاع الحرارة المفاجئ، تسريبات الغازات السامة والقابلة للاشتعال (LPG/CO)، تسرب المياه، ومحاولات التسلل غير المصرح بها**—وينفذ إجراءات حماية محلية آلية في أقل من $500\text{ ms}$ مع إرسال تنبيهات متعددة القنوات خلال ثانيتين ($2\text{ s}$)، وذلك تحت حماية **التحكم في الصلاحيات حسب الدور (RBAC)** و**المصادقة الثنائية (2FA)** وتشفير **TLS 1.3 / AES-256** وسجل تدقيق غير قابل للتعديل، بهدف **تقليل زمن الاستجابة للطوارئ بنسبة $90\%$**.
 
 🎓 **Academic Supervision (الإشراف الأكاديمي):**
 - **Course Instructor (أستاذ المادة):** **Dr. Ahmed Yousry (د. أحمد يسري)**
-- **Teaching Assistant (المعيدة المشرفة):** **Eng. Sohaila Amr (م. سهيلة عمرو)**
+- **Teaching Assistant (المعيدة المشرفة):** **Eng. Sohila Amr (م. سهيلة عمرو)**
 - **Institution (الكلية):** Faculty of Computers and Artificial Intelligence — Benha University (BFCAI) • *Third Year (Artificial Intelligence Department)*
 
+📌 **Current Deliverable Milestone (التسليم الحالي — Team #5):**
+- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, and **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**.
+- 🔄 **Next Sprint (Upcoming):** UML Class Diagram (Section 4) & UML Sequence Diagrams (Section 5).
+
 🔗 **Quick Project Links (روابط المشروع السريعة):**
+- 💻 **Documentation Repository (مستودع التوثيق الهندسي):** [Safety-Home-System-Software-Engineering-Architecture-Documentation](https://github.com/Mohamed-Tamer-Ai/Safety-Home-System-Software-Engineering-Architecture-Documentation)
 - 🎥 **Project Documentation Demo Video (فيديو شرح وتوثيق المشروع):** [Watch Demo Walkthrough on Google Drive](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 - 🌐 **Live Product Landing Page (صفحة الويب التعريفية):** [Safety Home Web Portal](https://github.com/mooaz-ebrahiem/safety_home)
 - 📸 **Official Instagram Page (صفحة إنستجرام الرسمية):** [@safety.home.eg](https://www.instagram.com/safety.home.eg/)
-- 💻 **Documentation Repository (مستودع التوثيق الهندسي):** [Software-Engineering-Architecture-Documentation](https://github.com/Mohamed-Tamer-Ai/Software-Engineering-Architecture-Documentation)
 
 ---
 
 ## 📑 Table of Contents (فهرس المحتويات)
-1. [Project Overview (نظرة عامة على المشروع)](#-1-project-overview-نظرة-عامة-على-المشروع)
-2. [Key System Features (المميزات الرئيسية)](#-2-key-system-features-المميزات-الرئيسية)
-3. [Hardware & Software Architecture (البنية المعمارية)](#-3-hardware--software-architecture-البنية-المعمارية)
-4. [System Lifecycle & Emergency Workflow (سيناريو التشغيل)](#-4-system-lifecycle--emergency-workflow-سيناريو-التشغيل)
-5. [Requirements Engineering (هندسة المتطلبات)](#-5-requirements-engineering-هندسة-المتطلبات)
-6. [UML System Modeling & Scenarios (النمذجة الهندسية وفق سكاشن المادة)](#-6-uml-system-modeling--scenarios-النمذجة-الهندسية-وفق-سكاشن-المادة)
-7. [Software Engineering Artifacts (هيكل المستودع)](#-7-software-engineering-artifacts-هيكل-المستودع)
+1. [Project Overview, Problem Statement & Objectives (نظرة عامة، المشكلة، والأهداف)](#-1-project-overview-problem-statement--objectives-نظرة-عامة-المشكلة-والأهداف)
+2. [System Users & Stakeholders — RBAC (مستخدمو النظام وصلاحياتهم)](#-2-system-users--stakeholders--rbac-مستخدمو-النظام-وصلاحياتهم)
+3. [System Architecture & Technology Stack (البنية المعمارية والتقنيات)](#-3-system-architecture--technology-stack-البنية-المعمارية-والتقنيات)
+4. [Requirements Engineering — 10 FRs & 7 NFRs (هندسة المتطلبات)](#-4-requirements-engineering--10-frs--7-nfrs-هندسة-المتطلبات)
+5. [UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)](#-5-uml-use-case-model--12-detailed-scenarios-مخطط-وجداول-حالات-الاستخدام)
+6. [UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)](#-6-uml-activity-diagrams-suite--7-verified-workflows-مخططات-الأنشطة-السبعة)
+7. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-7-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
 8. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-8-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
 9. [Project Team — Team #5 (أعضاء الفريق)](#-9-project-team--team-5-أعضاء-الفريق)
 
 ---
 
-## 📌 1. Project Overview (نظرة عامة على المشروع)
+## 📌 1. Project Overview, Problem Statement & Objectives (نظرة عامة، المشكلة، والأهداف)
 
-$$\text{Requirements Analysis} \rightarrow \text{Design} \rightarrow \text{Implementation} \rightarrow \text{Testing} \rightarrow \text{Maintenance}$$
+$$\text{Requirements Analysis} \rightarrow \text{Design \& UML Modeling} \rightarrow \text{Implementation} \rightarrow \text{Testing} \rightarrow \text{Maintenance (OTA)}$$
 
-| Aspect (الجانب) | English Specification | الشرح والتوصيف بالعربية |
+### 1.1 Problem Statement (مشكلة البحث والنظام)
+*Conventional residential properties rely heavily on passive, disconnected, or manual safety measures, exposing families to life-threatening emergencies, severe property loss, and constant psychological anxiety when homes are unattended:*
+
+| # | Key Problem (المشكلة) | English Analysis | التحليل بالعربية |
+| :-: | :--- | :--- | :--- |
+| **1** | **Delayed Hazard Detection**<br/>*(تأخر اكتشاف المخاطر)* | Fires, gas leaks, and electrical short circuits often go unnoticed until they escalate into catastrophic damage, especially while residents are asleep or away. | غالباً لا يتم ملاحظة الحرائق وتسريبات الغاز والماس الكهربائي إلا بعد تفاقمها لخسائر كارثية، خاصة أثناء النوم أو غياب أهل المنزل. |
+| **2** | **Lack of Automated Mitigation**<br/>*(غياب التدخل الوقائي الآلي)* | Traditional alarms only make local noise; they do not execute automated actions (such as cutting off gas or electricity) to stop hazards at their source. | تقتصر أجهزة الإنذار التقليدية على إصدار صوت محلي فقط دون اتخاذ إجراءات تلقائية (مثل غلق الغاز أو فصل الكهرباء) لإيقاف الخطر من مصدره. |
+| **3** | **Vulnerability to Intrusions**<br/>*(الضعف أمام محاولات التسلل)* | Standard locks and non-connected cameras cannot actively alert homeowners in real time or log unauthorized access attempts remotely. | لا تستطيع الأقفال التقليدية والكاميرات غير المتصلة تنبيه صاحب المنزل لحظياً أو تسجيل محاولات الدخول غير المصرح بها عن بُعد. |
+| **4** | **Fragmented Monitoring**<br/>*(تشتت المراقبة والتحكم)* | Using standalone devices (separate camera app, smart lock app, and basic smoke detector) creates fragmented control with no centralized dashboard. | الاعتماد على أجهزة منفصلة (تطبيق للكاميرا، وتطبيق للقفل، وحساس دخان منفصل) يؤدي إلى تشتت التحكم لغياب لوحة تحكم موحدة. |
+| **5** | **Absence of Historical Data & Analytics**<br/>*(غياب السجلات التاريخية والتحليلات)* | Traditional setups provide no logs of past anomalies, sensor health, or security breaches, making insurance claims and safety audits difficult. | لا توفر الأنظمة التقليدية سجلات للحوادث السابقة أو حالة الحساسات أو الاختراقات الأمنية، مما يصعّب عمليات التدقيق الأمني ومطالبات التأمين. |
+
+### 1.2 Project Objectives (أهداف المشروع)
+- **General Objective (الهدف العام):** Design, develop, and deploy a reliable, secure, and user-friendly Smart Safety Home System integrating environmental hazard detection, intrusion prevention, automated emergency mitigation, and remote real-time monitoring into a single unified platform.
+
+| # | Specific Objective (الهدف التفصيلي) | English Specification | التوصيف بالعربية |
+| :-: | :--- | :--- | :--- |
+| **1** | **🔥 Early Multi-Hazard Detection**<br/>*(الرصد المبكر متعدد المخاطر)* | Continuously monitor indoor environments for smoke, rapid temperature spikes, flammable/toxic gases (`LPG/CO`), and water leaks with high accuracy. | المراقبة المستمرة للبيئة الداخلية لرصد الدخان، الارتفاع المفاجئ في الحرارة، الغازات السامة والقابلة للاشتعال (`LPG/CO`)، وتسربات المياه بدقة عالية. |
+| **2** | **⚡ Automated Emergency Response**<br/>*(الاستجابة الآلية الفورية)* | Program hardware-level countermeasures (activating sirens, closing solenoid gas valves, cutting non-essential power, activating sprinklers, unlocking emergency exits) within milliseconds. | برمجة استجابات هاردوير فورية (تشغيل السرينة، غلق محبس الغاز، فصل الكهرباء غير الأساسية، تشغيل الرشاشات، وفتح مخارج الطوارئ) في أجزاء من الثانية. |
+| **3** | **📲 Real-Time Multi-Channel Alerting**<br/>*(التنبيه اللحظي متعدد القنوات)* | Deliver instant push notifications, SMS alerts, email warnings, and automated distress calls to homeowners and emergency contacts/responders. | إرسال إشعارات فورية (`Push`)، رسائل نصية (`SMS`)، بريد إلكتروني، وإشارات استغاثة آلية لأصحاب المنزل وجهات الطوارئ. |
+| **4** | **📱 Centralized Remote Control & Surveillance**<br/>*(التحكم المركزي والمراقبة الحية)* | Enable residents to arm/disarm security zones, lock/unlock smart doors, manage guest PINs, and view live camera feeds via a unified mobile/web dashboard. | تمكين السكان من تفعيل/إلغاء أنماط الحماية، التحكم في الأقفال الذكية، ومشاهدة البث المباشر للكاميرات من أي مكان عبر لوحة تحكم موحدة. |
+| **5** | **🧾 Comprehensive Audit & Event Logging**<br/>*(سجل التدقيق والأحداث الشامل)* | Maintain a searchable, immutable, time-stamped database of all sensor readings, alerts, diagnostics, and user access logs. | الاحتفاظ بقاعدة بيانات قابلة للبحث ومختومة بالوقت وغير قابلة للتعديل لجميع قراءات الحساسات والتنبيهات وسجلات الدخول للتدقيق الأمني. |
+| **6** | **🔋 High Availability & Fail-Safe Operation**<br/>*(الإتاحة العالية والتشغيل الآمن)* | Ensure uninterrupted operation during power outages or internet drops using local edge processing and seamless backup battery power. | ضمان استمرار عمل النظام دون انقطاع أثناء انقطاع الكهرباء أو الإنترنت بالاعتماد على المعالجة المحلية (`Edge Hub`) والبطارية الاحتياطية. |
+
+---
+
+## 👥 2. System Users & Stakeholders — RBAC (مستخدمو النظام وصلاحياتهم)
+
+The platform enforces **Role-Based Access Control (RBAC)** across **four distinct user roles** with tailored responsibilities and permissions:
+
+| Role (الدور) | Responsibilities & Permissions (EN) | المسؤوليات والصلاحيات بالعربية |
 | :--- | :--- | :--- |
-| **🎯 Engineering Philosophy**<br/>*(الفلسفة الهندسية)* | When embedded software directly controls physical hardware in a **Smart Home**, any defect can impact human safety, cost, and trust. Therefore, **Safety Home** is engineered using a **systematic, disciplined, and quantifiable** Software Engineering approach across all stages of the **SDLC**. | عندما يتحكم السوفتوير المدمج مباشرة في الهاردوير داخل المنازل الذكية، فإن أي خطأ قد يؤثر على سلامة الأرواح والتكلفة والثقة؛ لذلك تم بناء وتوثيق نظام **Safety Home** باتباع منهجية هندسة برمجيات منظمة ومنضبطة وقابلة للقياس خلال جميع مراحل دورة حياة النظام. |
-| **⚙️ Core Operation**<br/>*(آلية العمل الأساسية)* | **Safety Home** continuously monitors indoor environmental conditions in real time. Upon detecting a hazard (gas leak, smoke, rapid thermal spike, or flame), it executes an immediate local fail-safe protocol—cutting off the gas valve and isolating kitchen outlets while **keeping primary room lighting active** for safe evacuation—and alerts the homeowner via the **Blynk IoT App** with one-click emergency calling. | يراقب النظام بيئة المنزل لحظياً؛ وعند رصد أي خطر (تسريب غاز، دخان، ارتفاع مفاجئ بالحرارة، أو لهب)، ينفذ النظام بروتوكول أمان محلي فوري يشمل إغلاق محبس الغاز وفصل كهرباء المطبخ لمنع الشرر مع **الإبقاء على الإضاءة الأساسية شغالة** للإخلاء الآمن، وإرسال إشعار فوري لتطبيق **Blynk** مع زر اتصال سريع بالطوارئ. |
+| **👑 1. Homeowner**<br/>*(Primary Administrator)* | **Responsibilities:** Full control over the system; configures sensor thresholds, adds/removes family & guest accounts, sets emergency contacts, arms/disarms modes, controls smart actuators (locks, valves), and reviews full event logs.<br/>**Permissions:** Full Read, Write, Configure, and Override access across all rooms and devices. | **المسؤوليات:** التحكم الكامل في النظام؛ ضبط عتبات الحساسات، إدارة حسابات العائلة والضيوف، تحديد جهات الطوارئ، التحكم في الأقفال والمحابس، ومراجعة السجلات.<br/>**الصلاحيات:** صلاحيات كاملة للقراءة والتعديل والإعداد والتحكم اليدوي عبر جميع الغرف والأجهزة. |
+| **🏠 2. Family Member**<br/>*(Standard Resident)* | **Responsibilities:** Monitors daily home safety status, arms/disarms security modes (`Disarmed`, `Home`, `Away`, `Night`), locks/unlocks smart doors, verifies live video, and receives real-time emergency alerts.<br/>**Permissions:** Read status and operational control of daily devices; restricted from altering system configurations, deleting logs, or managing users. | **المسؤوليات:** متابعة حالة أمان المنزل يومياً، التبديل بين أنماط الحماية، فتح وغلق الأبواب الذكية، واستلام تنبيهات الطوارئ الفورية.<br/>**الصلاحيات:** قراءة الحالة والتحكم التشغيلي اليومي؛ ممنوع من تعديل إعدادات النظام أو حذف السجلات أو إدارة المستخدمين. |
+| **🔑 3. Guest / Temporary User**<br/>*(Housekeeper, Technician)* | **Responsibilities:** Enters the house during authorized time windows using temporary PIN codes or digital keys on the smart door keypad.<br/>**Permissions:** Time-bound, restricted access to specific entry doors only; no access to cameras, sensor settings, or logs. | **المسؤوليات:** الدخول إلى المنزل خلال فترات زمنية مصرح بها فقط باستخدام رمز PIN مؤقت عبر لوحة الباب الذكي.<br/>**الصلاحيات:** وصول مقيد بالوقت لباب الدخول المحدد فقط؛ بدون أي صلاحية للكاميرات أو الإعدادات أو السجلات. |
+| **🚒 4. Emergency Responder / System Admin**<br/>*(External / Technical Role)* | **Responsibilities:** Responders (Fire Dept., Ambulance, Security) receive automated distress signals with exact location and hazard type; Technical Admin monitors system health, diagnostics, and OTA firmware updates.<br/>**Permissions:** View-only access to critical emergency telemetry and diagnostic health reports (no access to private indoor cameras unless authorized by an active emergency trigger). | **المسؤوليات:** تستقبل جهات الطوارئ إشارات استغاثة آلية بالموقع الدقيق ونوع الخطر؛ ويراقب المسؤول التقني صحة النظام وتحديثات الـ Firmware.<br/>**الصلاحيات:** صلاحية عرض فقط للبيانات الحرجة وقت الطوارئ وتقارير الصيانة (دون الوصول للكاميرات الخاصة إلا عند تفعيل حالة طوارئ). |
 
 ---
 
-## ✨ 2. Key System Features (المميزات الرئيسية)
+## 🏗️ 3. System Architecture & Technology Stack (البنية المعمارية والتقنيات)
 
-| Feature Category (الفئة) | Feature & Sub-System | English Description | الوصف الهندسي بالعربية |
-| :---: | :--- | :--- | :--- |
-| **🔥 Multi-Hazard Detection**<br/>*(الرصد المبكر المتعدد)* | **Gas & Smoke Monitoring** | Continuous sensing of LPG, methane, natural gas, and smoke using `MQ-2 / MQ-5` sensors. | قياس مستمر لنسب الغازات القابلة للاشتعال (البوتاجاز، الميثان، الغاز الطبيعي) والدخان الناتج عن بداية الحرائق. |
-| **🔥 Multi-Hazard Detection**<br/>*(الرصد المبكر المتعدد)* | **Direct Flame Detection** | Instant optical detection of fire outbreaks via an `IR Flame Sensor`. | استشعار بصري لحظي لألسنة اللهب والنيران المباشرة بمجرد ظهورها. |
-| **🔥 Multi-Hazard Detection**<br/>*(الرصد المبكر المتعدد)* | **Thermal Spike Detection** | Monitoring rapid, abnormal increases in ambient temperature (via `DHT11 / DHT22`) before fire spreads. | رصد أي ارتفاع سريع وغير طبيعي في درجة حرارة الغرفة لإطلاق إنذار مبكر حتى قبل انتشار النيران. |
-| **⚡ Smart Power & Gas Control**<br/>*(الفصل الذكي والآمن)* | **Kitchen Spark Isolation** | Automatically disconnects kitchen appliances and power sockets via relays during a gas leak to eliminate sparks. | فصل فيش وأجهزة المطبخ الكهربائية تلقائياً عند رصد تسريب غاز لمنع حدوث أي شرارة كهربائية (Spark). |
-| **⚡ Smart Power & Gas Control**<br/>*(الفصل الذكي والآمن)* | **Evacuation Lighting Exception** | Intentionally keeps the main room lighting circuit powered so residents can see and evacuate safely. | **استثناء الإضاءة:** يترك النظام خط الإضاءة الأساسي يعمل لتوفير الرؤية اللازمة للأفراد للتحرك والخروج بأمان. |
-| **⚡ Smart Power & Gas Control**<br/>*(الفصل الذكي والآمن)* | **Automated Gas Shut-Off** | Automatically closes the mechanical gas solenoid valve via relay control. | إغلاق محبس الغاز الميكانيكي الآلي فوراً لمنع تفاقم التسريب أو الاشتعال. |
-| **🔊 Local Alerting**<br/>*(الإنذار المحلي المزدوج)* | **Audio-Visual Warning** | Activates a high-decibel **Buzzer** and visual **LED** indicators immediately on-site. | إطلاق صافرة إنذار قوية (Buzzer) وإضاءة مؤشرات (LED) لتنبيه المتواجدين داخل المنزل فوراً. |
-| **📱 IoT & Emergency App**<br/>*(تطبيق الموبايل والطوارئ)* | **Live Telemetry & Push Alerts** | Real-time sensor monitoring on the user's smartphone via **Blynk IoT** with instant Push Notifications. | متابعة قراءات الحساسات "لايف" عبر تطبيق الموبايل مع إرسال إشعارات تحذيرية عاجلة عند تخطي حد الأمان. |
-| **📱 IoT & Emergency App**<br/>*(تطبيق الموبايل والطوارئ)* | **Remote Manual Override** | Remote control switch to manually shut off valves or reset the system after hazard clearance. | زر تحكم يدوي عن بُعد لفتح أو غلق المحبس وإعادة ضبط النظام بعد التأكد من زوال الخطر. |
-| **📱 IoT & Emergency App**<br/>*(تطبيق الموبايل والطوارئ)* | **One-Click Emergency Call** | Direct in-app shortcut to call Civil Defense (Fire Department / Ambulance) with a single tap. | خيار مخصص داخل التطبيق يتيح الاتصال المباشر بالمطافي أو الإسعاف أو الطوارئ بضغطة واحدة. |
-
----
-
-## 🏗️ 3. Hardware & Software Architecture (البنية المعمارية)
-
-Following the standard **Safety-Critical Embedded Architecture** ($\text{Sensor} \rightarrow \text{Controller} \rightarrow \text{Actuator / Alarm / Display}$):
+Following a **Safety-Critical Edge-Cloud Architecture** (`Sensors ➔ Edge Central Hub ➔ Local Actuators & Cloud/RBAC Services`), ensuring local mitigation executes in $< 500\text{ ms}$ even offline:
 
 ```mermaid
 flowchart LR
-    subgraph Sensors ["1. Environmental Sensors"]
-        S1["MQ-2/MQ-5<br/>Gas & Smoke Sensor"]
-        S2["IR Flame Sensor<br/>Direct Fire Detection"]
-        S3["DHT11/DHT22<br/>Temperature Spike Sensor"]
+    subgraph Sensors ["1. IoT Sensors & Cameras (MQTT)"]
+        S1["Environmental Sensors<br/>Smoke, Heat, LPG/CO Gas & Water Leak"]
+        S2["Perimeter & Security Sensors<br/>Door/Window Contacts & PIR Motion"]
+        S3["Zone IP Cameras<br/>Encrypted Live Stream & Snapshots"]
     end
 
-    subgraph Controller ["2. Central Controller"]
-        MCU["ESP32 Microcontroller<br/>(Decision Logic & Wi-Fi)"]
+    subgraph EdgeHub ["2. Edge Central IoT Hub (<500ms | Backup Battery)"]
+        HUB["Central IoT Hub & Access Controller<br/>Multi-Sensor Cross-Verification (<1% False Alarm)<br/>TLS 1.3 / AES-256 & Diagnostic Scheduler"]
     end
 
-    subgraph Actuators ["3. Local Actuators & Alarms"]
-        A1["Relay 1: Gas Solenoid Valve<br/>(Auto Shut-off)"]
-        A2["Relay 2: Kitchen Power Cutoff<br/>(Keeps Main Lighting ON)"]
-        A3["High-Decibel Buzzer & LEDs<br/>(Local Audio-Visual Alarm)"]
+    subgraph Actuators ["3. Local Countermeasures & Access"]
+        A1["Main Gas Solenoid Valve &<br/>Non-Essential Power Cutoff"]
+        A2["Fire Sprinklers, Sirens &<br/>Auto-Unlock Emergency Exits"]
+        A3["Smart Door Locks &<br/>Time-Bound Guest Keypad"]
     end
 
-    subgraph CloudUI ["4. IoT Cloud & Mobile Display"]
-        Blynk["Blynk IoT Cloud Server"]
-        App["Blynk Mobile App<br/>(Live Telemetry, Push Alerts,<br/>Manual Override & 1-Click Emergency)"]
+    subgraph Cloud ["4. Cloud Platform, RBAC & Multi-Channel Alerts"]
+        AUTH["Auth, 2FA & RBAC Server<br/>+ Immutable Audit & Diagnostics DB"]
+        UI["SafeHome Web & Mobile Dashboard<br/>(English & Arabic RTL | OTA Updates)"]
+        ALERT["Multi-Channel Alerting (<2s)<br/>Push, SMS, Email & Emergency Responder Dispatch"]
     end
 
-    S1 --> MCU
-    S2 --> MCU
-    S3 --> MCU
-    MCU --> A1
-    MCU --> A2
-    MCU --> A3
-    MCU <-->|"Wi-Fi / Encrypted Token"| Blynk
-    Blynk <--> App
+    S1 -->|"telemetry: SensorData"| HUB
+    S2 --> HUB
+    S3 --> HUB
+    HUB --> A1
+    HUB --> A2
+    HUB <--> A3
+    HUB <-->|"MQTT over TLS 1.3 / AES-256"| AUTH
+    AUTH <--> UI
+    HUB -->|"Distress & Alerts"| ALERT
 ```
 
-### 🔧 3.1 Hardware Components (المكونات الهاردوير)
+### 💻 Architecture & Technology Highlights (أبرز التقنيات والمكونات)
 
-| # | Component (المكون) | Technical Specification (EN) | الوظيفة والتوصيف الهندسي (AR) |
-| :-: | :--- | :--- | :--- |
-| **1** | **Microcontroller (`ESP32`)** | Central processing board with built-in Wi-Fi & Bluetooth for sensor acquisition, local decision-making, and cloud communication. | لوحة المعالجة المركزية المزودة بـ Wi-Fi و Bluetooth لتجميع قراءات الحساسات، اتخاذ قرار الفصل اللحظي، والاتصال بالسحابة. |
-| **2** | **Gas & Smoke Sensor (`MQ-2 / MQ-5`)** | Electrochemical sensor for detecting LPG, methane, natural gas, and smoke concentration. | حساس غاز ودخان للكشف المبكر عن تسريبات غاز البوتاجاز، الغاز الطبيعي، الميثان، والدخان. |
-| **3** | **Flame Sensor (`IR Flame`)** | Infrared optical sensor for instant detection of direct fire and flame wavelengths. | حساس لهب بالأشعة تحت الحمراء لاستشعار بدايات النيران واللهب المباشر لحظياً. |
-| **4** | **Temperature Sensor (`DHT11 / DHT22`)** | Digital temperature sensor for monitoring ambient thermal spikes before fire spreads. | حساس حرارة رقمي لرصد درجة حرارة المكان واكتشاف أي ارتفاع مفاجئ وغير طبيعي. |
-| **5** | **Relay Module 1 (`Gas Valve Relay`)** | Electromechanical switch controlling the automated gas solenoid valve. | وحدة فصل وتوصيل (Relay) للتحكم في إغلاق صمام/محبس الغاز الآلي فور رصد الخطر. |
-| **6** | **Relay Module 2 (`Smart Power Relay`)** | Isolates kitchen power sockets to prevent sparks while preserving the primary room lighting circuit. | وحدة فصل ذكية تقطع التغذية الكهربائية عن أجهزة وفيش المطبخ منعاً للشرر، مع الإبقاء على خط الإضاءة الأساسي شغالاً. |
-| **7** | **Local Alarm (`Buzzer & LEDs`)** | High-decibel piezoelectric buzzer and status LEDs for immediate on-site audio-visual warning. | صافرة إنذار صوتية عالية ومؤشرات إضاءة ليد للتنبيه السمعي والبصري الفوري داخل المكان. |
-| **8** | **Power Supply** | Regulated fail-safe power supply unit to operate the controller, sensors, and relays safely. | مصدر طاقة منظم وآمن لتشغيل لوحة التحكم والحساسات والـ Relays باستقرار تام. |
-
-### 💻 3.2 Software & Modeling Stack (البرمجيات والمنصات)
-
-| Layer (الطبقة) | Technology / Tool | English Description | الشرح والتوصيف بالعربية |
+| Layer (الطبقة) | Technologies & Standards | English Description | الوصف الهندسي بالعربية |
 | :--- | :--- | :--- | :--- |
-| **Embedded Firmware** | `C++ (Arduino IDE)` | Firmware programmed on the `ESP32` to poll sensors, evaluate thresholds, and trigger relays. | الكود البرمجي المدمج على لوحة `ESP32` لقراءة الحساسات، مقارنة القراءات بحد الأمان، وتشغيل وحدات الفصل والإنذار. |
-| **IoT Cloud & Mobile UI** | `Blynk Cloud & App` | Cloud server and mobile interface for live telemetry, push alerts, manual override, and emergency calls. | منصة وسحابة إنترنت الأشياء لعرض القراءات الحية على الهاتف، إرسال الإشعارات، التحكم اليدوي، والاتصال السريع بالطوارئ. |
-| **Web Presence** | `HTML / CSS / JS (GitHub Pages)` | Product landing page hosted at `mooaz-ebrahiem/safety_home` showcasing system features and workflow. | موقع تعريفي وتسويقي للمشروع مرفوع على GitHub Pages لعرض فكرة المنتج ومميزاته وطريقة عمله للمستخدمين. |
-| **UML & Design Tools** | `Draw.io` & `EdrawMax UML` | Standardized visual modeling tools used to construct structural and behavioral UML 2.5 diagrams. | الأدوات الهندسية المعتمدة في السكاشن لبناء مخططات لغة النمذجة الموحدة (UML) الهيكلية والسلوكية. |
+| **Edge Processing & IoT** | `Central IoT Hub`, `MQTT`, `Backup Battery` | Modular IoT protocol supporting up to $50$ additional sensors with local edge processing ($< 500\text{ ms}$) and seamless battery fail-safe. | بروتوكول `MQTT` معياري يدعم ربط حتى $50$ حساساً إضافياً، مع معالجة محلية فورية ($< 500\text{ ms}$) وبطارية احتياطية عند انقطاع الكهرباء أو الإنترنت. |
+| **Security & Access** | `RBAC`, `2FA`, `TLS 1.3`, `AES-256`, `Hashed Passwords` | End-to-end encrypted communication across IoT nodes, hub, and cloud, protected by 2FA login and role-based permissions. | تشفير شامل للبيانات بين الحساسات والسحابة باستخدام `TLS 1.3` و`AES-256`، مع مصادقة ثنائية (`2FA`) وصلاحيات دقيقة حسب الدور (`RBAC`). |
+| **Multi-Sensor Detection** | `Smoke`, `Heat`, `LPG/CO Gas`, `Water`, `PIR`, `Magnetic Contacts`, `IP Cameras` | Cross-verification algorithms combining multiple sensors (e.g., smoke + heat) to keep the false-alarm rate below $1\%$. | خوارزميات تحقق متقاطع بين عدة حساسات وتصفية للضوضاء لخفض نسبة الإنذارات الكاذبة لأقل من $1\%$. |
+| **Automated Mitigation** | `Gas Solenoid Valve`, `Power Relays`, `Sprinklers`, `Smart Locks`, `Sirens` | Immediate local isolation of gas/non-essential power (preserving safe evacuation), sprinkler activation, and emergency exit unlocking. | إغلاق محبس الغاز وفصل الدوائر غير الأساسية تلقائياً، وتشغيل الرشاشات والسرينة، وفتح أبواب الطوارئ الذكية فوراً. |
+| **User Interface & Maintenance** | `Web & Mobile App (EN / AR RTL)`, `OTA Firmware Updates` | Clean dashboard with Green/Amber/Red status indicators, bilingual EN/AR RTL layout, and remote Over-The-Air (OTA) updates. | لوحة تحكم ويب وموبايل بدعم كامل للغتين العربية (RTL) والإنجليزية ومؤشرات حالة لونية، مع دعم التحديثات الهوائية (`OTA`) عن بُعد. |
 
 ---
 
-## 🔄 4. System Lifecycle & Emergency Workflow (سيناريو التشغيل)
+## 📋 4. Requirements Engineering — 10 FRs & 7 NFRs (هندسة المتطلبات)
 
-| Phase (المرحلة) | System State (حالة النظام) | English Workflow Description | سيناريو عمل النظام بالعربية |
-| :-: | :--- | :--- | :--- |
-| **1** | **🟢 Normal State**<br/>*(حالة الاستعداد)* | The system monitors all sensors continuously in the background and streams normal live telemetry to the Blynk mobile dashboard. | يعمل النظام بهدوء واستمرار في مراقبة الأجواء، وتظهر قراءات الحساسات الطبيعية لحظياً على تطبيق Blynk. |
-| **2** | **🟡 Detection State**<br/>*(حالة رصد الخطر)* | A sensor detects gas concentration, smoke, direct flame, or a sudden temperature spike exceeding safe thresholds and signals the `ESP32`. | يكتشف أحد الحساسات تسريب غاز، دخان، لهب مباشر، أو ارتفاع مفاجئ في الحرارة يتجاوز الحد الآمن، فيرسل إشارة فورية لمعالج `ESP32`. |
-| **3** | **🔴 Automated Action State**<br/>*(الاستجابة الفورية الآلية)* | • Triggers the local `Buzzer` and warning `LEDs`.<br/>• Cuts off kitchen power outlets via `Relay 2` while **keeping primary lighting ON**.<br/>• Closes the main gas valve automatically via `Relay 1`.<br/>• Dispatches an urgent Push Notification via Wi-Fi to the `Blynk App`. | • يطلق الـ `Buzzer` صوت إنذار قوي وتضيء لمبات التحذير.<br/>• يفصل `Relay 2` فيش وأجهزة المطبخ فوراً منعاً لأي شرارة مع **الإبقاء على الإضاءة شغالة**.<br/>• يغلق `Relay 1` محبس الغاز الآلي تلقائياً.<br/>• يرسل `ESP32` إشعار طوارئ عاجل للهاتف عبر الـ Wi-Fi. |
-| **4** | **🔵 Resolution & Escalation**<br/>*(التحكم والحل وطلب الطوارئ)* | The homeowner reviews live readings on the mobile app, can press the **One-Click Emergency Call** button to contact the Fire Department/Ambulance, or perform a **Manual Override** once the hazard is resolved. | يتابع المستخدم الوضع من التطبيق، ويمكنه الضغط على **زر الاتصال المباشر بالمطافي/الطوارئ** إذا استدعى الأمر، أو إعادة ضبط النظام يدوياً بعد زوال الخطر. |
+### 4.1 Functional Requirements (المتطلبات الوظيفية — FR-01 to FR-10)
+*Functional Requirements define **what** the SafeHome system must do:*
 
----
-
-## 📋 5. Requirements Engineering (هندسة المتطلبات)
-
-### 5.1 Functional Requirements (المتطلبات الوظيفية)
-*Functional Requirements (FRs) specify **what** the system must do:*
-
-| ID | Requirement | Functional Specification (EN) | الوصف الوظيفي بالعربية |
+| ID | Functional Requirement | English Specification | الوصف الوظيفي بالعربية |
 | :---: | :--- | :--- | :--- |
-| **FR-01** | **📡 Multi-Sensor Polling**<br/>*(قراءة الحساسات المستمرة)* | The `ESP32` shall continuously sample gas/smoke concentration (`MQ`), flame presence (`IR`), and ambient temperature (`DHT`). | يقوم المعالج `ESP32` بقراءة بيانات حساسات الغاز والدخان واللهب والحرارة بشكل لحظي ومستمر. |
-| **FR-02** | **⚖️ Threshold Evaluation**<br/>*(تقييم عتبة الخطر)* | The system shall classify an emergency state immediately when any sensor reading exceeds predefined safety thresholds. | يقوم النظام بتصنيف الحالة كـ "حالة طوارئ" فوراً عند تجاوز قراءة أي حساس للحد الآمن المحدد مسبقاً. |
-| **FR-03** | **🔌 Automated Fail-Safe Isolation**<br/>*(العزل والفصل الآلي الآمن)* | Upon hazard detection, the system shall trigger `Relay 1` to close the gas valve and `Relay 2` to cut kitchen appliance power while keeping primary lighting active. | عند رصد خطر، يقوم النظام بتشغيل `Relay 1` لإغلاق محبس الغاز و`Relay 2` لفصل كهرباء المطبخ مع الحفاظ على إضاءة الغرفة الأساسية. |
-| **FR-04** | **🔊 Local Audio-Visual Alarm**<br/>*(تفعيل الإنذار المحلي)* | The system shall activate the on-site buzzer and warning LEDs immediately upon hazard detection. | يقوم النظام بتشغيل صافرة الإنذار المحلية (`Buzzer`) ومؤشرات الـ `LED` فور اكتشاف أي خطر. |
-| **FR-05** | **📲 Cloud Telemetry & Push Alerts**<br/>*(المزامنة السحابية والإشعارات)* | The system shall transmit live sensor data and instant emergency push notifications to the homeowner's Blynk mobile application. | يرسل النظام القراءات الحية وإشعارات الطوارئ العاجلة (`Push Notifications`) إلى تطبيق Blynk على هاتف المستخدم. |
-| **FR-06** | **🆘 Manual Override & Emergency Call**<br/>*(التحكم اليدوي والاتصال بالطوارئ)* | The mobile application shall allow authenticated users to remotely shut off/reset relays (when readings are safe) and initiate a one-click call to emergency services. | يتيح التطبيق للمستخدم التحكم اليدوي عن بُعد في المحابس (بشرط زوال الخطر) والاتصال المباشر بالمطافي أو الإسعاف بضغطة واحدة. |
+| **FR-01** | **🔐 User Authentication & Role Management**<br/>*(المصادقة وإدارة الصلاحيات)* | Allow users to register, log in securely with **Two-Factor Authentication (2FA)**, reset passwords, and enforce **RBAC** permissions. | السماح بالتسجيل والدخول الآمن بالمصادقة الثنائية (`2FA`)، استعادة كلمة المرور، وتطبيق صلاحيات الأدوار (`RBAC`). |
+| **FR-02** | **🌡️ Real-Time Environmental Monitoring**<br/>*(المراقبة البيئية اللحظية)* | Continuously collect, display, and evaluate data from **smoke, heat, gas (`LPG/CO`), and water leak** sensors across all home zones. | جمع وعرض وتقييم قراءات حساسات الدخان، الحرارة، الغازات (`LPG/CO`)، وتسرب المياه باستمرار في جميع مناطق المنزل. |
+| **FR-03** | **🚨 Intrusion & Perimeter Detection**<br/>*(كشف التسلل ومراقبة المحيط)* | Monitor **door/window magnetic contacts** and indoor/outdoor **PIR motion sensors** whenever the security mode is armed. | مراقبة الحساسات المغناطيسية للأبواب والنوافذ وحساسات الحركة (`PIR`) الداخلية والخارجية عند تفعيل وضع الحماية. |
+| **FR-04** | **⚡ Automated Emergency Mitigation**<br/>*(التدخل الوقائي الآلي الفوري)* | Upon critical threshold breach (gas leak or fire), automatically trigger local alarms, close the main gas solenoid valve, cut non-essential electrical circuits, activate sprinklers, and unlock smart exit doors. | عند تجاوز حد الخطر، تشغيل الإنذار المحلي تلقائياً، إغلاق محبس الغاز، فصل الكهرباء غير الأساسية، تشغيل الرشاشات، وفتح مخارج الطوارئ الذكية. |
+| **FR-05** | **📲 Instant Multi-Channel Notifications**<br/>*(الإشعارات الفورية متعددة القنوات)* | Send immediate **push notifications, SMS messages, and email alerts** detailing hazard type, room location, and timestamp to authorized residents. | إرسال إشعارات فورية (`Push`) ورسائل `SMS` وبريد إلكتروني بتفاصيل نوع الخطر، الغرفة، والوقت الدقيق لجميع السكان المصرح لهم. |
+| **FR-06** | **🔑 Remote Device & Lock Control**<br/>*(التحكم عن بُعد بالأقفال والأجهزة)* | Enable users to remotely lock/unlock smart doors, generate **time-bound temporary guest PIN codes**, and manually silence or activate alarms. | تمكين المستخدمين من فتح/غلق الأبواب الذكية عن بُعد، إنشاء رموز `PIN` مؤقتة للضيوف، وكتم أو تشغيل الإنذار يدوياً. |
+| **FR-07** | **📹 Live Video Verification**<br/>*(التحقق عبر البث المرئي المباشر)* | Upon an intrusion or fire alert, stream **encrypted live video** and capture **automated snapshots** from the affected zone's IP camera. | عند حدوث تنبيه تسلل أو حريق، عرض بث فيديو مباشر مشفر والتقاط صور تلقائية من كاميرا المنطقة المتأثرة للتحقق البصري. |
+| **FR-08** | **🛡️ Security Mode Management**<br/>*(إدارة أنماط الأمان)* | Switch between four predefined profiles: **Disarmed**, **Home Mode** (perimeter active, indoor PIR ignored), **Away Mode** (all sensors active), and **Night Mode** (night entry & ground active). | التبديل بين $4$ أنماط أمان: غير مفعل (`Disarmed`)، وضع المنزل (`Home`)، وضع الخروج (`Away`)، والوضع الليلي (`Night`). |
+| **FR-09** | **🧾 Event & Audit Logging**<br/>*(سجل الأحداث والتدقيق)* | Automatically record every sensor trigger, alarm state change, door access event, and configuration update in an immutable timestamped database. | تسجيل كل قراءة خطر، تغيير حالة إنذار، عملية فتح باب، أو تعديل إعدادات تلقائياً في سجل تدقيق غير قابل للتعديل ومختوم بالوقت. |
+| **FR-10** | **🩺 System Diagnostics & Sensor Health Check**<br/>*(التشخيص وفحص صحة الحساسات)* | Periodically ping all connected IoT sensors and notify the Homeowner/Admin immediately if any device goes **offline** or has a **low battery**. | فحص دوري لجميع الحساسات المتصلة (`Heartbeat Ping`) وإخطار صاحب المنزل/المسؤول فوراً عند انقطاع اتصال أي حساس أو انخفاض بطاريته. |
 
-### 5.2 Non-Functional Requirements (المتطلبات غير الوظيفية)
-*Non-Functional Requirements (NFRs) specify **how well** the safety-critical system performs its functions:*
+### 4.2 Non-Functional Requirements (المتطلبات غير الوظيفية — NFR-01 to NFR-07)
+*Non-Functional Requirements define **how well** the system performs through strict, quantifiable engineering targets:*
 
-| ID | Requirement | Quantifiable Engineering Specification (EN) | الوصف الهندسي بالعربية |
+| ID | Non-Functional Requirement | Quantifiable Specification (EN) | التوصيف الهندسي القابل للقياس (AR) |
 | :---: | :--- | :--- | :--- |
-| **NFR-01** | **🛡️ Reliability**<br/>*(الاعتمادية)* | The system shall operate continuously ($24/7$) without unexpected crashes during normal use and detect hazards accurately with minimal false alarms. | يعمل النظام باستمرار على مدار الساعة ($24/7$) ويرصد المخاطر بدقة واعتمادية عالية دون توقف مفاجئ أو إنذارات كاذبة. |
-| **NFR-02** | **⚡ Performance**<br/>*(الأداء وسرعة الاستجابة)* | The system shall execute local hardware actions (buzzer & relay cutoffs) within $< 1\text{ second}$ of detection and deliver mobile push notifications within $< 3\text{ seconds}$. | الاستجابة اللحظية للخطر محلياً (تشغيل الإنذار وفصل المحابس) في أقل من ثانية واحدة، وإرسال إشعار الهاتف في أقل من $3$ ثوانٍ. |
-| **NFR-03** | **🔒 Security**<br/>*(الأمان السيبراني)* | Remote access and manual override controls via Blynk shall be protected using authenticated credentials and encrypted tokens against unauthorized users. | حماية الوصول عن بُعد والتحكم في المحابس ضد أي دخول غير مصرح به عبر جلسات موثقة ومشفرة. |
-| **NFR-04** | **📱 Usability**<br/>*(سهولة الاستخدام)* | The mobile application dashboard shall be simple and intuitive, allowing homeowners to view hazard status or trigger an emergency call in $\le 2\text{ taps}$. | واجهة تطبيق الموبايل بسيطة وسهلة الاستخدام تتيح قراءة الحساسات أو طلب الطوارئ بضغطة أو ضغطتين كحد أقصى. |
-| **NFR-05** | **🌐 Availability**<br/>*(الإتاحة والعمل بدون إنترنت)* | The local safety loop (sensors, ESP32, buzzer, and relays) shall remain $100\%$ operational offline even if Wi-Fi or internet connectivity is lost. | عمل الإنذار المحلي وفصل الغاز والكهرباء تلقائياً بكفاءة تامة ($100\%$) حتى في حال انقطاع اتصال الـ Wi-Fi أو الإنترنت. |
-| **NFR-06** | **🚨 Safety**<br/>*(السلامة والأمان المادي)* | The system shall prevent unsafe operations during emergencies (cutting kitchen sparks while keeping evacuation lighting ON, and blocking valve re-opening until gas clears). | منع أي تشغيل غير آمن وقت الطوارئ (فصل كهرباء المطبخ مع إبقاء الإضاءة للإخلاء، ومنع إعادة فتح المحبس طالما الخطر قائماً). |
-| **NFR-07** | **🔧 Maintainability**<br/>*(قابلية الصيانة)* | Sensors (`MQ`, `Flame`, `DHT`) and modular firmware functions shall be designed for easy inspection, calibration, fault isolation, and hardware replacement. | سهولة فحص وصيانة ومعايرة واستبدال الحساسات ومكونات الهاردوير والكود البرمجي المعياري. |
-| **NFR-08** | **📈 Scalability**<br/>*(قابلية التوسع)* | The system architecture shall support integrating additional IoT sensor nodes, extra rooms, or smart actuators in the future without major redesign. | قابلية النظام للتوسع مستقبلاً وإضافة حساسات جديدة أو تغطية غرف إضافية ومميزات أمان أخرى بسهولة. |
+| **NFR-01** | **⚡ Performance & Low Latency**<br/>*(الأداء وزمن الاستجابة)* | Critical hazard detection-to-local-alarm execution must occur in **$< 500\text{ ms}$**, and remote cloud notifications must reach the user's device within **$< 2\text{ seconds}$**. | تنفيذ الاستجابة المحلية والإنذار عند رصد الخطر في أقل من $500$ مللي ثانية، ووصول التنبيه السحابي للموبايل خلال أقل من ثانيتين ($2\text{ s}$). |
+| **NFR-02** | **🔋 High Availability & Fault Tolerance**<br/>*(الإتاحة وتحمل الأعطال)* | Maintain **$99.9\%$ uptime**. During main power outages or Wi-Fi drops, the central hub switches seamlessly to a **backup battery** and continues local detection/mitigation offline. | الحفاظ على جاهزية بنسبة $99.9\%$؛ وعند انقطاع الكهرباء أو الإنترنت ينتقل المحور المركزي تلقائياً للبطارية الاحتياطية ويستمر في الحماية المحلية بدون إنترنت. |
+| **NFR-03** | **🔒 Security & Data Encryption**<br/>*(الأمان وتشفير البيانات)* | All data between IoT nodes, gateway, and cloud must be encrypted using **TLS 1.3 / AES-256**. Passwords must be **hashed**, and video/audit logs protected against unauthorized access. | تشفير كامل الاتصالات عبر `TLS 1.3 / AES-256`، تخزين كلمات المرور مشفرة (`Hashed`)، وحماية الفيديو وسجلات التدقيق من أي وصول غير مصرح به. |
+| **NFR-04** | **🎨 Usability & Accessibility**<br/>*(سهولة الاستخدام والوصول)* | Clean, intuitive web and mobile dashboards with clear color status indicators (**Green** = Safe, **Amber** = Warning, **Red** = Critical) supporting **English and Arabic (RTL)**. | واجهات بسيطة وواضحة بمؤشرات ألوان قياسية (أخضر آمن، كهرماني تحذير، أحمر حرج) مع دعم كامل للغتين الإنجليزية والعربية (`RTL`). |
+| **NFR-05** | **📈 Scalability & Modularity**<br/>*(قابلية التوسع والتركيبية)* | Modular IoT architecture based on **MQTT**, allowing homeowners to pair and integrate up to **$50$ additional sensors/smart devices** without degrading performance. | معمارية معيارية تعتمد على بروتوكول `MQTT` تتيح إضافة ودمج حتى $50$ حساساً أو جهازاً ذكياً جديداً دون أي تراجع في الأداء. |
+| **NFR-06** | **🛡️ Reliability & False-Alarm Minimization**<br/>*(الاعتمادية وتقليل الإنذار الكاذب)* | Incorporate noise filtering and **multi-sensor cross-verification** (e.g., validating both smoke and heat) to keep the false-alarm rate **$< 1\%$**. | استخدام تصفية الضوضاء والتحقق المتقاطع بين عدة حساسات (مثل الدخان مع الحرارة) لضمان بقاء معدل الإنذارات الكاذبة أقل من $1\%$. |
+| **NFR-07** | **🔧 Maintainability (OTA Updates)**<br/>*(قابلية الصيانة والتحديث الهوائي)* | Codebase and IoT firmware must support **Over-The-Air (OTA)** updates so bug fixes and security patches can be deployed remotely without hardware disassembly. | دعم التحديثات عن بُعد (`OTA`) للسوفتوير والـ Firmware لنشر إصلاحات الأمان والأعطال دون الحاجة لفك الهاردوير. |
 
 ---
 
-## 🧩 6. UML System Modeling & Scenarios (النمذجة الهندسية وفق سكاشن المادة)
+## 🧩 5. UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)
 
-In full alignment with the **Software Engineering Course Sections**, the system is modeled across both **Behavioral** and **Structural** UML diagram families:
+### 5.1 System Use Case Diagram Overview (نظرة عامة على مخطط حالات الاستخدام)
+The System Use Case Diagram models **5 External Actors** outside the system boundary interacting with **12 Core Use Cases (`UC-01` to `UC-12`)**, capturing all four standard UML relationships:
 
-### 6.1 Course Sections Mapping (تطبيق محتوى السكاشن على المشروع)
+| UML Element / Relationship | SafeHome Modeling Details (EN) | التفاصيل الهندسية في المشروع (AR) |
+| :--- | :--- | :--- |
+| **External Actors (5)** | • **Primary (Left):** `Homeowner (Primary Admin)`, `Family Member (Standard Resident)`, `Guest / Temp User (Time-Bound Access)`.<br/>• **IoT & Supporting (Right):** `Smart Sensors & Actuators (IoT)`, `Emergency Responder & System Admin`. | • **الأطراف الأساسية:** صاحب المنزل، فرد العائلة، والضيف المؤقت.<br/>• **الأجهزة والأطراف المساعدة:** الحساسات والمشغلات الذكية، وجهات الطوارئ ومسؤول النظام. |
+| **`«include»` (Mandatory Reuse)** | • `UC-01 (Log In)` $\xrightarrow{\text{«include»}}$ `UC-02 (Verify 2FA & RBAC)`<br/>• `UC-08 (Monitor Env. Hazards)` $\xrightarrow{\text{«include»}}$ `UC-10 (Execute Mitigation & Alerts)`<br/>• `UC-09 (Detect Intrusion)` $\xrightarrow{\text{«include»}}$ `UC-10 (Execute Mitigation & Alerts)`<br/>• `UC-10 (Execute Mitigation & Alerts)` $\xrightarrow{\text{«include»}}$ `UC-12 (Log Audit & Diagnostics)` | سلوك إجباري مُضمَّن (السهم المتقطع يتجه نحو الحالة المُضمَّنة): التحقق من `2FA & RBAC` إجباري عند الدخول، وتنفيذ الحماية والتنبيهات (`UC-10`) مرتبط برصد المخاطر والتسلل، وتسجيل التدقيق (`UC-12`) إجباري مع الاستجابة. |
+| **`«extend»` (Conditional Flow)** | • `UC-03 (Display Auth Error)` $\xrightarrow{\text{«extend»}}$ `UC-01 (Log In)` *(when credentials/2FA fail)*<br/>• `UC-11 (Live Video Verification)` $\xrightarrow{\text{«extend»}}$ `UC-09 (Detect Intrusion)` *(on breach/alert verification)* | سلوك شرطي ممتد (السهم المتقطع يتجه نحو الحالة الأساسية): عرض خطأ المصادقة يمتد لحالة الدخول عند الفشل، والبث المرئي المباشر يمتد لكشف التسلل عند الحاجة للتحقق. |
+| **`Generalization` (Specialization)** | • `UC-07 (Access via Temp PIN)` $\triangleleft\text{---}$ `UC-06 (Control Smart Locks)` *(specialized time-bound door unlock)* | علاقة التخصيص والتوريث (سهم متصل برأس مثلث مفرغ يتجه للحالة الأب): الدخول برمز PIN مؤقت هو حالة مخصصة من التحكم بالأقفال الذكية. |
 
-| Section (السكشن) | UML Diagram / Topic | Engineering Scope in Safety Home (EN) | التطبيق الهندسي في المشروع بالعربية |
-| :---: | :--- | :--- | :--- |
-| **Section 1** | **SDLC & Safety-Critical Architecture**<br/>*(دورة حياة النظام والبنية المعمارية)* | Full lifecycle documentation ($\text{Requirements} \rightarrow \text{Design} \rightarrow \text{Implementation} \rightarrow \text{Testing} \rightarrow \text{Maintenance}$) and Hardware-Software control loop mapping ($\text{Sensor} \rightarrow \text{Controller} \rightarrow \text{Actuator}$). | توثيق مراحل تطوير النظام الخمس بالكامل، وتصميم حلقة التحكم المعمارية للأنظمة المدمجة الحرجة للسلامة (الحساسات $\leftarrow$ المعالج $\leftarrow$ المشغلات والإنذار). |
-| **Section 2** | **UML Use Case Diagram & Tables**<br/>*(مخطط وجداول حالات الاستخدام - سلوكي)* | • **Primary Actors:** `Homeowner`, `Environmental Sensors`.<br/>• **Secondary Actors:** `Safety Actuators`, `Blynk Cloud`, `Emergency Services`.<br/>• **Relationships:** `Association`, `«include»`, `«extend»`, and `Generalization` + Structured Use Case Tables. | تحديد حدود النظام والأطراف الفاعلة الأساسية والمساعدة، ورسم العلاقات الأربع القياسية (`Association`, `«include»`, `«extend»`, `Generalization`) مع كتابة جداول توصيف السيناريوهات. |
-| **Section 3** | **UML Activity Diagram**<br/>*(مخطط الأنشطة وتدفق العمليات - سلوكي)* | Multi-swimlane workflow (`Sensors` \| `ESP32` \| `Relays & Buzzer` \| `Blynk App`) showing continuous polling, threshold decision nodes, and `Fork/Join` parallel actions. | رسم مخطط تدفق العمليات مقسماً إلى مسارات (`Swimlanes`) يوضح المراقبة المستمرة، نقاط اتخاذ القرار عند الخطر، والعمليات المتوازية (`Fork/Join`) لفصل الغاز والكهرباء وإرسال التنبيهات. |
-| **Section 4** | **UML Class Diagram**<br/>*(مخطط الفئات الهيكلي - هيكلي)* | Static OOP blueprint defining classes, attributes, methods, visibility (`+`, `-`, `#`), inheritance (`Sensor` hierarchy), and composition with `ESP32Controller` and `RelayActuator`. | تصميم الهيكل الثابت للنظام وتحديد الفئات (`Classes`) والخصائص والدوال وعلاقات التوريث (بين فئة الحساس الأب والحساسات الفرعية) والتركيب مع لوحة التحكم والـ Relays. |
-| **Section 5** | **UML Sequence Diagram**<br/>*(مخطط التتابع الزمني - سلوكي)* | Time-ordered lifelines illustrating real-time emergency message passing with combined fragments (`loop` for polling, `alt` for hazard vs. normal, `opt` for emergency call). | رسم التفاعل الزمني اللحظي للرسائل بين مكونات النظام وقت الطوارئ باستخدام الأطر المركبة (`loop` للمراقبة، `alt` عند تخطي حد الخطر، و`opt` للاتصال بالطوارئ). |
+### 5.2 Complete Use Case Specifications (`UC-01` to `UC-12`)
+
+| ID & Name | Initiator & Relation | Goal & Precondition / Postcondition (EN) | Main Success Scenario (EN) | الملخص بالعربية |
+| :---: | :--- | :--- | :--- | :--- |
+| **UC-01**<br/>**Log In to Platform** | `Homeowner` / `Family Member` | **Goal:** Authenticate into web/mobile platform.<br/>**Pre:** Registered account & valid credentials.<br/>**Post:** Authenticated & redirected to RBAC dashboard. | 1. Open SafeHome web/mobile app.<br/>2. Enter username & password.<br/>3. System verifies credentials & 2FA (`UC-02`).<br/>4. Grant RBAC permissions & display dashboard. | تسجيل الدخول الآمن للمنصة والتحقق عبر `UC-02` ثم فتح لوحة التحكم حسب صلاحية المستخدم. |
+| **UC-02**<br/>**Verify 2FA & RBAC** | Initiated by `UC-01`<br/>*(`«include»`)* | **Goal:** Validate hashed password, 2FA token, & RBAC profile.<br/>**Pre:** User submitted credentials in `UC-01`.<br/>**Post:** Verification status & RBAC profile returned. | 1. Receive credentials.<br/>2. Compare against stored hashed passwords.<br/>3. Verify 2FA token & load RBAC role.<br/>4. Return verification result to `UC-01`. | التحقق الإجباري من كلمة المرور المشفرة ورمز المصادقة الثنائية وتحميل صلاحيات الدور. |
+| **UC-03**<br/>**Display Auth Error** | `System` (Feedback)<br/>*(`«extend»`)* | **Goal:** Inform user of failed login & block unauthorized access.<br/>**Pre:** Credential or 2FA check fails during `UC-01`.<br/>**Post:** User stays unauthenticated; failure logged. | 1. Detect invalid credentials or expired 2FA.<br/>2. Display clear authentication error message.<br/>3. Prompt user to retry login or reset password. | إظهار رسالة خطأ واضحة عند فشل الدخول وتسجيل المحاولة مع خيار إعادة المحاولة أو الإلغاء. |
+| **UC-04**<br/>**Configure Sensors & Roles** | `Homeowner`<br/>*(Primary Admin Only)* | **Goal:** Configure thresholds, family/guest accounts, & emergency contacts.<br/>**Pre:** Authenticated with Admin RBAC.<br/>**Post:** Updated config saved & logged via MQTT. | 1. Navigate to System Settings.<br/>2. Set smoke, heat, gas, & water limits.<br/>3. Add/remove family/guest roles or emergency contacts.<br/>4. Save settings & log update (`UC-12`). | صلاحية خاصة بصاحب المنزل لضبط عتبات الحساسات وإدارة حسابات العائلة والضيوف وجهات الطوارئ. |
+| **UC-05**<br/>**Manage Security Modes** | `Homeowner` / `Family Member` | **Goal:** Switch between `Disarmed`, `Home`, `Away`, & `Night` modes.<br/>**Pre:** Authenticated with operational permissions.<br/>**Post:** Selected profile active across designated zones. | 1. Open Security Modes panel.<br/>2. Select `Disarmed`, `Home`, `Away`, or `Night`.<br/>3. Arm/disarm corresponding zone sensors.<br/>4. Confirm active mode & update UI indicator. | التبديل بين أنماط الحماية الأربعة وتفعيل أو تعطيل حساسات المحيط والحركة بناءً على النمط المختار. |
+| **UC-06**<br/>**Control Smart Doors & Locks** | `Homeowner` / `Family Member` | **Goal:** Remotely lock/unlock doors, generate guest PINs, or silence alarms.<br/>**Pre:** Authenticated & actuators paired over TLS 1.3/AES-256.<br/>**Post:** State updated & access event logged. | 1. Select target smart door or alarm control.<br/>2. Issue Lock, Unlock, Silence Alarm, or Generate Guest PIN.<br/>3. Transmit encrypted command to actuator.<br/>4. Confirm state & log event (`UC-12`). | التحكم عن بُعد في الأقفال الذكية وإصدار رموز PIN مؤقتة للضيوف وكتم الإنذار عبر اتصال مشفر. |
+| **UC-07**<br/>**Access Door via Temp PIN** | `Guest / Temp User`<br/>*(`Generalization`)* | **Goal:** Unlock authorized entry door within scheduled time window.<br/>**Pre:** Homeowner generated a valid active temp PIN.<br/>**Post:** Entry door unlocks for window; entry logged. | 1. Enter temp PIN on smart door keypad.<br/>2. Validate PIN & check active time window.<br/>3. Unlock authorized entry door only.<br/>4. Record timestamped access log (`UC-12`). | دخول الضيف أو الفني عبر لوحة الباب الذكي باستخدام رمز مؤقت صالح لفترة زمنية محددة فقط. |
+| **UC-08**<br/>**Monitor Env. Hazards** | `Smart Sensors`<br/>*(Smoke, Heat, Gas, Water)* | **Goal:** Continuously collect & evaluate environmental telemetry.<br/>**Pre:** Environmental sensors active & paired with hub.<br/>**Post:** Safe status updated or `UC-10` triggered. | 1. Stream smoke, heat, `LPG/CO`, & water telemetry.<br/>2. Evaluate readings against thresholds.<br/>3. Cross-verify multi-sensor data (`<1%` false alarms).<br/>4. Trigger Mitigation & Alerts (`UC-10`). | المراقبة البيئية اللحظية والتحقق المتقاطع بين الحساسات لتأكيد الخطر وتفعيل بروتوكول الحماية. |
+| **UC-09**<br/>**Detect Perimeter Intrusion** | `Smart Sensors`<br/>*(PIR & Door/Window)* | **Goal:** Detect unauthorized entry/motion when armed.<br/>**Pre:** Armed in `Home`, `Away`, or `Night` mode.<br/>**Post:** Breach flagged & `UC-10` mitigation starts. | 1. Monitor door/window contacts & PIR sensors.<br/>2. Detect unauthorized opening or motion.<br/>3. Flag security breach with exact room location.<br/>4. Trigger Mitigation & Alerts (`UC-10`). | رصد أي فتح غير مصرح به للأبواب والنوافذ أو حركة داخل المناطق المفعلة وإطلاق تنبيه اختراق. |
+| **UC-10**<br/>**Execute Mitigation & Alerts** | `System` / Supporting: `Actuators` & `Responder`<br/>*(`«include»`)* | **Goal:** Run local countermeasures (`<500ms`) & multi-channel alerts (`<2s`).<br/>**Pre:** Critical hazard or intrusion confirmed.<br/>**Post:** Hazard mitigated locally; residents & responders alerted. | 1. Sound sirens, close gas valve, cut non-essential power, activate sprinklers, unlock exits.<br/>2. Send Push, SMS, & Email alerts to residents.<br/>3. Dispatch distress signal with location to Responder.<br/>4. Log incident (`UC-12`). | التنفيذ المتوازي الفوري لإجراءات الحماية المحلية وإرسال تنبيهات متعددة القنوات واستدعاء الطوارئ. |
+| **UC-11**<br/>**Live Video Verification** | `Homeowner` / `Family Member`<br/>*(`«extend»`)* | **Goal:** Stream live camera feeds & capture snapshots during alerts.<br/>**Pre:** Intrusion/fire alert occurs or user requests feed.<br/>**Post:** Live encrypted video & snapshots displayed. | 1. Triggered on alert or opened by user.<br/>2. Capture automated snapshot of affected zone.<br/>3. Stream encrypted live video to dashboard.<br/>4. Visually verify threat & confirm or dismiss. | فتح بث فيديو مباشر مشفر والتقاط صورة فورية من كاميرا المنطقة المتضررة للتحقق البصري من الخطر. |
+| **UC-12**<br/>**Log Audit & Diagnostics** | `System` / Supporting: `System Admin`<br/>*(`«include»`)* | **Goal:** Record immutable audit logs & monitor sensor health/battery.<br/>**Pre:** System event occurs or diagnostic ping runs.<br/>**Post:** Record stored; offline/low-battery devices flagged. | 1. Capture trigger, alarm, lock, or config event.<br/>2. Store immutable timestamped record in Audit DB.<br/>3. Periodically ping sensors for battery & online health.<br/>4. Notify Homeowner/Admin if fault detected. | حفظ سجلات التدقيق غير القابلة للتعديل وفحص اتصال وبطاريات الحساسات دورياً للتنبيه عند الأعطال. |
 
 ---
 
-### 6.2 Core Use Case Description Tables (جداول توصيف حالات الاستخدام)
+## 🔄 6. UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)
 
-#### 🚨 UC-01: Execute Emergency Protocol (تنفيذ بروتوكول الطوارئ التلقائي)
-| Field (الحقل) | English Specification | التوصيف والشرح بالعربية |
-| :--- | :--- | :--- |
-| **Use Case ID & Name** | **UC-01: Execute Emergency Protocol** | **UC-01: تنفيذ بروتوكول الطوارئ التلقائي** |
-| **Actor** | **Primary:** Environmental Sensors (`MQ`, `Flame`, `DHT`)<br/>**Supporting:** Safety Actuators (`Relays`, `Buzzer`), `Blynk Cloud` | **الفاعل الأساسي:** حساسات البيئة (الغاز، اللهب، الحرارة)<br/>**الفاعل المساعد:** مشغلات الأمان (`Relays` والإنذار)، سحابة `Blynk` |
-| **Precondition** | The system is powered on in Normal State, and sensors are actively polling environmental data. | النظام يعمل في حالة الاستعداد الطبيعية، والحساسات متصلة بالـ `ESP32` وتقرأ البيانات بشكل لحظي. |
-| **Main Success Scenario** | 1. A sensor detects gas, smoke, flame, or a rapid temperature spike exceeding the safe threshold.<br/>2. The sensor transmits a hazard signal to the `ESP32` controller.<br/>3. The system activates the local `Buzzer` and warning `LEDs`.<br/>4. The system triggers `Relay 2` to cut off kitchen electrical sockets while keeping primary room lighting ON.<br/>5. The system triggers `Relay 1` to close the mechanical gas solenoid valve.<br/>6. The system sends an urgent Push Notification to the homeowner via `Blynk Cloud`. | 1. يرصد أحد الحساسات تسريب غاز أو دخان أو لهب أو ارتفاع مفاجئ في الحرارة يتجاوز الحد الآمن.<br/>2. يرسل الحساس إشارة الخطر إلى وحدة المعالجة `ESP32`.<br/>3. يقوم النظام بتفعيل صافرة الإنذار المحلية (`Buzzer`) وإضاءة الـ `LED` التحذيري.<br/>4. يرسل النظام أمراً لـ `Relay 2` لفصل فيش وأجهزة المطبخ فوراً مع الإبقاء على الإضاءة الأساسية شغالة.<br/>5. يرسل النظام أمراً لـ `Relay 1` لإغلاق محبس الغاز الآلي.<br/>6. يرسل النظام إشعاراً تحذيرياً عاجلاً إلى هاتف المستخدم عبر سحابة `Blynk`. |
-| **Alternative Flows** | **A. Wi-Fi / Internet Disconnected:** The system executes steps 3, 4, and 5 locally without delay (Offline Fail-Safe) and queues the cloud alert until connectivity is restored.<br/>**B. Valve Relay Fault:** The system keeps the alarm active and sends a critical alert instructing immediate manual evacuation. | **أ. انقطاع الـ Wi-Fi أو الإنترنت:** ينفذ النظام الخطوات 3 و 4 و 5 محلياً بالكامل بدون أي تأخير، ويحفظ التنبيه لإرساله فور عودة الاتصال.<br/>**ب. عطل في استجابة المحبس:** يستمر الإنذار المحلي ويرسل تنبيهاً حرجاً للمستخدم بضرورة الإخلاء والتدخل اليدوي. |
-| **Postcondition** | Gas supply and kitchen spark sources are isolated, evacuation lighting remains active, local alarm is sounding, and the homeowner is notified. | مصادر الخطر (الغاز وكهرباء المطبخ) مفصولة تماماً، الإضاءة تعمل للإخلاء الآمن، الإنذار مفعل، وتم إخطار صاحب المنزل. |
+Every Use Case (`UC-01` through `UC-12`) is mapped to **7 complete, multi-swimlane UML Activity Diagrams** incorporating formal UML 2.5 constructs (`Initial/Activity Final/Flow Final Nodes`, `Decision/Merge Nodes`, `Guard Conditions`, `Object Nodes`, and `Fork/Join Synchronization Bars`):
 
-#### 🎛️ UC-02: Manual Valve & Power Override (التحكم اليدوي عن بُعد)
-| Field (الحقل) | English Specification | التوصيف والشرح بالعربية |
-| :--- | :--- | :--- |
-| **Use Case ID & Name** | **UC-02: Manual Valve & Power Override** | **UC-02: التحكم اليدوي في المحبس والتيار عن بُعد** |
-| **Actor** | **Primary:** Homeowner (User)<br/>**Supporting:** `Blynk Cloud`, Safety Actuators (`Relays`) | **الفاعل الأساسي:** صاحب المنزل (المستخدم)<br/>**الفاعل المساعد:** سحابة `Blynk`، وحدات الفصل (`Relays`) |
-| **Precondition** | The homeowner is authenticated in the Blynk mobile app and the `ESP32` is online. | المستخدم مسجل الدخول على تطبيق `Blynk`، ولوحة `ESP32` متصلة بالإنترنت. |
-| **Main Success Scenario** | 1. The homeowner opens the Blynk dashboard.<br/>2. The homeowner toggles the Manual Override switch to shut off the gas valve or reset the system.<br/>3. The system verifies current sensor readings to ensure no active hazard exists (if re-opening).<br/>4. `Blynk Cloud` relays the command to the `ESP32`, which updates the relay state and confirms status on the app. | 1. يفتح المستخدم لوحة التحكم في تطبيق `Blynk`.<br/>2. يضغط المستخدم على زر التحكم اليدوي (`Manual Override`) لغلق محبس الغاز أو إعادة تشغيل النظام.<br/>3. يتحقق النظام من قراءات الحساسات الحالية للتأكد من زوال الخطر تماماً (في حال طلب إعادة الفتح).<br/>4. ترسل سحابة `Blynk` الأمر إلى `ESP32` لتحديث حالة الـ `Relay` وتأكيد الحالة على شاشة التطبيق. |
-| **Alternative Flows** | **A. Hazard Still Present During Reset Attempt:** The system rejects the re-open command and displays a safety lock warning until gas/temperature levels return to normal. | **أ. محاولة إعادة الفتح مع استمرار وجود خطر:** يرفض النظام أمر إعادة الفتح ويعرض رسالة تحذير بأن نسبة الغاز أو الحرارة ما زالت مرتفعة. |
-| **Postcondition** | The relay state is updated safely and recorded in the system logs. | يتم تحديث حالة المحبس أو التيار الكهربائي بأمان وتوثيق العملية في سجل النظام. |
-
-#### 📞 UC-03: Call Emergency Services (طلب الطوارئ السريع بضغطة واحدة)
-| Field (الحقل) | English Specification | التوصيف والشرح بالعربية |
-| :--- | :--- | :--- |
-| **Use Case ID & Name** | **UC-03: Call Emergency Services (One-Click Dispatch)** | **UC-03: الاتصال الفوري بخدمات الطوارئ (المطافي / الإسعاف)** |
-| **Actor** | **Primary:** Homeowner (User)<br/>**Supporting:** Emergency Services (Fire Department / Ambulance) | **الفاعل الأساسي:** صاحب المنزل (المستخدم)<br/>**الفاعل المساعد:** خدمات الطوارئ (المطافي / الإسعاف) |
-| **Precondition** | The homeowner has received a hazard push notification and opened the Blynk app. | وصول إشعار خطر للمستخدم عبر تطبيق `Blynk` وفتح التطبيق لمراجعة الموقف. |
-| **Main Success Scenario** | 1. The homeowner reviews live sensor telemetry confirming a severe fire or gas leak.<br/>2. The homeowner taps the dedicated **Emergency Call** button inside the app.<br/>3. The mobile application initiates a direct phone call to Civil Defense / Fire Department. | 1. يستعرض المستخدم قراءات الحساسات الحية التي تؤكد وجود حريق أو تسريب كثيف.<br/>2. يضغط المستخدم على زر **الاتصال بالطوارئ** المخصص داخل واجهة التطبيق.<br/>3. يقوم التطبيق بتحويل المستخدم مباشرة لإجراء مكالمة فورية مع رقم المطافي أو الإسعاف. |
-| **Alternative Flows** | **A. User Cancels Dialing:** The application returns to the live monitoring dashboard. | **أ. إلغاء الاتصال من قبل المستخدم:** يعود التطبيق إلى شاشة المراقبة الحية الرئيسية. |
-| **Postcondition** | Direct communication with emergency responders is established. | بدء مكالمة الطوارئ المباشرة مع الجهات المختصة للتعامل السريع مع الحادث. |
+| # | Activity Diagram Name | Covered UCs | Swimlanes (Exact Partitions) | Verified UML 2.5 Constructs Drawn (EN) | ملخص تدفق العملية بالعربية |
+| :-: | :--- | :---: | :--- | :--- | :--- |
+| **1** | **Activity 1:** User Login, 2FA & RBAC Verification | `UC-01`, `UC-02`, `UC-03` | `Homeowner / Family Member` \| `SafeHome App` \| `Auth & RBAC Server` | Merge Node, 2 Decisions, Guarded `[retry]` / `[cancel]` Loop, 2 Activity Finals (`◉`). | يوضح مسار تسجيل الدخول، التحقق من كلمة المرور المشفرة و`2FA`، معالجة الفشل (`[retry]` / `[cancel]`)، وتحميل لوحة التحكم. |
+| **2** | **Activity 2:** Admin System, Sensor & Role Configuration | `UC-04`, `UC-12` | `Homeowner (Primary Admin)` \| `Central IoT Hub (MQTT)` \| `Sensors & Audit DB` | RBAC Guard (`[authorized]` / `[denied]`), 3-Way Config Decision (`[thresholds]`, `[user roles]`, `[contacts]`), Merge, Object Node (`config : SystemConfig`). | يفرض التحقق من صلاحية الـ Admin أولاً قبل تعديل عتبات الحساسات أو الأدوار أو جهات الطوارئ وتمرير كائن `SystemConfig` عبر `MQTT`. |
+| **3** | **Activity 3:** Security Profile & Mode Management | `UC-05`, `UC-12` | `Homeowner / Family Member` \| `Central IoT Hub` \| `Zone Sensors & Audit DB` | 4-Way Profile Decision (`[disarmed]`, `[home]`, `[away]`, `[night]`), Merge Node, Activity Final (`◉`). | يتيح لصاحب المنزل وأفراد العائلة التبديل بين أنماط الأمان الأربعة، وتطبيق حالة الحساسات، وتسجيل التغيير في سجل التدقيق. |
+| **4** | **Activity 4:** Smart Door Control, Alarm Silence & Guest Temp PIN Access | `UC-06`, `UC-07`, `UC-12` | `Resident / Guest` \| `Access Controller` \| `Smart Lock, Siren & Audit DB` | Channel Decision (`[resident app]`, `[guest PIN]`), 3-Action Sub-Decision, `TLS 1.3 / AES-256` Check, Time-Window Guard (`[valid]` / `[expired/invalid]`), Merge. | يغطي إجراءات السكان المشفرة (فتح الباب، إصدار PIN للضيف، كتم الإنذار) بالتوازي مع تحقق لوحة المفاتيح من صلاحية الوقت للضيوف. |
+| **5** | **Activity 5:** Environmental Hazard Detection & Concurrent Mitigation | `UC-08`, `UC-10`, `UC-12` | `Env. Sensors (IoT)` \| `Edge Central Hub (<500ms)` \| `Actuators, Alerts & Responder` | Object Node (`telemetry : SensorData`), Cross-Check Decision (`[normal]` / `[hazard]`), Flow Final (`⊗`), **4-Branch Concurrent `FORK` & `JOIN` Bars**. | يوضح التحقق المتقاطع للبيانات، والتنفيذ المتوازي لـ $4$ مسارات (`FORK`/`JOIN`): غلق الغاز والكهرباء، الرشاشات والسرينة والمخارج، تنبيهات `<2s`، واستدعاء الطوارئ. |
+| **6** | **Activity 6:** Perimeter Intrusion Detection & Live Video Verification | `UC-09`, `UC-10`, `UC-11`, `UC-12` | `PIR & Door Sensors` \| `Hub & Zone Camera` \| `Homeowner & Responder` | Armed State Guard (`[armed]` / `[disarmed]`), Flow Final (`⊗`), Concurrent `FORK` & `JOIN` (`Capture Snapshot` & `Stream Live Video`), Threat Decision (`[confirmed]` / `[false alarm]`), Merge. | ينمذج رصد اختراق المحيط، والتقاط الصور والبث المباشر بالتوازي للتحقق البصري، ثم استدعاء الأمن/الشرطة أو كتم الإنذار والتوثيق. |
+| **7** | **Activity 7:** Automated System Diagnostics & Sensor Health Check | `UC-12` | `Central IoT Hub (Scheduler)` \| `Connected IoT Sensors` \| `Audit DB & Homeowner/Admin` | Object Node (`report : HealthTelemetry`), Health Decision (`[all healthy]` / `[sensor offline / low battery]`), Merge, Activity Final (`◉`). | ينفذ فحصاً دورياً لصحة وبطاريات جميع الحساسات عبر كائن `HealthTelemetry` مع إخطار المسؤولين فور وجود أي عطل أو بطارية منخفضة. |
 
 ---
 
-## 📐 7. Software Engineering Artifacts (هيكل المستودع)
+## 📐 7. Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)
 
-This repository is organized according to the **SDLC stages** and **UML course sections**:
+This repository is organized to reflect the **SDLC stages** and **BFCAI Software Engineering Lab Sections**:
 
 ```text
+├── Presentation/
+│   └── Safety-Home-System-Presentation.pdf     # Complete 19-slide SE Presentation (Scope, FR/NFR, UCs & 7 Activities)
 ├── 01-Requirements/
-│   ├── SRS_Document.pdf                 # Functional & Non-Functional Requirements (Section 1)
-│   └── Risk_Analysis.md                 # Safety-critical hazard & mitigation matrix
+│   ├── SRS_Document.pdf                        # Problem Statement, Objectives, RBAC, 10 FRs & 7 Quantifiable NFRs
+│   └── Risk_Analysis.md                        # Safety-critical hazard & mitigation matrix
 ├── 02-System-Design-UML/
-│   ├── 1_Hardware_Software_Architecture.png
-│   ├── 2_Use_Case_Diagram.png           # Actors, Boundary, Include/Extend/Generalization (Section 2)
-│   ├── 3_Use_Case_Descriptions.md       # Structured scenario tables UC-01 to UC-05 (Section 2)
-│   ├── 4_Activity_Diagram.png           # Multi-swimlane emergency workflow & Fork/Join (Section 3)
-│   ├── 5_Class_Diagram.png              # Static OOP structure & relationships (Section 4)
-│   ├── 6_Sequence_Diagram.png           # Time-ordered lifelines & alt/loop/opt fragments (Section 5)
-│   └── 7_State_Machine_Diagram.png      # Normal -> Detection -> Action -> Resolved
+│   ├── Use-Case/
+│   │   ├── SafeHome_Use_Case_Diagram.png       # 5 Actors, 12 UCs, Association, «include», «extend», Generalization
+│   │   └── Use_Case_Scenarios_UC01_to_UC12.md  # Full tabular specifications for UC-01 to UC-12
+│   ├── Activity-Diagrams/
+│   │   ├── Activity_1_Login_2FA_RBAC.png       # UC-01, UC-02, UC-03
+│   │   ├── Activity_2_Admin_Config.png         # UC-04, UC-12
+│   │   ├── Activity_3_Security_Modes.png       # UC-05, UC-12
+│   │   ├── Activity_4_Smart_Locks_GuestPIN.png # UC-06, UC-07, UC-12
+│   │   ├── Activity_5_Env_Hazard_Mitigation.png# UC-08, UC-10, UC-12 (4-Way FORK/JOIN)
+│   │   ├── Activity_6_Intrusion_Live_Video.png # UC-09, UC-10, UC-11, UC-12 (2-Way FORK/JOIN)
+│   │   └── Activity_7_Diagnostics_Health.png   # UC-12 (HealthTelemetry)
+│   ├── Class-Diagram/                          # Upcoming (Section 4)
+│   └── Sequence-Diagrams/                      # Upcoming (Section 5)
 ├── 03-UI-and-Prototypes/
-│   ├── Blynk_Mobile_UI_Screenshots/     # Mobile dashboard & emergency button views
-│   └── Landing_Page_Preview.png         # Web interface preview
+│   └── Landing_Page_&_Dashboard_Previews/      # Web & Mobile UI (EN/AR RTL) previews
 ├── 04-Testing-and-QA/
-│   └── Test_Cases_Report.md             # Input -> Run -> Observe -> Compare -> Fix (Section 1)
+│   └── Test_Cases_Report.md                    # Input -> Run -> Observe -> Compare -> Fix
 └── README.md
 ```
 
-| Folder / Deliverable (المخرج) | Engineering Contents (EN) | محتويات المخرج بالعربية |
+| Deliverable / Folder (المخرج) | Engineering Contents (EN) | محتويات المخرج بالعربية |
 | :--- | :--- | :--- |
-| 📁 `01-Requirements/` | Formal SRS document (Functional & Non-Functional Requirements) and safety-critical Risk Analysis matrix. | وثيقة متطلبات النظام الرسمية (`SRS`) شاملة المتطلبات الوظيفية وغير الوظيفية، ومصفوفة تحليل المخاطر. |
-| 📁 `02-System-Design-UML/` | High-resolution architectural and UML 2.5 diagrams (`Use Case`, `Activity`, `Class`, `Sequence`, `State Machine`) + Scenario Tables. | رسومات البنية المعمارية ومخططات `UML` القياسية الخمسة المشروحة في السكاشن مع جداول توصيف السيناريوهات. |
-| 📁 `03-UI-and-Prototypes/` | Screenshots of the Blynk IoT mobile interface, emergency call button, and web landing page previews. | لقطات شاشة لواجهة تطبيق الموبايل `Blynk`، زر الطوارئ، وتصميم صفحة الهبوط التسويقية للمشروع. |
-| 📁 `04-Testing-and-QA/` | Structured test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار (`Test Cases`) للحساسات والـ Relays والتطبيق وفق خطوات الاختبار الخمس في المحاضرة الأولى. |
-| 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح وتوضيح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
+| 📊 `Safety-Home-System-Presentation.pdf` | Official 19-page presentation detailing Overview, Problem Statement, Objectives, RBAC Roles, 10 FRs, 7 NFRs, System Use Case Diagram, 12 Scenarios, and 7 Activity Diagrams. | العرض التقديمي الرسمي (19 صفحة) شامل النظرة العامة، المشكلة، الأهداف، أدوار RBAC، المتطلبات، مخطط وجداول Use Case الـ 12، ومخططات الأنشطة السبعة. |
+| 📁 `01-Requirements/` | Formal SRS specifications (10 FRs & 7 quantifiable NFRs) and safety-critical Risk Analysis matrix. | وثيقة المتطلبات الرسمية (`SRS`) شاملة الـ 10 متطلبات وظيفية والـ 7 غير وظيفية القابلة للقياس وتحليل المخاطر. |
+| 📁 `02-System-Design-UML/` | Verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Class & Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلدات `Class` و`Sequence` القادمة. |
+| 📁 `04-Testing-and-QA/` | Verification and test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار والتحقق من الأداء والأمان وفق دورة الاختبار الخمسية. |
+| 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Recorded video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
 
 ---
 
@@ -261,7 +264,7 @@ All software engineering methodologies, SRS structures, and UML 2.5 diagrams in 
 
 | Reference / Resource (المصدر) | Link (الرابط) | Content Summary (EN) | ملخص المحتوى بالعربية |
 | :--- | :--- | :--- | :--- |
-| 📂 **Eng. Sohaila Amr — Sections Drive** | [Google Drive — Eng. Sohaila Amr](https://drive.google.com/drive/folders/1Cc5uqR_4g4JoxBAv0JILOPmbJsHCVlBW) | Covers Session 1 Intro to SE & SDLC, Section 2 UML Use Case Diagrams & Scenario Tables, Section 3 Activity Diagrams, Section 4 Class Diagrams, and Section 5 Sequence Diagrams. | يحتوي على شرح السكاشن من الأول للخامس: مقدمة هندسة البرمجيات ودورة حياة النظام، مخطط وجداول `Use Case`، ومخططات `Activity` و`Class` و`Sequence`. |
+| 📂 **Eng. Sohila Amr — Sections Drive** | [Google Drive — Eng. Sohila Amr](https://drive.google.com/drive/folders/1Cc5uqR_4g4JoxBAv0JILOPmbJsHCVlBW) | Covers Session 1 Intro to SE & SDLC, Section 2 UML Use Case Diagrams & Scenario Tables, Section 3 Activity Diagrams, Section 4 Class Diagrams, and Section 5 Sequence Diagrams. | يحتوي على شرح السكاشن من الأول للخامس: مقدمة هندسة البرمجيات ودورة حياة النظام، مخطط وجداول `Use Case`، ومخططات `Activity` و`Class` و`Sequence`. |
 | 📂 **Eng. Roaa Ayman — Sections Drive** | [Google Drive — Eng. Roaa Ayman](https://drive.google.com/drive/folders/1G5Roq_Mc2sT9voUAzNUp9cH9soFu9CqV) | Covers Section 3 Activity Diagram, Section 4 Class Diagram, Section 5 Sequence Diagram, and Approved Modeling Tools. | يحتوي على ملفات شرح وتطبيقات السكشن الثالث والرابع والخامس وأدوات النمذجة الهندسية المعتمدة. |
 | 🛠️ **Draw.io (diagrams.net)** | [Open Draw.io Online](https://app.diagrams.net/) | Free web-based UML 2.5 diagramming tool used for building system models. | أداة الرسم الهندسي المجانية عبر المتصفح لبناء مخططات `UML` الخاصة بالمشروع. |
 | 🛠️ **Wondershare EdrawMax UML** | [EdrawMax UML Tool](https://edraw.wondershare.com/edraw-uml.html) | Desktop & online professional UML modeling software recommended in lab sections. | برنامج تصميم مخططات `UML` الاحترافي الموصى به في سكاشن المادة. |
@@ -287,6 +290,6 @@ All software engineering methodologies, SRS structures, and UML 2.5 diagrams in 
 
 <div align="center">
   <b>Academic Supervision (تحت إشراف):</b><br/>
-  👨‍🏫 <b>Dr. Ahmed Yousry (د. أحمد يسري)</b> &nbsp;|&nbsp; 👩‍💻 <b>Eng. Sohaila Amr (م. سهيلة عمرو)</b><br/>
+  👨‍🏫 <b>Dr. Ahmed Yousry (د. أحمد يسري)</b> &nbsp;|&nbsp; 👩‍💻 <b>Eng. Sohila Amr (م. سهيلة عمرو)</b><br/>
   <i>Software Engineering Course — Faculty of Computers and Artificial Intelligence, Benha University (2026)</i>
 </div>
