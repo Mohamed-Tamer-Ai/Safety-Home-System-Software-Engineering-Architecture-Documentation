@@ -14,6 +14,7 @@
 [![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **EN:** **Safety Home (SafeHome)** is an integrated, IoT-enabled web and mobile platform designed to transform traditional residences into proactive, intelligent, and secure living environments. The system continuously monitors critical environmental and physical parameters—including **smoke, fire, rapid heat spikes, toxic/flammable gas leaks (LPG/CO), water flooding, and unauthorized intrusions**—executing automated local countermeasures in under $500\text{ ms}$ while dispatching multi-channel alerts within $2\text{ s}$. Access is strictly governed by **Role-Based Access Control (RBAC)** and **Two-Factor Authentication (2FA)**, with **TLS 1.3 / AES-256** end-to-end encryption and immutable audit logging, targeting a $90\%$ **reduction in emergency response latency**.  
 > **AR:** **Safety Home (SafeHome)** هو منصة متكاملة لإنترنت الأشياء (ويب وموبايل) تهدف إلى تحويل المنازل التقليدية إلى بيئات ذكية وآمنة واستباقية. يراقب النظام باستمرار المؤشرات البيئية والأمنية الحرجة—بما في ذلك **الدخان، الحرائق، ارتفاع الحرارة المفاجئ، تسريبات الغازات السامة والقابلة للاشتعال (LPG/CO)، تسرب المياه، ومحاولات التسلل غير المصرح بها**—وينفذ إجراءات حماية محلية آلية في أقل من $500\text{ ms}$ مع إرسال تنبيهات متعددة القنوات خلال ثانيتين ($2\text{ s}$)، وذلك تحت حماية **التحكم في الصلاحيات حسب الدور (RBAC)** و**المصادقة الثنائية (2FA)** وتشفير **TLS 1.3 / AES-256** وسجل تدقيق غير قابل للتعديل، بهدف **تقليل زمن الاستجابة للطوارئ بنسبة** $90\%$.
@@ -45,6 +46,7 @@
 7. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-7-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
 8. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-8-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
 9. [Project Team — Team #5 (أعضاء الفريق)](#-9-project-team--team-5-أعضاء-الفريق)
+10. [License (الترخيص)](#-10-license-الترخيص)
 
 ---
 
@@ -251,6 +253,7 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 │   └── Landing_Page_&_Dashboard_Previews/      # Web & Mobile UI (EN/AR RTL) previews
 ├── 04-Testing-and-QA/
 │   └── Test_Cases_Report.md                    # Input -> Run -> Observe -> Compare -> Fix
+├── LICENSE                                     # MIT Open-Source License
 └── README.md
 ```
 
@@ -261,6 +264,7 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 | 📁 `02-System-Design-UML/` | Verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Class & Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلدات `Class` و`Sequence` القادمة. |
 | 📁 `04-Testing-and-QA/` | Verification and test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار والتحقق من الأداء والأمان وفق دورة الاختبار الخمسية. |
 | 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Recorded video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
+| 📜 **[`LICENSE`](LICENSE)** | MIT Open-Source License governing reuse and attribution of the documentation and architecture artifacts. | رخصة المصدر المفتوح (`MIT License`) المنظمة لإعادة الاستخدام وحقوق الملكية الفكرية للفريق. |
 
 ---
 
@@ -291,6 +295,14 @@ All software engineering methodologies, SRS structures, and UML 2.5 diagrams in 
 | **5** | **مريم محمد محمد لطفى صالح** | Mariam Mohamed Mohamed Lotfy | سكشن 3 | رقم 16 |
 | **6** | **معاذ ابراهيم عطيه عبد السلام** | Mooaz Ebrahiem Attia | سكشن 3 | رقم 17 |
 | **7** | **هبه الله محمد على فارس** | Heba Allah Mohamed Ali Fares | سكشن 4 | رقم 5 |
+
+---
+
+## 📜 10. License (الترخيص)
+
+| License | English Summary | الملخص بالعربية |
+| :---: | :--- | :--- |
+| **MIT License** | This project and its Software Engineering documentation are licensed under the **[MIT License](LICENSE)** — Copyright © 2026 **BFCAI Software Engineering Team #5 (Mohamed Tamer Elsheikh & Team)**. You are free to use, copy, modify, and distribute this work with proper attribution. | هذا المشروع وملفات التوثيق الهندسي الخاصة به مرخصة بموجب **[رخصة MIT](LICENSE)** — جميع الحقوق محفوظة © 2026 لـ **فريق هندسة البرمجيات رقم 5 (BFCAI)**. يُسمح بالاستخدام والتعديل والمشاركة مجاناً مع ذكر المصدر وحقوق الفريق. |
 
 ---
 
