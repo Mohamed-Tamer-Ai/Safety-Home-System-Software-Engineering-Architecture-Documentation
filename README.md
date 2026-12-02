@@ -1,4 +1,8 @@
 <div align="center">
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/d5d2e4ad-54e2-455c-9f08-e8c142fe256d" />
+</div>
+
+<div align="center">
   <img width="822" height="711" alt="Safety Home System" src="https://github.com/user-attachments/assets/fcb4402e-3c98-46aa-9a4a-b676980ef016" />
 </div>
 
