@@ -10,7 +10,7 @@
 
 [![Platform](https://img.shields.io/badge/Architecture-IoT%20Edge%20Hub%20%7C%20MQTT%20%7C%20Web%20%26%20Mobile-blue)](#)
 [![Security](https://img.shields.io/badge/Security-RBAC%20%7C%202FA%20%7C%20TLS%201.3%20%26%20AES--256-00C7B7)](#)
-[![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%20Activity%20%7C%20Class-purple)](#)
+[![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%20Class%20%7C%207%20Activity%20Diagrams-purple)](#)
 [![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
@@ -25,7 +25,7 @@
 - **Institution (الكلية):** Faculty of Computers and Artificial Intelligence — Benha University (BFCAI) • *Third Year (Artificial Intelligence Department)*
 
 📌 **Current Deliverable Milestone (التسليم الحالي — Team #5):**
-- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**, and **UML Class Diagram**.
+- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, **UML Class Diagram**, and **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**.
 - 🔄 **Next Sprint (Upcoming):** UML Sequence Diagrams (Section 5) & Refinement.
 
 🔗 **Quick Project Links (روابط المشروع السريعة):**
@@ -42,8 +42,8 @@
 3. [System Architecture & Technology Stack (البنية المعمارية والتقنيات)](#-3-system-architecture--technology-stack-البنية-المعمارية-والتقنيات)
 4. [Requirements Engineering — 10 FRs & 7 NFRs (هندسة المتطلبات)](#-4-requirements-engineering--10-frs--7-nfrs-هندسة-المتطلبات)
 5. [UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)](#-5-uml-use-case-model--12-detailed-scenarios-مخطط-وجداول-حالات-الاستخدام)
-6. [UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)](#-6-uml-activity-diagrams-suite--7-verified-workflows-مخططات-الأنشطة-السبعة)
-7. [UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)](#-7-uml-class-diagram--domain--architecture-model-مخطط-الفئات-والكيانات)
+6. [UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)](#-6-uml-class-diagram--domain--architecture-model-مخطط-الفئات-والكيانات)
+7. [UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)](#-7-uml-activity-diagrams-suite--7-verified-workflows-مخططات-الأنشطة-السبعة)
 8. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-8-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
 9. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-9-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
 10. [Project Team — Team #5 (أعضاء الفريق)](#-10-project-team--team-5-أعضاء-الفريق)
@@ -257,138 +257,9 @@ flowchart LR
 
 ---
 
-## 🔄 6. UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)
+## 🏛️ 6. UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)
 
-### 6.1 Visualized Key Activity Workflows (تصوير مسارات الأنشطة الرئيسية)
-
-#### A. Activity 1: User Login, 2FA & RBAC Verification (`UC-01`, `UC-02`, `UC-03`)
-
-```mermaid
-flowchart TB
-    subgraph Lane1["Homeowner / Family Member"]
-        S1(["Start"]) --> A1["Open SafeHome App"]
-        A1 --> M1{"Enter Credentials and 2FA"}
-        D2{"Auth Result"}
-        A3["Display Auth Error UC-03"]
-        A4["Cancel Login"]
-        E1(["End"])
-    end
-
-    subgraph Lane2["SafeHome App"]
-        A2["Encrypt and Send Payload"]
-    end
-
-    subgraph Lane3["Auth and RBAC Server"]
-        V1["Validate Hashed Password"]
-        V2["Verify 2FA Token UC-02"]
-        D1{"Valid Credentials and 2FA"}
-        V3["Load RBAC Profile and Log"]
-        V4["Display Role Dashboard"]
-        E2(["End"])
-    end
-
-    M1 --> A2 --> V1 --> V2 --> D1
-    D1 -->|"invalid"| A3 --> D2
-    D2 -->|"retry"| M1
-    D2 -->|"cancel"| A4 --> E1
-    D1 -->|"valid"| V3 --> V4 --> E2
-```
-
-#### B. Activity 5: Environmental Hazard Detection & Concurrent Mitigation (`UC-08`, `UC-10`, `UC-12`)
-
-```mermaid
-flowchart TB
-    subgraph Lane1["Environmental Sensors IoT"]
-        S1(["Start"]) --> E1["Stream Smoke, Heat, Gas and Water Data"]
-        O1["Object: telemetry SensorData"]
-    end
-
-    subgraph Lane2["Edge Central Hub Under 500ms"]
-        H1["Cross-Verify Multi-Sensor"]
-        D1{"Hazard Confirmed"}
-        H2["Update Safe Status"]
-        EF(["Flow End"])
-        F1["FORK Concurrent Mitigation"]
-        J1["JOIN Mitigation Complete"]
-    end
-
-    subgraph Lane3["Actuators, Alerts and Responder"]
-        M1["Close Gas Valve and Cut Non-Essential Power"]
-        M2["Activate Sprinklers, Sirens and Unlock Exits"]
-        M3["Send Push, SMS and Email Alerts Under 2s"]
-        M4["Dispatch Distress Signal to Responder"]
-        L1["Write Audit Log UC-12"]
-        AF(["End"])
-    end
-
-    S1 --> E1 --> O1 --> H1 --> D1
-    D1 -->|"normal"| H2 --> EF
-    D1 -->|"hazard"| F1
-    F1 --> M1 --> J1
-    F1 --> M2 --> J1
-    F1 --> M3 --> J1
-    F1 --> M4 --> J1
-    J1 --> L1 --> AF
-```
-
-#### C. Activity 6: Perimeter Intrusion Detection & Live Video Verification (`UC-09`, `UC-10`, `UC-11`, `UC-12`)
-
-```mermaid
-flowchart TB
-    subgraph Lane1["PIR and Door Sensors"]
-        S1(["Start"]) --> P1["Detect Motion or Door Breach"]
-        D1{"Security Mode Armed"}
-        P2["Ignore Routine Motion"]
-        EF(["Flow End"])
-    end
-
-    subgraph Lane2["Hub and Zone Camera"]
-        C1["Flag Breach and Sound Siren"]
-        F1["FORK Camera Verification"]
-        C2["Capture Snapshot"]
-        C3["Stream Live Video"]
-        J1["JOIN Verification Ready"]
-    end
-
-    subgraph Lane3["Homeowner and Responder"]
-        U1["Verify Threat on Live Video"]
-        D2{"Threat Status"}
-        U2["Dispatch Security or Police"]
-        M1{"Merge Flow"}
-        U3["Silence Siren and Log Event UC-12"]
-        AF(["End"])
-    end
-
-    S1 --> P1 --> D1
-    D1 -->|"disarmed"| P2 --> EF
-    D1 -->|"armed"| C1 --> F1
-    F1 --> C2 --> J1
-    F1 --> C3 --> J1
-    J1 --> U1 --> D2
-    D2 -->|"confirmed"| U2 --> M1
-    D2 -->|"false alarm"| M1
-    M1 --> U3 --> AF
-```
-
-### 6.2 Complete 7-Activity Reference Matrix (`Activity 1` to `Activity 7`)
-
-Every Use Case (`UC-01` through `UC-12`) is mapped to **7 complete, multi-swimlane UML Activity Diagrams** incorporating formal UML 2.5 constructs (`Initial/Activity Final/Flow Final Nodes`, `Decision/Merge Nodes`, `Guard Conditions`, `Object Nodes`, and `Fork/Join Synchronization Bars`):
-
-| # | Activity Diagram Name | Covered UCs | Swimlanes (Exact Partitions) | Verified UML 2.5 Constructs Drawn (EN) | ملخص تدفق العملية بالعربية |
-| :-: | :--- | :---: | :--- | :--- | :--- |
-| **1** | **Activity 1:** User Login, 2FA & RBAC Verification | `UC-01`, `UC-02`, `UC-03` | `Homeowner / Family Member` \| `SafeHome App` \| `Auth & RBAC Server` | Merge Node, 2 Decisions, Guarded `[retry]` / `[cancel]` Loop, 2 Activity Finals. | يوضح مسار تسجيل الدخول، التحقق من كلمة المرور المشفرة و`2FA`، معالجة الفشل (`[retry]` / `[cancel]`)، وتحميل لوحة التحكم. |
-| **2** | **Activity 2:** Admin System, Sensor & Role Configuration | `UC-04`, `UC-12` | `Homeowner (Primary Admin)` \| `Central IoT Hub (MQTT)` \| `Sensors & Audit DB` | RBAC Guard (`[authorized]` / `[denied]`), 3-Way Config Decision (`[thresholds]`, `[user roles]`, `[contacts]`), Merge, Object Node (`config : SystemConfig`). | يفرض التحقق من صلاحية الـ Admin أولاً قبل تعديل عتبات الحساسات أو الأدوار أو جهات الطوارئ وتمرير كائن `SystemConfig` عبر `MQTT`. |
-| **3** | **Activity 3:** Security Profile & Mode Management | `UC-05`, `UC-12` | `Homeowner / Family Member` \| `Central IoT Hub` \| `Zone Sensors & Audit DB` | 4-Way Profile Decision (`[disarmed]`, `[home]`, `[away]`, `[night]`), Merge Node, Activity Final. | يتيح لصاحب المنزل وأفراد العائلة التبديل بين أنماط الأمان الأربعة، وتطبيق حالة الحساسات، وتسجيل التغيير في سجل التدقيق. |
-| **4** | **Activity 4:** Smart Door Control, Alarm Silence & Guest Temp PIN Access | `UC-06`, `UC-07`, `UC-12` | `Resident / Guest` \| `Access Controller` \| `Smart Lock, Siren & Audit DB` | Channel Decision (`[resident app]`, `[guest PIN]`), 3-Action Sub-Decision, `TLS 1.3 / AES-256` Check, Time-Window Guard (`[valid]` / `[expired/invalid]`), Merge. | يغطي إجراءات السكان المشفرة (فتح الباب، إصدار PIN للضيف، كتم الإنذار) بالتوازي مع تحقق لوحة المفاتيح من صلاحية الوقت للضيوف. |
-| **5** | **Activity 5:** Environmental Hazard Detection & Concurrent Mitigation | `UC-08`, `UC-10`, `UC-12` | `Env. Sensors (IoT)` \| `Edge Central Hub (<500ms)` \| `Actuators, Alerts & Responder` | Object Node (`telemetry : SensorData`), Cross-Check Decision (`[normal]` / `[hazard]`), Flow Final, **4-Branch Concurrent `FORK` & `JOIN` Bars**. | يوضح التحقق المتقاطع للبيانات، والتنفيذ المتوازي لـ $4$ مسارات (`FORK`/`JOIN`): غلق الغاز والكهرباء، الرشاشات والسرينة والمخارج، تنبيهات `<2s`، واستدعاء الطوارئ. |
-| **6** | **Activity 6:** Perimeter Intrusion Detection & Live Video Verification | `UC-09`, `UC-10`, `UC-11`, `UC-12` | `PIR & Door Sensors` \| `Hub & Zone Camera` \| `Homeowner & Responder` | Armed State Guard (`[armed]` / `[disarmed]`), Flow Final, Concurrent `FORK` & `JOIN` (`Capture Snapshot` & `Stream Live Video`), Threat Decision (`[confirmed]` / `[false alarm]`), Merge. | ينمذج رصد اختراق المحيط، والتقاط الصور والبث المباشر بالتوازي للتحقق البصري، ثم استدعاء الأمن/الشرطة أو كتم الإنذار والتوثيق. |
-| **7** | **Activity 7:** Automated System Diagnostics & Sensor Health Check | `UC-12` | `Central IoT Hub (Scheduler)` \| `Connected IoT Sensors` \| `Audit DB & Homeowner/Admin` | Object Node (`report : HealthTelemetry`), Health Decision (`[all healthy]` / `[sensor offline / low battery]`), Merge, Activity Final. | ينفذ فحصاً دورياً لصحة وبطاريات جميع الحساسات عبر كائن `HealthTelemetry` مع إخطار المسؤولين فور وجود أي عطل أو بطارية منخفضة. |
-
----
-
-## 🏛️ 7. UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)
-
-### 7.1 Visualized SafeHome Class Diagram (مخطط الفئات للنظام)
+### 6.1 Visualized SafeHome Class Diagram (مخطط الفئات للنظام)
 
 ```mermaid
 classDiagram
@@ -528,7 +399,7 @@ classDiagram
     EmergencyResponder "0..*" --> "1..*" AlertNotification : receives
 ```
 
-### 7.2 Key Class Diagram Relationships & Multiplicity Rules (علاقات الفئات والتعددية)
+### 6.2 Key Class Diagram Relationships & Multiplicity Rules (علاقات الفئات والتعددية)
 
 | Relationship Type | Connected Classes | Multiplicity | Engineering Meaning (EN / AR) |
 | :--- | :--- | :---: | :--- |
@@ -537,6 +408,273 @@ classDiagram
 | **Composition (`*--`)** | `HomeSystem` ◆── `SmartDevice` | `1` to `1..*` | Connected devices belong to the central hub lifecycle / إدارة الحساسات والمشغلات بواسطة المحور المركزي. |
 | **Association (`-->`)** | `HomeSystem` ──▶ `AlertNotification` & `AuditLogEntry` | `1` to `1..*` | Every confirmed hazard, access event, or diagnostic check generates alerts and immutable audit logs / إصدار التنبيهات وحفظ السجلات غير القابلة للتعديل. |
 | **Association (`-->`)** | `GuestUser` ──▶ `SmartDoorLock` | `0..*` to `1` | Guests unlock authorized entry doors using time-bound temporary PINs / دخول الضيوف برمز مؤقت مقيد بالوقت. |
+
+---
+
+## 🔄 7. UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)
+
+### 7.1 Visualized All 7 Activity Workflows (تصوير مخططات الأنشطة السبعة كاملة)
+
+#### Activity 1: User Login, 2FA & RBAC Verification (`UC-01`, `UC-02`, `UC-03`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Homeowner / Family Member"]
+        S1(["Start"]) --> A1["Open SafeHome App"]
+        A1 --> M1{"Enter Credentials and 2FA"}
+        D2{"Auth Result"}
+        A3["Display Auth Error UC-03"]
+        A4["Cancel Login"]
+        E1(["End"])
+    end
+
+    subgraph Lane2["SafeHome App"]
+        A2["Encrypt and Send Payload"]
+    end
+
+    subgraph Lane3["Auth and RBAC Server"]
+        V1["Validate Hashed Password"]
+        V2["Verify 2FA Token UC-02"]
+        D1{"Valid Credentials and 2FA"}
+        V3["Load RBAC Profile and Log"]
+        V4["Display Role Dashboard"]
+        E2(["End"])
+    end
+
+    M1 --> A2 --> V1 --> V2 --> D1
+    D1 -->|"invalid"| A3 --> D2
+    D2 -->|"retry"| M1
+    D2 -->|"cancel"| A4 --> E1
+    D1 -->|"valid"| V3 --> V4 --> E2
+```
+
+#### Activity 2: Admin System, Sensor & Role Configuration (`UC-04`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Homeowner Primary Admin"]
+        S2(["Start"]) --> C1["Open System Settings"]
+        D21{"RBAC Authorized"}
+        C2["Show Access Denied"]
+        EF2(["Flow End"])
+        C3["Select Config Target"]
+        D22{"Config Type"}
+    end
+
+    subgraph Lane2["Central IoT Hub MQTT"]
+        H21["Update Sensor Thresholds"]
+        H22["Update User Roles and Guest Access"]
+        H23["Update Emergency Contacts"]
+        M21{"Merge Config"}
+        O21["Object: config SystemConfig"]
+        H24["Publish Config over MQTT TLS 1.3"]
+    end
+
+    subgraph Lane3["Sensors and Audit DB"]
+        S21["Apply Thresholds to Nodes"]
+        L21["Write Config Audit Log UC-12"]
+        AF2(["End"])
+    end
+
+    S2 --> C1 --> D21
+    D21 -->|"denied"| C2 --> EF2
+    D21 -->|"authorized"| C3 --> D22
+    D22 -->|"thresholds"| H21 --> M21
+    D22 -->|"user roles"| H22 --> M21
+    D22 -->|"contacts"| H23 --> M21
+    M21 --> O21 --> H24 --> S21 --> L21 --> AF2
+```
+
+#### Activity 3: Security Profile & Mode Management (`UC-05`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Homeowner / Family Member"]
+        S3(["Start"]) --> P31["Open Security Modes Panel"]
+        P31 --> D31{"Select Security Mode"}
+    end
+
+    subgraph Lane2["Central IoT Hub"]
+        H31["Set Mode Disarmed"]
+        H32["Set Mode Home Perimeter Active"]
+        H33["Set Mode Away All Active"]
+        H34["Set Mode Night Entry and Ground"]
+        M31{"Merge Mode"}
+        H35["Update UI Status Indicator"]
+    end
+
+    subgraph Lane3["Zone Sensors and Audit DB"]
+        Z31["Arm or Disarm Zone Sensors"]
+        L31["Record Mode Change in Audit DB UC-12"]
+        AF3(["End"])
+    end
+
+    S3 --> P31 --> D31
+    D31 -->|"disarmed"| H31 --> M31
+    D31 -->|"home"| H32 --> M31
+    D31 -->|"away"| H33 --> M31
+    D31 -->|"night"| H34 --> M31
+    M31 --> Z31 --> H35 --> L31 --> AF3
+```
+
+#### Activity 4: Smart Door Control, Alarm Silence & Guest Temp PIN Access (`UC-06`, `UC-07`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Resident / Guest"]
+        S4(["Start"]) --> D41{"Access Channel"}
+        R41["Select Door or Alarm Action"]
+        D42{"Action Type"}
+        G41["Enter Temp PIN on Keypad"]
+        D43{"PIN and Time Window Valid"}
+        G42["Reject PIN and Alert"]
+        EF4(["Flow End"])
+    end
+
+    subgraph Lane2["Access Controller"]
+        A41["Send Lock or Unlock Command"]
+        A42["Generate Time-Bound Guest PIN"]
+        A43["Issue Silence Alarm Command"]
+        M41{"Merge Command"}
+        A44["Encrypt Payload TLS 1.3 and AES-256"]
+    end
+
+    subgraph Lane3["Smart Lock, Siren and Audit DB"]
+        L41["Execute Actuator or Keypad Unlock"]
+        L42["Write Access Audit Log UC-12"]
+        AF4(["End"])
+    end
+
+    S4 --> D41
+    D41 -->|"resident app"| R41 --> D42
+    D42 -->|"lock / unlock"| A41 --> M41
+    D42 -->|"guest PIN"| A42 --> M41
+    D42 -->|"silence alarm"| A43 --> M41
+    M41 --> A44 --> L41 --> L42 --> AF4
+
+    D41 -->|"guest PIN"| G41 --> D43
+    D43 -->|"expired / invalid"| G42 --> EF4
+    D43 -->|"valid"| L41
+```
+
+#### Activity 5: Environmental Hazard Detection & Concurrent Mitigation (`UC-08`, `UC-10`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Environmental Sensors IoT"]
+        S5(["Start"]) --> E51["Stream Smoke, Heat, Gas and Water Data"]
+        O51["Object: telemetry SensorData"]
+    end
+
+    subgraph Lane2["Edge Central Hub Under 500ms"]
+        H51["Cross-Verify Multi-Sensor"]
+        D51{"Hazard Confirmed"}
+        H52["Update Safe Status"]
+        EF5(["Flow End"])
+        F51["FORK Concurrent Mitigation"]
+        J51["JOIN Mitigation Complete"]
+    end
+
+    subgraph Lane3["Actuators, Alerts and Responder"]
+        M51["Close Gas Valve and Cut Non-Essential Power"]
+        M52["Activate Sprinklers, Sirens and Unlock Exits"]
+        M53["Send Push, SMS and Email Alerts Under 2s"]
+        M54["Dispatch Distress Signal to Responder"]
+        L51["Write Audit Log UC-12"]
+        AF5(["End"])
+    end
+
+    S5 --> E51 --> O51 --> H51 --> D51
+    D51 -->|"normal"| H52 --> EF5
+    D51 -->|"hazard"| F51
+    F51 --> M51 --> J51
+    F51 --> M52 --> J51
+    F51 --> M53 --> J51
+    F51 --> M54 --> J51
+    J51 --> L51 --> AF5
+```
+
+#### Activity 6: Perimeter Intrusion Detection & Live Video Verification (`UC-09`, `UC-10`, `UC-11`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["PIR and Door Sensors"]
+        S6(["Start"]) --> P61["Detect Motion or Door Breach"]
+        D61{"Security Mode Armed"}
+        P62["Ignore Routine Motion"]
+        EF6(["Flow End"])
+    end
+
+    subgraph Lane2["Hub and Zone Camera"]
+        C61["Flag Breach and Sound Siren"]
+        F61["FORK Camera Verification"]
+        C62["Capture Snapshot"]
+        C63["Stream Live Video"]
+        J61["JOIN Verification Ready"]
+    end
+
+    subgraph Lane3["Homeowner and Responder"]
+        U61["Verify Threat on Live Video"]
+        D62{"Threat Status"}
+        U62["Dispatch Security or Police"]
+        M61{"Merge Flow"}
+        U63["Silence Siren and Log Event UC-12"]
+        AF6(["End"])
+    end
+
+    S6 --> P61 --> D61
+    D61 -->|"disarmed"| P62 --> EF6
+    D61 -->|"armed"| C61 --> F61
+    F61 --> C62 --> J61
+    F61 --> C63 --> J61
+    J61 --> U61 --> D62
+    D62 -->|"confirmed"| U62 --> M61
+    D62 -->|"false alarm"| M61
+    M61 --> U63 --> AF6
+```
+
+#### Activity 7: Automated System Diagnostics & Sensor Health Check (`UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Central IoT Hub Scheduler"]
+        S7(["Start"]) --> H71["Trigger Periodic Heartbeat Ping"]
+        H72["Collect Battery and Online Status"]
+        O71["Object: report HealthTelemetry"]
+        D71{"Sensor Health Status"}
+        H73["Mark Devices Healthy"]
+        M71{"Merge Diagnostics"}
+    end
+
+    subgraph Lane2["Connected IoT Sensors"]
+        SN71["Respond with Battery Level and Status"]
+    end
+
+    subgraph Lane3["Audit DB and Homeowner / Admin"]
+        A71["Alert Homeowner and Admin on Offline or Low Battery"]
+        L71["Store Health Report in Audit DB UC-12"]
+        AF7(["End"])
+    end
+
+    S7 --> H71 --> SN71 --> H72 --> O71 --> D71
+    D71 -->|"all healthy"| H73 --> M71
+    D71 -->|"sensor offline / low battery"| A71 --> M71
+    M71 --> L71 --> AF7
+```
+
+### 7.2 Complete 7-Activity Reference Matrix (`Activity 1` to `Activity 7`)
+
+Every Use Case (`UC-01` through `UC-12`) is mapped to **7 complete, multi-swimlane UML Activity Diagrams** incorporating formal UML 2.5 constructs (`Initial/Activity Final/Flow Final Nodes`, `Decision/Merge Nodes`, `Guard Conditions`, `Object Nodes`, and `Fork/Join Synchronization Bars`):
+
+| # | Activity Diagram Name | Covered UCs | Swimlanes (Exact Partitions) | Verified UML 2.5 Constructs Drawn (EN) | ملخص تدفق العملية بالعربية |
+| :-: | :--- | :---: | :--- | :--- | :--- |
+| **1** | **Activity 1:** User Login, 2FA & RBAC Verification | `UC-01`, `UC-02`, `UC-03` | `Homeowner / Family Member` \| `SafeHome App` \| `Auth & RBAC Server` | Merge Node, 2 Decisions, Guarded `[retry]` / `[cancel]` Loop, 2 Activity Finals. | يوضح مسار تسجيل الدخول، التحقق من كلمة المرور المشفرة و`2FA`، معالجة الفشل (`[retry]` / `[cancel]`)، وتحميل لوحة التحكم. |
+| **2** | **Activity 2:** Admin System, Sensor & Role Configuration | `UC-04`, `UC-12` | `Homeowner (Primary Admin)` \| `Central IoT Hub (MQTT)` \| `Sensors & Audit DB` | RBAC Guard (`[authorized]` / `[denied]`), 3-Way Config Decision (`[thresholds]`, `[user roles]`, `[contacts]`), Merge, Object Node (`config : SystemConfig`). | يفرض التحقق من صلاحية الـ Admin أولاً قبل تعديل عتبات الحساسات أو الأدوار أو جهات الطوارئ وتمرير كائن `SystemConfig` عبر `MQTT`. |
+| **3** | **Activity 3:** Security Profile & Mode Management | `UC-05`, `UC-12` | `Homeowner / Family Member` \| `Central IoT Hub` \| `Zone Sensors & Audit DB` | 4-Way Profile Decision (`[disarmed]`, `[home]`, `[away]`, `[night]`), Merge Node, Activity Final. | يتيح لصاحب المنزل وأفراد العائلة التبديل بين أنماط الأمان الأربعة، وتطبيق حالة الحساسات، وتسجيل التغيير في سجل التدقيق. |
+| **4** | **Activity 4:** Smart Door Control, Alarm Silence & Guest Temp PIN Access | `UC-06`, `UC-07`, `UC-12` | `Resident / Guest` \| `Access Controller` \| `Smart Lock, Siren & Audit DB` | Channel Decision (`[resident app]`, `[guest PIN]`), 3-Action Sub-Decision, `TLS 1.3 / AES-256` Check, Time-Window Guard (`[valid]` / `[expired/invalid]`), Merge. | يغطي إجراءات السكان المشفرة (فتح الباب، إصدار PIN للضيف، كتم الإنذار) بالتوازي مع تحقق لوحة المفاتيح من صلاحية الوقت للضيوف. |
+| **5** | **Activity 5:** Environmental Hazard Detection & Concurrent Mitigation | `UC-08`, `UC-10`, `UC-12` | `Env. Sensors (IoT)` \| `Edge Central Hub (<500ms)` \| `Actuators, Alerts & Responder` | Object Node (`telemetry : SensorData`), Cross-Check Decision (`[normal]` / `[hazard]`), Flow Final, **4-Branch Concurrent `FORK` & `JOIN` Bars**. | يوضح التحقق المتقاطع للبيانات، والتنفيذ المتوازي لـ $4$ مسارات (`FORK`/`JOIN`): غلق الغاز والكهرباء، الرشاشات والسرينة والمخارج، تنبيهات `<2s`، واستدعاء الطوارئ. |
+| **6** | **Activity 6:** Perimeter Intrusion Detection & Live Video Verification | `UC-09`, `UC-10`, `UC-11`, `UC-12` | `PIR & Door Sensors` \| `Hub & Zone Camera` \| `Homeowner & Responder` | Armed State Guard (`[armed]` / `[disarmed]`), Flow Final, Concurrent `FORK` & `JOIN` (`Capture Snapshot` & `Stream Live Video`), Threat Decision (`[confirmed]` / `[false alarm]`), Merge. | ينمذج رصد اختراق المحيط، والتقاط الصور والبث المباشر بالتوازي للتحقق البصري، ثم استدعاء الأمن/الشرطة أو كتم الإنذار والتوثيق. |
+| **7** | **Activity 7:** Automated System Diagnostics & Sensor Health Check | `UC-12` | `Central IoT Hub (Scheduler)` \| `Connected IoT Sensors` \| `Audit DB & Homeowner/Admin` | Object Node (`report : HealthTelemetry`), Health Decision (`[all healthy]` / `[sensor offline / low battery]`), Merge, Activity Final. | ينفذ فحصاً دورياً لصحة وبطاريات جميع الحساسات عبر كائن `HealthTelemetry` مع إخطار المسؤولين فور وجود أي عطل أو بطارية منخفضة. |
 
 ---
 
@@ -554,6 +692,7 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 │   ├── Use-Case/
 │   │   ├── SafeHome_Use_Case_Diagram.png       # 5 Actors, 12 UCs, Association, «include», «extend», Generalization
 │   │   └── Use_Case_Scenarios_UC01_to_UC12.md  # Full tabular specifications for UC-01 to UC-12
+│   ├── Class-Diagram/                          # Domain & Architecture Class Model
 │   ├── Activity-Diagrams/
 │   │   ├── Activity_1_Login_2FA_RBAC.png       # UC-01, UC-02, UC-03
 │   │   ├── Activity_2_Admin_Config.png         # UC-04, UC-12
@@ -562,7 +701,6 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 │   │   ├── Activity_5_Env_Hazard_Mitigation.png# UC-08, UC-10, UC-12 (4-Way FORK/JOIN)
 │   │   ├── Activity_6_Intrusion_Live_Video.png # UC-09, UC-10, UC-11, UC-12 (2-Way FORK/JOIN)
 │   │   └── Activity_7_Diagnostics_Health.png   # UC-12 (HealthTelemetry)
-│   ├── Class-Diagram/                          # Domain & Architecture Class Model
 │   └── Sequence-Diagrams/                      # Upcoming (Section 5)
 ├── 03-UI-and-Prototypes/
 │   └── Landing_Page_&_Dashboard_Previews/      # Web & Mobile UI (EN/AR RTL) previews
@@ -576,7 +714,7 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 | :--- | :--- | :--- |
 | 📊 `Safety-Home-System-Presentation.pdf` | Official 19-page presentation detailing Overview, Problem Statement, Objectives, RBAC Roles, 10 FRs, 7 NFRs, System Use Case Diagram, 12 Scenarios, and 7 Activity Diagrams. | العرض التقديمي الرسمي (19 صفحة) شامل النظرة العامة، المشكلة، الأهداف، أدوار RBAC، المتطلبات، مخطط وجداول Use Case الـ 12، ومخططات الأنشطة السبعة. |
 | 📁 `01-Requirements/` | Formal SRS specifications (10 FRs & 7 quantifiable NFRs) and safety-critical Risk Analysis matrix. | وثيقة المتطلبات الرسمية (`SRS`) شاملة الـ 10 متطلبات وظيفية والـ 7 غير وظيفية القابلة للقياس وتحليل المخاطر. |
-| 📁 `02-System-Design-UML/` | Visualized & verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), Class Diagram, plus upcoming Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، ومخطط الفئات (`Class Diagram`)، بالإضافة لمجلد `Sequence` القادم. |
+| 📁 `02-System-Design-UML/` | Visualized & verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), Class Diagram, 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، ومخطط الفئات (`Class Diagram`)، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلد `Sequence` القادم. |
 | 📁 `04-Testing-and-QA/` | Verification and test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار والتحقق من الأداء والأمان وفق دورة الاختبار الخمسية. |
 | 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Recorded video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
 | 📜 **[`LICENSE`](LICENSE)** | MIT Open-Source License governing reuse and attribution of the documentation and architecture artifacts. | رخصة المصدر المفتوح (`MIT License`) المنظمة لإعادة الاستخدام وحقوق الملكية الفكرية للفريق. |
