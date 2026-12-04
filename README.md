@@ -10,7 +10,7 @@
 
 [![Platform](https://img.shields.io/badge/Architecture-IoT%20Edge%20Hub%20%7C%20MQTT%20%7C%20Web%20%26%20Mobile-blue)](#)
 [![Security](https://img.shields.io/badge/Security-RBAC%20%7C%202FA%20%7C%20TLS%201.3%20%26%20AES--256-00C7B7)](#)
-[![UML](https://img.shields.io/badge/UML%202.5-12%20Use%20Cases%20%7C%207%20Activity%20Diagrams-purple)](#)
+[![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%20Activity%20%7C%20Class-purple)](#)
 [![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
@@ -25,8 +25,8 @@
 - **Institution (الكلية):** Faculty of Computers and Artificial Intelligence — Benha University (BFCAI) • *Third Year (Artificial Intelligence Department)*
 
 📌 **Current Deliverable Milestone (التسليم الحالي — Team #5):**
-- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, and **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**.
-- 🔄 **Next Sprint (Upcoming):** UML Class Diagram (Section 4) & UML Sequence Diagrams (Section 5).
+- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**, and **UML Class Diagram**.
+- 🔄 **Next Sprint (Upcoming):** UML Sequence Diagrams (Section 5) & Refinement.
 
 🔗 **Quick Project Links (روابط المشروع السريعة):**
 - 💻 **Documentation Repository (مستودع التوثيق الهندسي):** [Safety-Home-System-Software-Engineering-Architecture-Documentation](https://github.com/Mohamed-Tamer-Ai/Safety-Home-System-Software-Engineering-Architecture-Documentation)
@@ -43,10 +43,11 @@
 4. [Requirements Engineering — 10 FRs & 7 NFRs (هندسة المتطلبات)](#-4-requirements-engineering--10-frs--7-nfrs-هندسة-المتطلبات)
 5. [UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)](#-5-uml-use-case-model--12-detailed-scenarios-مخطط-وجداول-حالات-الاستخدام)
 6. [UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)](#-6-uml-activity-diagrams-suite--7-verified-workflows-مخططات-الأنشطة-السبعة)
-7. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-7-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
-8. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-8-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
-9. [Project Team — Team #5 (أعضاء الفريق)](#-9-project-team--team-5-أعضاء-الفريق)
-10. [License (الترخيص)](#-10-license-الترخيص)
+7. [UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)](#-7-uml-class-diagram--domain--architecture-model-مخطط-الفئات-والكيانات)
+8. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-8-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
+9. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-9-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
+10. [Project Team — Team #5 (أعضاء الفريق)](#-10-project-team--team-5-أعضاء-الفريق)
+11. [License (الترخيص)](#-11-license-الترخيص)
 
 ---
 
@@ -180,15 +181,62 @@ flowchart LR
 
 ## 🧩 5. UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)
 
-### 5.1 System Use Case Diagram Overview (نظرة عامة على مخطط حالات الاستخدام)
-The System Use Case Diagram models **5 External Actors** outside the system boundary interacting with **12 Core Use Cases (`UC-01` to `UC-12`)**, capturing all four standard UML relationships:
+### 5.1 Visualized System Use Case Diagram (مخطط حالات الاستخدام للنظام)
 
-| UML Element / Relationship | SafeHome Modeling Details (EN) | التفاصيل الهندسية في المشروع (AR) |
-| :--- | :--- | :--- |
-| **External Actors (5)** | • **Primary (Left):** `Homeowner (Primary Admin)`, `Family Member (Standard Resident)`, `Guest / Temp User (Time-Bound Access)`.<br/>• **IoT & Supporting (Right):** `Smart Sensors & Actuators (IoT)`, `Emergency Responder & System Admin`. | • **الأطراف الأساسية:** صاحب المنزل، فرد العائلة، والضيف المؤقت.<br/>• **الأجهزة والأطراف المساعدة:** الحساسات والمشغلات الذكية، وجهات الطوارئ ومسؤول النظام. |
-| **`«include»` (Mandatory Reuse)** | • `UC-01 (Log In)` $\xrightarrow{\text{include}}$ `UC-02 (Verify 2FA & RBAC)`<br/>• `UC-08 (Monitor Env. Hazards)` $\xrightarrow{\text{include}}$ `UC-10 (Execute Mitigation & Alerts)`<br/>• `UC-09 (Detect Intrusion)` $\xrightarrow{\text{include}}$ `UC-10 (Execute Mitigation & Alerts)`<br/>• `UC-10 (Execute Mitigation & Alerts)` $\xrightarrow{\text{include}}$ `UC-12 (Log Audit & Diagnostics)` | سلوك إجباري مُضمَّن (السهم المتقطع يتجه نحو الحالة المُضمَّنة): التحقق من `2FA & RBAC` إجباري عند الدخول، وتنفيذ الحماية والتنبيهات (`UC-10`) مرتبط برصد المخاطر والتسلل، وتسجيل التدقيق (`UC-12`) إجباري مع الاستجابة. |
-| **`«extend»` (Conditional Flow)** | • `UC-03 (Display Auth Error)` $\xrightarrow{\text{extend}}$ `UC-01 (Log In)` *(when credentials/2FA fail)*<br/>• `UC-11 (Live Video Verification)` $\xrightarrow{\text{extend}}$ `UC-09 (Detect Intrusion)` *(on breach/alert verification)* | سلوك شرطي ممتد (السهم المتقطع يتجه نحو الحالة الأساسية): عرض خطأ المصادقة يمتد لحالة الدخول عند الفشل، والبث المرئي المباشر يمتد لكشف التسلل عند الحاجة للتحقق. |
-| **`Generalization` (Specialization)** | • `UC-07 (Access via Temp PIN)` $\xrightarrow{\text{generalizes to}}$ `UC-06 (Control Smart Locks)` *(specialized time-bound door unlock)* | علاقة التخصيص والتوريث (سهم متصل برأس مثلث مفرغ يتجه للحالة الأب): الدخول برمز PIN مؤقت هو حالة مخصصة من التحكم بالأقفال الذكية. |
+```mermaid
+flowchart LR
+    subgraph ActorsLeft["Primary & Guest Actors"]
+        HO["Homeowner<br/>Primary Admin"]
+        FM["Family Member<br/>Standard Resident"]
+        GU["Guest / Temp User<br/>Time-Bound Access"]
+    end
+
+    subgraph SystemBoundary["SafeHome System Boundary"]
+        UC01["UC-01: Log In<br/>to Platform"]
+        UC02["UC-02: Verify<br/>2FA and RBAC"]
+        UC03["UC-03: Display<br/>Auth Error"]
+        UC04["UC-04: Configure<br/>Sensors and Roles"]
+        UC05["UC-05: Manage<br/>Security Modes"]
+        UC06["UC-06: Control<br/>Smart Locks"]
+        UC07["UC-07: Access<br/>via Temp PIN"]
+        UC08["UC-08: Monitor<br/>Env. Hazards"]
+        UC09["UC-09: Detect<br/>Intrusion"]
+        UC10["UC-10: Execute<br/>Mitigation and Alerts"]
+        UC11["UC-11: Live Video<br/>Verification"]
+        UC12["UC-12: Log Audit<br/>and Diagnostics"]
+    end
+
+    subgraph ActorsRight["IoT & Supporting Actors"]
+        IOT["Smart Sensors and<br/>Actuators IoT"]
+        ER["Emergency Responder<br/>and System Admin"]
+    end
+
+    HO --> UC01
+    HO --> UC04
+    HO --> UC05
+    HO --> UC06
+    FM --> UC01
+    FM --> UC05
+    FM --> UC06
+    GU --> UC07
+
+    UC01 -.->|"include"| UC02
+    UC03 -.->|"extend"| UC01
+    UC07 -->|"generalizes to"| UC06
+
+    IOT --> UC08
+    IOT --> UC09
+    IOT --> UC10
+    IOT --> UC12
+
+    UC08 -.->|"include"| UC10
+    UC09 -.->|"include"| UC10
+    UC11 -.->|"extend"| UC09
+    UC10 -.->|"include"| UC12
+
+    UC10 --> ER
+    UC12 --> ER
+```
 
 ### 5.2 Complete Use Case Specifications (`UC-01` to `UC-12`)
 
@@ -211,6 +259,119 @@ The System Use Case Diagram models **5 External Actors** outside the system boun
 
 ## 🔄 6. UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)
 
+### 6.1 Visualized Key Activity Workflows (تصوير مسارات الأنشطة الرئيسية)
+
+#### A. Activity 1: User Login, 2FA & RBAC Verification (`UC-01`, `UC-02`, `UC-03`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Homeowner / Family Member"]
+        S1(["Start"]) --> A1["Open SafeHome App"]
+        A1 --> M1{"Enter Credentials and 2FA"}
+        D2{"Auth Result"}
+        A3["Display Auth Error UC-03"]
+        A4["Cancel Login"]
+        E1(["End"])
+    end
+
+    subgraph Lane2["SafeHome App"]
+        A2["Encrypt and Send Payload"]
+    end
+
+    subgraph Lane3["Auth and RBAC Server"]
+        V1["Validate Hashed Password"]
+        V2["Verify 2FA Token UC-02"]
+        D1{"Valid Credentials and 2FA"}
+        V3["Load RBAC Profile and Log"]
+        V4["Display Role Dashboard"]
+        E2(["End"])
+    end
+
+    M1 --> A2 --> V1 --> V2 --> D1
+    D1 -->|"invalid"| A3 --> D2
+    D2 -->|"retry"| M1
+    D2 -->|"cancel"| A4 --> E1
+    D1 -->|"valid"| V3 --> V4 --> E2
+```
+
+#### B. Activity 5: Environmental Hazard Detection & Concurrent Mitigation (`UC-08`, `UC-10`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["Environmental Sensors IoT"]
+        S1(["Start"]) --> E1["Stream Smoke, Heat, Gas and Water Data"]
+        O1["Object: telemetry SensorData"]
+    end
+
+    subgraph Lane2["Edge Central Hub Under 500ms"]
+        H1["Cross-Verify Multi-Sensor"]
+        D1{"Hazard Confirmed"}
+        H2["Update Safe Status"]
+        EF(["Flow End"])
+        F1["FORK Concurrent Mitigation"]
+        J1["JOIN Mitigation Complete"]
+    end
+
+    subgraph Lane3["Actuators, Alerts and Responder"]
+        M1["Close Gas Valve and Cut Non-Essential Power"]
+        M2["Activate Sprinklers, Sirens and Unlock Exits"]
+        M3["Send Push, SMS and Email Alerts Under 2s"]
+        M4["Dispatch Distress Signal to Responder"]
+        L1["Write Audit Log UC-12"]
+        AF(["End"])
+    end
+
+    S1 --> E1 --> O1 --> H1 --> D1
+    D1 -->|"normal"| H2 --> EF
+    D1 -->|"hazard"| F1
+    F1 --> M1 --> J1
+    F1 --> M2 --> J1
+    F1 --> M3 --> J1
+    F1 --> M4 --> J1
+    J1 --> L1 --> AF
+```
+
+#### C. Activity 6: Perimeter Intrusion Detection & Live Video Verification (`UC-09`, `UC-10`, `UC-11`, `UC-12`)
+
+```mermaid
+flowchart TB
+    subgraph Lane1["PIR and Door Sensors"]
+        S1(["Start"]) --> P1["Detect Motion or Door Breach"]
+        D1{"Security Mode Armed"}
+        P2["Ignore Routine Motion"]
+        EF(["Flow End"])
+    end
+
+    subgraph Lane2["Hub and Zone Camera"]
+        C1["Flag Breach and Sound Siren"]
+        F1["FORK Camera Verification"]
+        C2["Capture Snapshot"]
+        C3["Stream Live Video"]
+        J1["JOIN Verification Ready"]
+    end
+
+    subgraph Lane3["Homeowner and Responder"]
+        U1["Verify Threat on Live Video"]
+        D2{"Threat Status"}
+        U2["Dispatch Security or Police"]
+        M1{"Merge Flow"}
+        U3["Silence Siren and Log Event UC-12"]
+        AF(["End"])
+    end
+
+    S1 --> P1 --> D1
+    D1 -->|"disarmed"| P2 --> EF
+    D1 -->|"armed"| C1 --> F1
+    F1 --> C2 --> J1
+    F1 --> C3 --> J1
+    J1 --> U1 --> D2
+    D2 -->|"confirmed"| U2 --> M1
+    D2 -->|"false alarm"| M1
+    M1 --> U3 --> AF
+```
+
+### 6.2 Complete 7-Activity Reference Matrix (`Activity 1` to `Activity 7`)
+
 Every Use Case (`UC-01` through `UC-12`) is mapped to **7 complete, multi-swimlane UML Activity Diagrams** incorporating formal UML 2.5 constructs (`Initial/Activity Final/Flow Final Nodes`, `Decision/Merge Nodes`, `Guard Conditions`, `Object Nodes`, and `Fork/Join Synchronization Bars`):
 
 | # | Activity Diagram Name | Covered UCs | Swimlanes (Exact Partitions) | Verified UML 2.5 Constructs Drawn (EN) | ملخص تدفق العملية بالعربية |
@@ -225,7 +386,161 @@ Every Use Case (`UC-01` through `UC-12`) is mapped to **7 complete, multi-swimla
 
 ---
 
-## 📐 7. Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)
+## 🏛️ 7. UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)
+
+### 7.1 Visualized SafeHome Class Diagram (مخطط الفئات للنظام)
+
+```mermaid
+classDiagram
+    class User {
+        -String userId
+        -String fullName
+        -String email
+        -String passwordHash
+        -Boolean twoFactorEnabled
+        -String role
+        +login(email, password, otp) Boolean
+        +logout() Void
+        +viewDashboard() Void
+    }
+
+    class Homeowner {
+        -Boolean hasOverrideAccess
+        +configureThresholds(sensorId, limit) Void
+        +manageUserRoles(userId, role) Void
+        +setEmergencyContacts(contacts) Void
+    }
+
+    class FamilyMember {
+        -String preferredLanguage
+        +switchSecurityMode(mode) Void
+        +viewLiveCamera(zoneId) Void
+    }
+
+    class GuestUser {
+        -String tempPinCode
+        -String validFrom
+        -String validUntil
+        +unlockAuthorizedDoor(doorId, pin) Boolean
+    }
+
+    class EmergencyResponder {
+        -String agencyName
+        -String dispatchChannel
+        +receiveDistressSignal(payload) Void
+        +viewDiagnosticHealth() Void
+    }
+
+    class HomeSystem {
+        -String hubId
+        -String mqttBrokerUrl
+        -String activeMode
+        -Boolean batteryBackupActive
+        -Float uptimePercentage
+        +setSecurityMode(mode) Void
+        +crossVerifyHazard(readings) Boolean
+        +executeLocalMitigation() Void
+        +runDiagnosticsPing() Void
+    }
+
+    class SmartDevice {
+        -String deviceId
+        -String zoneName
+        -String status
+        -Int batteryLevel
+        -Boolean isOnline
+        +connectMqtt() Boolean
+        +sendHeartbeat() Void
+        +applyOtaUpdate(firmwareVersion) Boolean
+    }
+
+    class EnvironmentalSensor {
+        -String hazardType
+        -Float currentReading
+        -Float criticalThreshold
+        +readTelemetry() Float
+        +isThresholdBreached() Boolean
+    }
+
+    class PerimeterSensor {
+        -String sensorSubtype
+        -Boolean isArmed
+        -Boolean breachDetected
+        +detectBreach() Boolean
+    }
+
+    class CameraDevice {
+        -String streamUrl
+        -Boolean encryptedStream
+        +startLiveStream() String
+        +captureSnapshot() String
+    }
+
+    class ActuatorDevice {
+        -String actuatorType
+        -String currentState
+        +triggerAction(command) Boolean
+    }
+
+    class SmartDoorLock {
+        -String lockState
+        +lockDoor() Boolean
+        +unlockDoor() Boolean
+        +validateTempPin(pin, timestamp) Boolean
+    }
+
+    class AlertNotification {
+        -String alertId
+        -String severity
+        -String channel
+        -String message
+        -String timestamp
+        +dispatchAlert() Boolean
+    }
+
+    class AuditLogEntry {
+        -String logId
+        -String eventType
+        -String actorOrDeviceId
+        -String details
+        -String timestamp
+        -Boolean immutable
+        +recordEvent() Void
+    }
+
+    User <|-- Homeowner
+    User <|-- FamilyMember
+    User <|-- GuestUser
+    User <|-- EmergencyResponder
+
+    SmartDevice <|-- EnvironmentalSensor
+    SmartDevice <|-- PerimeterSensor
+    SmartDevice <|-- CameraDevice
+    SmartDevice <|-- ActuatorDevice
+    ActuatorDevice <|-- SmartDoorLock
+
+    HomeSystem "1" *-- "1..*" SmartDevice : manages
+    HomeSystem "1" --> "1..*" AlertNotification : dispatches
+    HomeSystem "1" --> "1..*" AuditLogEntry : writes
+    Homeowner "1" --> "1" HomeSystem : administers
+    FamilyMember "1" --> "1" HomeSystem : operates
+    GuestUser "0..*" --> "1" SmartDoorLock : accesses
+    EmergencyResponder "0..*" --> "1..*" AlertNotification : receives
+```
+
+### 7.2 Key Class Diagram Relationships & Multiplicity Rules (علاقات الفئات والتعددية)
+
+| Relationship Type | Connected Classes | Multiplicity | Engineering Meaning (EN / AR) |
+| :--- | :--- | :---: | :--- |
+| **Inheritance (`<|--`)** | `User` ➔ `Homeowner`, `FamilyMember`, `GuestUser`, `EmergencyResponder` | — | Specialized system roles inheriting authentication and dashboard behavior from `User` / أدوار النظام الوراثية من فئة `User`. |
+| **Inheritance (`<|--`)** | `SmartDevice` ➔ `EnvironmentalSensor`, `PerimeterSensor`, `CameraDevice`, `ActuatorDevice` ➔ `SmartDoorLock` | — | Hardware hierarchy with shared MQTT connectivity, heartbeat diagnostics, and OTA support / تسلسل الأجهزة الذكية والمشغلات والأقفال. |
+| **Composition (`*--`)** | `HomeSystem` ◆── `SmartDevice` | `1` to `1..*` | Connected devices belong to the central hub lifecycle / إدارة الحساسات والمشغلات بواسطة المحور المركزي. |
+| **Association (`-->`)** | `HomeSystem` ──▶ `AlertNotification` & `AuditLogEntry` | `1` to `1..*` | Every confirmed hazard, access event, or diagnostic check generates alerts and immutable audit logs / إصدار التنبيهات وحفظ السجلات غير القابلة للتعديل. |
+| **Association (`-->`)** | `GuestUser` ──▶ `SmartDoorLock` | `0..*` to `1` | Guests unlock authorized entry doors using time-bound temporary PINs / دخول الضيوف برمز مؤقت مقيد بالوقت. |
+
+---
+
+## 📐 8. Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)
 
 This repository is organized to reflect the **SDLC stages** and **BFCAI Software Engineering Lab Sections**:
 
@@ -247,7 +562,7 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 │   │   ├── Activity_5_Env_Hazard_Mitigation.png# UC-08, UC-10, UC-12 (4-Way FORK/JOIN)
 │   │   ├── Activity_6_Intrusion_Live_Video.png # UC-09, UC-10, UC-11, UC-12 (2-Way FORK/JOIN)
 │   │   └── Activity_7_Diagnostics_Health.png   # UC-12 (HealthTelemetry)
-│   ├── Class-Diagram/                          # Upcoming (Section 4)
+│   ├── Class-Diagram/                          # Domain & Architecture Class Model
 │   └── Sequence-Diagrams/                      # Upcoming (Section 5)
 ├── 03-UI-and-Prototypes/
 │   └── Landing_Page_&_Dashboard_Previews/      # Web & Mobile UI (EN/AR RTL) previews
@@ -261,14 +576,14 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 | :--- | :--- | :--- |
 | 📊 `Safety-Home-System-Presentation.pdf` | Official 19-page presentation detailing Overview, Problem Statement, Objectives, RBAC Roles, 10 FRs, 7 NFRs, System Use Case Diagram, 12 Scenarios, and 7 Activity Diagrams. | العرض التقديمي الرسمي (19 صفحة) شامل النظرة العامة، المشكلة، الأهداف، أدوار RBAC، المتطلبات، مخطط وجداول Use Case الـ 12، ومخططات الأنشطة السبعة. |
 | 📁 `01-Requirements/` | Formal SRS specifications (10 FRs & 7 quantifiable NFRs) and safety-critical Risk Analysis matrix. | وثيقة المتطلبات الرسمية (`SRS`) شاملة الـ 10 متطلبات وظيفية والـ 7 غير وظيفية القابلة للقياس وتحليل المخاطر. |
-| 📁 `02-System-Design-UML/` | Verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Class & Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلدات `Class` و`Sequence` القادمة. |
+| 📁 `02-System-Design-UML/` | Visualized & verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), Class Diagram, plus upcoming Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، ومخطط الفئات (`Class Diagram`)، بالإضافة لمجلد `Sequence` القادم. |
 | 📁 `04-Testing-and-QA/` | Verification and test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار والتحقق من الأداء والأمان وفق دورة الاختبار الخمسية. |
 | 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Recorded video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
 | 📜 **[`LICENSE`](LICENSE)** | MIT Open-Source License governing reuse and attribution of the documentation and architecture artifacts. | رخصة المصدر المفتوح (`MIT License`) المنظمة لإعادة الاستخدام وحقوق الملكية الفكرية للفريق. |
 
 ---
 
-## 📚 8. Course References & Section Drives (مصادر ودرايف سكاشن المادة)
+## 📚 9. Course References & Section Drives (مصادر ودرايف سكاشن المادة)
 
 All software engineering methodologies, SRS structures, and UML 2.5 diagrams in this project follow the official course lectures and lab sections taught at **BFCAI**:
 
@@ -281,7 +596,7 @@ All software engineering methodologies, SRS structures, and UML 2.5 diagrams in 
 
 ---
 
-## 👥 9. Project Team — Team #5 (أعضاء الفريق)
+## 👥 10. Project Team — Team #5 (أعضاء الفريق)
 
 **Faculty of Computers and Artificial Intelligence — Benha University (BFCAI)**  
 *Third Year • Artificial Intelligence Department (الفرقة الثالثة — قسم الذكاء الاصطناعي)*
@@ -298,7 +613,7 @@ All software engineering methodologies, SRS structures, and UML 2.5 diagrams in 
 
 ---
 
-## 📜 10. License (الترخيص)
+## 📜 11. License (الترخيص)
 
 | License | English Summary | الملخص بالعربية |
 | :---: | :--- | :--- |
