@@ -10,7 +10,7 @@
 
 [![Platform](https://img.shields.io/badge/Architecture-IoT%20Edge%20Hub%20%7C%20MQTT%20%7C%20Web%20%26%20Mobile-blue)](#)
 [![Security](https://img.shields.io/badge/Security-RBAC%20%7C%202FA%20%7C%20TLS%201.3%20%26%20AES--256-00C7B7)](#)
-[![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%20Class%20%7C%207%20Activity%20Diagrams-purple)](#)
+[![UML](https://img.shields.io/badge/UML%202.5-Class%20%7C%20Use%20Case%20%7C%207%20Activity%20Diagrams-purple)](#)
 [![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
@@ -25,7 +25,7 @@
 - **Institution (الكلية):** Faculty of Computers and Artificial Intelligence — Benha University (BFCAI) • *Third Year (Artificial Intelligence Department)*
 
 📌 **Current Deliverable Milestone (التسليم الحالي — Team #5):**
-- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, **UML Class Diagram**, and **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**.
+- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **UML Class Diagram**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, and **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**.
 - 🔄 **Next Sprint (Upcoming):** UML Sequence Diagrams (Section 5) & Refinement.
 
 🔗 **Quick Project Links (روابط المشروع السريعة):**
@@ -41,8 +41,8 @@
 2. [System Users & Stakeholders — RBAC (مستخدمو النظام وصلاحياتهم)](#-2-system-users--stakeholders--rbac-مستخدمو-النظام-وصلاحياتهم)
 3. [System Architecture & Technology Stack (البنية المعمارية والتقنيات)](#-3-system-architecture--technology-stack-البنية-المعمارية-والتقنيات)
 4. [Requirements Engineering — 10 FRs & 7 NFRs (هندسة المتطلبات)](#-4-requirements-engineering--10-frs--7-nfrs-هندسة-المتطلبات)
-5. [UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)](#-5-uml-use-case-model--12-detailed-scenarios-مخطط-وجداول-حالات-الاستخدام)
-6. [UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)](#-6-uml-class-diagram--domain--architecture-model-مخطط-الفئات-والكيانات)
+5. [UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)](#-5-uml-class-diagram--domain--architecture-model-مخطط-الفئات-والكيانات)
+6. [UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)](#-6-uml-use-case-model--12-detailed-scenarios-مخطط-وجداول-حالات-الاستخدام)
 7. [UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)](#-7-uml-activity-diagrams-suite--7-verified-workflows-مخططات-الأنشطة-السبعة)
 8. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-8-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
 9. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-9-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
@@ -179,87 +179,9 @@ flowchart LR
 
 ---
 
-## 🧩 5. UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)
+## 🏛️ 5. UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)
 
-### 5.1 Visualized System Use Case Diagram (مخطط حالات الاستخدام للنظام)
-
-```mermaid
-flowchart LR
-    subgraph ActorsLeft["Primary & Guest Actors"]
-        HO["Homeowner<br/>Primary Admin"]
-        FM["Family Member<br/>Standard Resident"]
-        GU["Guest / Temp User<br/>Time-Bound Access"]
-    end
-
-    subgraph SystemBoundary["SafeHome System Boundary"]
-        UC01["UC-01: Log In<br/>to Platform"]
-        UC02["UC-02: Verify<br/>2FA and RBAC"]
-        UC03["UC-03: Display<br/>Auth Error"]
-        UC04["UC-04: Configure<br/>Sensors and Roles"]
-        UC05["UC-05: Manage<br/>Security Modes"]
-        UC06["UC-06: Control<br/>Smart Locks"]
-        UC07["UC-07: Access<br/>via Temp PIN"]
-        UC08["UC-08: Monitor<br/>Env. Hazards"]
-        UC09["UC-09: Detect<br/>Intrusion"]
-        UC10["UC-10: Execute<br/>Mitigation and Alerts"]
-        UC11["UC-11: Live Video<br/>Verification"]
-        UC12["UC-12: Log Audit<br/>and Diagnostics"]
-    end
-
-    subgraph ActorsRight["IoT & Supporting Actors"]
-        IOT["Smart Sensors and<br/>Actuators IoT"]
-        ER["Emergency Responder<br/>and System Admin"]
-    end
-
-    HO --> UC01
-    HO --> UC04
-    HO --> UC05
-    HO --> UC06
-    FM --> UC01
-    FM --> UC05
-    FM --> UC06
-    GU --> UC07
-
-    UC01 -.->|"include"| UC02
-    UC03 -.->|"extend"| UC01
-    UC07 -->|"generalizes to"| UC06
-
-    IOT --> UC08
-    IOT --> UC09
-    IOT --> UC10
-    IOT --> UC12
-
-    UC08 -.->|"include"| UC10
-    UC09 -.->|"include"| UC10
-    UC11 -.->|"extend"| UC09
-    UC10 -.->|"include"| UC12
-
-    UC10 --> ER
-    UC12 --> ER
-```
-
-### 5.2 Complete Use Case Specifications (`UC-01` to `UC-12`)
-
-| ID & Name | Initiator & Relation | Goal & Precondition / Postcondition (EN) | Main Success Scenario (EN) | الملخص بالعربية |
-| :---: | :--- | :--- | :--- | :--- |
-| **UC-01**<br/>**Log In to Platform** | `Homeowner` / `Family Member` | **Goal:** Authenticate into web/mobile platform.<br/>**Pre:** Registered account & valid credentials.<br/>**Post:** Authenticated & redirected to RBAC dashboard. | 1. Open SafeHome web/mobile app.<br/>2. Enter username & password.<br/>3. System verifies credentials & 2FA (`UC-02`).<br/>4. Grant RBAC permissions & display dashboard. | تسجيل الدخول الآمن للمنصة والتحقق عبر `UC-02` ثم فتح لوحة التحكم حسب صلاحية المستخدم. |
-| **UC-02**<br/>**Verify 2FA & RBAC** | Initiated by `UC-01`<br/>*(`«include»`)* | **Goal:** Validate hashed password, 2FA token, & RBAC profile.<br/>**Pre:** User submitted credentials in `UC-01`.<br/>**Post:** Verification status & RBAC profile returned. | 1. Receive credentials.<br/>2. Compare against stored hashed passwords.<br/>3. Verify 2FA token & load RBAC role.<br/>4. Return verification result to `UC-01`. | التحقق الإجباري من كلمة المرور المشفرة ورمز المصادقة الثنائية وتحميل صلاحيات الدور. |
-| **UC-03**<br/>**Display Auth Error** | `System` (Feedback)<br/>*(`«extend»`)* | **Goal:** Inform user of failed login & block unauthorized access.<br/>**Pre:** Credential or 2FA check fails during `UC-01`.<br/>**Post:** User stays unauthenticated; failure logged. | 1. Detect invalid credentials or expired 2FA.<br/>2. Display clear authentication error message.<br/>3. Prompt user to retry login or reset password. | إظهار رسالة خطأ واضحة عند فشل الدخول وتسجيل المحاولة مع خيار إعادة المحاولة أو الإلغاء. |
-| **UC-04**<br/>**Configure Sensors & Roles** | `Homeowner`<br/>*(Primary Admin Only)* | **Goal:** Configure thresholds, family/guest accounts, & emergency contacts.<br/>**Pre:** Authenticated with Admin RBAC.<br/>**Post:** Updated config saved & logged via MQTT. | 1. Navigate to System Settings.<br/>2. Set smoke, heat, gas, & water limits.<br/>3. Add/remove family/guest roles or emergency contacts.<br/>4. Save settings & log update (`UC-12`). | صلاحية خاصة بصاحب المنزل لضبط عتبات الحساسات وإدارة حسابات العائلة والضيوف وجهات الطوارئ. |
-| **UC-05**<br/>**Manage Security Modes** | `Homeowner` / `Family Member` | **Goal:** Switch between `Disarmed`, `Home`, `Away`, & `Night` modes.<br/>**Pre:** Authenticated with operational permissions.<br/>**Post:** Selected profile active across designated zones. | 1. Open Security Modes panel.<br/>2. Select `Disarmed`, `Home`, `Away`, or `Night`.<br/>3. Arm/disarm corresponding zone sensors.<br/>4. Confirm active mode & update UI indicator. | التبديل بين أنماط الحماية الأربعة وتفعيل أو تعطيل حساسات المحيط والحركة بناءً على النمط المختار. |
-| **UC-06**<br/>**Control Smart Doors & Locks** | `Homeowner` / `Family Member` | **Goal:** Remotely lock/unlock doors, generate guest PINs, or silence alarms.<br/>**Pre:** Authenticated & actuators paired over TLS 1.3/AES-256.<br/>**Post:** State updated & access event logged. | 1. Select target smart door or alarm control.<br/>2. Issue Lock, Unlock, Silence Alarm, or Generate Guest PIN.<br/>3. Transmit encrypted command to actuator.<br/>4. Confirm state & log event (`UC-12`). | التحكم عن بُعد في الأقفال الذكية وإصدار رموز PIN مؤقتة للضيوف وكتم الإنذار عبر اتصال مشفر. |
-| **UC-07**<br/>**Access Door via Temp PIN** | `Guest / Temp User`<br/>*(`Generalization`)* | **Goal:** Unlock authorized entry door within scheduled time window.<br/>**Pre:** Homeowner generated a valid active temp PIN.<br/>**Post:** Entry door unlocks for window; entry logged. | 1. Enter temp PIN on smart door keypad.<br/>2. Validate PIN & check active time window.<br/>3. Unlock authorized entry door only.<br/>4. Record timestamped access log (`UC-12`). | دخول الضيف أو الفني عبر لوحة الباب الذكي باستخدام رمز مؤقت صالح لفترة زمنية محددة فقط. |
-| **UC-08**<br/>**Monitor Env. Hazards** | `Smart Sensors`<br/>*(Smoke, Heat, Gas, Water)* | **Goal:** Continuously collect & evaluate environmental telemetry.<br/>**Pre:** Environmental sensors active & paired with hub.<br/>**Post:** Safe status updated or `UC-10` triggered. | 1. Stream smoke, heat, `LPG/CO`, & water telemetry.<br/>2. Evaluate readings against thresholds.<br/>3. Cross-verify multi-sensor data (`<1%` false alarms).<br/>4. Trigger Mitigation & Alerts (`UC-10`). | المراقبة البيئية اللحظية والتحقق المتقاطع بين الحساسات لتأكيد الخطر وتفعيل بروتوكول الحماية. |
-| **UC-09**<br/>**Detect Perimeter Intrusion** | `Smart Sensors`<br/>*(PIR & Door/Window)* | **Goal:** Detect unauthorized entry/motion when armed.<br/>**Pre:** Armed in `Home`, `Away`, or `Night` mode.<br/>**Post:** Breach flagged & `UC-10` mitigation starts. | 1. Monitor door/window contacts & PIR sensors.<br/>2. Detect unauthorized opening or motion.<br/>3. Flag security breach with exact room location.<br/>4. Trigger Mitigation & Alerts (`UC-10`). | رصد أي فتح غير مصرح به للأبواب والنوافذ أو حركة داخل المناطق المفعلة وإطلاق تنبيه اختراق. |
-| **UC-10**<br/>**Execute Mitigation & Alerts** | `System` / Supporting: `Actuators` & `Responder`<br/>*(`«include»`)* | **Goal:** Run local countermeasures (`<500ms`) & multi-channel alerts (`<2s`).<br/>**Pre:** Critical hazard or intrusion confirmed.<br/>**Post:** Hazard mitigated locally; residents & responders alerted. | 1. Sound sirens, close gas valve, cut non-essential power, activate sprinklers, unlock exits.<br/>2. Send Push, SMS, & Email alerts to residents.<br/>3. Dispatch distress signal with location to Responder.<br/>4. Log incident (`UC-12`). | التنفيذ المتوازي الفوري لإجراءات الحماية المحلية وإرسال تنبيهات متعددة القنوات واستدعاء الطوارئ. |
-| **UC-11**<br/>**Live Video Verification** | `Homeowner` / `Family Member`<br/>*(`«extend»`)* | **Goal:** Stream live camera feeds & capture snapshots during alerts.<br/>**Pre:** Intrusion/fire alert occurs or user requests feed.<br/>**Post:** Live encrypted video & snapshots displayed. | 1. Triggered on alert or opened by user.<br/>2. Capture automated snapshot of affected zone.<br/>3. Stream encrypted live video to dashboard.<br/>4. Visually verify threat & confirm or dismiss. | فتح بث فيديو مباشر مشفر والتقاط صورة فورية من كاميرا المنطقة المتضررة للتحقق البصري من الخطر. |
-| **UC-12**<br/>**Log Audit & Diagnostics** | `System` / Supporting: `System Admin`<br/>*(`«include»`)* | **Goal:** Record immutable audit logs & monitor sensor health/battery.<br/>**Pre:** System event occurs or diagnostic ping runs.<br/>**Post:** Record stored; offline/low-battery devices flagged. | 1. Capture trigger, alarm, lock, or config event.<br/>2. Store immutable timestamped record in Audit DB.<br/>3. Periodically ping sensors for battery & online health.<br/>4. Notify Homeowner/Admin if fault detected. | حفظ سجلات التدقيق غير القابلة للتعديل وفحص اتصال وبطاريات الحساسات دورياً للتنبيه عند الأعطال. |
-
----
-
-## 🏛️ 6. UML Class Diagram — Domain & Architecture Model (مخطط الفئات والكيانات)
-
-### 6.1 Visualized SafeHome Class Diagram (مخطط الفئات للنظام)
+### 5.1 Visualized SafeHome Class Diagram (مخطط الفئات للنظام)
 
 ```mermaid
 classDiagram
@@ -399,7 +321,7 @@ classDiagram
     EmergencyResponder "0..*" --> "1..*" AlertNotification : receives
 ```
 
-### 6.2 Key Class Diagram Relationships & Multiplicity Rules (علاقات الفئات والتعددية)
+### 5.2 Key Class Diagram Relationships & Multiplicity Rules (علاقات الفئات والتعددية)
 
 | Relationship Type | Connected Classes | Multiplicity | Engineering Meaning (EN / AR) |
 | :--- | :--- | :---: | :--- |
@@ -408,6 +330,84 @@ classDiagram
 | **Composition (`*--`)** | `HomeSystem` ◆── `SmartDevice` | `1` to `1..*` | Connected devices belong to the central hub lifecycle / إدارة الحساسات والمشغلات بواسطة المحور المركزي. |
 | **Association (`-->`)** | `HomeSystem` ──▶ `AlertNotification` & `AuditLogEntry` | `1` to `1..*` | Every confirmed hazard, access event, or diagnostic check generates alerts and immutable audit logs / إصدار التنبيهات وحفظ السجلات غير القابلة للتعديل. |
 | **Association (`-->`)** | `GuestUser` ──▶ `SmartDoorLock` | `0..*` to `1` | Guests unlock authorized entry doors using time-bound temporary PINs / دخول الضيوف برمز مؤقت مقيد بالوقت. |
+
+---
+
+## 🧩 6. UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)
+
+### 6.1 Visualized System Use Case Diagram (مخطط حالات الاستخدام للنظام)
+
+```mermaid
+flowchart LR
+    subgraph ActorsLeft["Primary & Guest Actors"]
+        HO["Homeowner<br/>Primary Admin"]
+        FM["Family Member<br/>Standard Resident"]
+        GU["Guest / Temp User<br/>Time-Bound Access"]
+    end
+
+    subgraph SystemBoundary["SafeHome System Boundary"]
+        UC01["UC-01: Log In<br/>to Platform"]
+        UC02["UC-02: Verify<br/>2FA and RBAC"]
+        UC03["UC-03: Display<br/>Auth Error"]
+        UC04["UC-04: Configure<br/>Sensors and Roles"]
+        UC05["UC-05: Manage<br/>Security Modes"]
+        UC06["UC-06: Control<br/>Smart Locks"]
+        UC07["UC-07: Access<br/>via Temp PIN"]
+        UC08["UC-08: Monitor<br/>Env. Hazards"]
+        UC09["UC-09: Detect<br/>Intrusion"]
+        UC10["UC-10: Execute<br/>Mitigation and Alerts"]
+        UC11["UC-11: Live Video<br/>Verification"]
+        UC12["UC-12: Log Audit<br/>and Diagnostics"]
+    end
+
+    subgraph ActorsRight["IoT & Supporting Actors"]
+        IOT["Smart Sensors and<br/>Actuators IoT"]
+        ER["Emergency Responder<br/>and System Admin"]
+    end
+
+    HO --> UC01
+    HO --> UC04
+    HO --> UC05
+    HO --> UC06
+    FM --> UC01
+    FM --> UC05
+    FM --> UC06
+    GU --> UC07
+
+    UC01 -.->|"include"| UC02
+    UC03 -.->|"extend"| UC01
+    UC07 -->|"generalizes to"| UC06
+
+    IOT --> UC08
+    IOT --> UC09
+    IOT --> UC10
+    IOT --> UC12
+
+    UC08 -.->|"include"| UC10
+    UC09 -.->|"include"| UC10
+    UC11 -.->|"extend"| UC09
+    UC10 -.->|"include"| UC12
+
+    UC10 --> ER
+    UC12 --> ER
+```
+
+### 6.2 Complete Use Case Specifications (`UC-01` to `UC-12`)
+
+| ID & Name | Initiator & Relation | Goal & Precondition / Postcondition (EN) | Main Success Scenario (EN) | الملخص بالعربية |
+| :---: | :--- | :--- | :--- | :--- |
+| **UC-01**<br/>**Log In to Platform** | `Homeowner` / `Family Member` | **Goal:** Authenticate into web/mobile platform.<br/>**Pre:** Registered account & valid credentials.<br/>**Post:** Authenticated & redirected to RBAC dashboard. | 1. Open SafeHome web/mobile app.<br/>2. Enter username & password.<br/>3. System verifies credentials & 2FA (`UC-02`).<br/>4. Grant RBAC permissions & display dashboard. | تسجيل الدخول الآمن للمنصة والتحقق عبر `UC-02` ثم فتح لوحة التحكم حسب صلاحية المستخدم. |
+| **UC-02**<br/>**Verify 2FA & RBAC** | Initiated by `UC-01`<br/>*(`«include»`)* | **Goal:** Validate hashed password, 2FA token, & RBAC profile.<br/>**Pre:** User submitted credentials in `UC-01`.<br/>**Post:** Verification status & RBAC profile returned. | 1. Receive credentials.<br/>2. Compare against stored hashed passwords.<br/>3. Verify 2FA token & load RBAC role.<br/>4. Return verification result to `UC-01`. | التحقق الإجباري من كلمة المرور المشفرة ورمز المصادقة الثنائية وتحميل صلاحيات الدور. |
+| **UC-03**<br/>**Display Auth Error** | `System` (Feedback)<br/>*(`«extend»`)* | **Goal:** Inform user of failed login & block unauthorized access.<br/>**Pre:** Credential or 2FA check fails during `UC-01`.<br/>**Post:** User stays unauthenticated; failure logged. | 1. Detect invalid credentials or expired 2FA.<br/>2. Display clear authentication error message.<br/>3. Prompt user to retry login or reset password. | إظهار رسالة خطأ واضحة عند فشل الدخول وتسجيل المحاولة مع خيار إعادة المحاولة أو الإلغاء. |
+| **UC-04**<br/>**Configure Sensors & Roles** | `Homeowner`<br/>*(Primary Admin Only)* | **Goal:** Configure thresholds, family/guest accounts, & emergency contacts.<br/>**Pre:** Authenticated with Admin RBAC.<br/>**Post:** Updated config saved & logged via MQTT. | 1. Navigate to System Settings.<br/>2. Set smoke, heat, gas, & water limits.<br/>3. Add/remove family/guest roles or emergency contacts.<br/>4. Save settings & log update (`UC-12`). | صلاحية خاصة بصاحب المنزل لضبط عتبات الحساسات وإدارة حسابات العائلة والضيوف وجهات الطوارئ. |
+| **UC-05**<br/>**Manage Security Modes** | `Homeowner` / `Family Member` | **Goal:** Switch between `Disarmed`, `Home`, `Away`, & `Night` modes.<br/>**Pre:** Authenticated with operational permissions.<br/>**Post:** Selected profile active across designated zones. | 1. Open Security Modes panel.<br/>2. Select `Disarmed`, `Home`, `Away`, or `Night`.<br/>3. Arm/disarm corresponding zone sensors.<br/>4. Confirm active mode & update UI indicator. | التبديل بين أنماط الحماية الأربعة وتفعيل أو تعطيل حساسات المحيط والحركة بناءً على النمط المختار. |
+| **UC-06**<br/>**Control Smart Doors & Locks** | `Homeowner` / `Family Member` | **Goal:** Remotely lock/unlock doors, generate guest PINs, or silence alarms.<br/>**Pre:** Authenticated & actuators paired over TLS 1.3/AES-256.<br/>**Post:** State updated & access event logged. | 1. Select target smart door or alarm control.<br/>2. Issue Lock, Unlock, Silence Alarm, or Generate Guest PIN.<br/>3. Transmit encrypted command to actuator.<br/>4. Confirm state & log event (`UC-12`). | التحكم عن بُعد في الأقفال الذكية وإصدار رموز PIN مؤقتة للضيوف وكتم الإنذار عبر اتصال مشفر. |
+| **UC-07**<br/>**Access Door via Temp PIN** | `Guest / Temp User`<br/>*(`Generalization`)* | **Goal:** Unlock authorized entry door within scheduled time window.<br/>**Pre:** Homeowner generated a valid active temp PIN.<br/>**Post:** Entry door unlocks for window; entry logged. | 1. Enter temp PIN on smart door keypad.<br/>2. Validate PIN & check active time window.<br/>3. Unlock authorized entry door only.<br/>4. Record timestamped access log (`UC-12`). | دخول الضيف أو الفني عبر لوحة الباب الذكي باستخدام رمز مؤقت صالح لفترة زمنية محددة فقط. |
+| **UC-08**<br/>**Monitor Env. Hazards** | `Smart Sensors`<br/>*(Smoke, Heat, Gas, Water)* | **Goal:** Continuously collect & evaluate environmental telemetry.<br/>**Pre:** Environmental sensors active & paired with hub.<br/>**Post:** Safe status updated or `UC-10` triggered. | 1. Stream smoke, heat, `LPG/CO`, & water telemetry.<br/>2. Evaluate readings against thresholds.<br/>3. Cross-verify multi-sensor data (`<1%` false alarms).<br/>4. Trigger Mitigation & Alerts (`UC-10`). | المراقبة البيئية اللحظية والتحقق المتقاطع بين الحساسات لتأكيد الخطر وتفعيل بروتوكول الحماية. |
+| **UC-09**<br/>**Detect Perimeter Intrusion** | `Smart Sensors`<br/>*(PIR & Door/Window)* | **Goal:** Detect unauthorized entry/motion when armed.<br/>**Pre:** Armed in `Home`, `Away`, or `Night` mode.<br/>**Post:** Breach flagged & `UC-10` mitigation starts. | 1. Monitor door/window contacts & PIR sensors.<br/>2. Detect unauthorized opening or motion.<br/>3. Flag security breach with exact room location.<br/>4. Trigger Mitigation & Alerts (`UC-10`). | رصد أي فتح غير مصرح به للأبواب والنوافذ أو حركة داخل المناطق المفعلة وإطلاق تنبيه اختراق. |
+| **UC-10**<br/>**Execute Mitigation & Alerts** | `System` / Supporting: `Actuators` & `Responder`<br/>*(`«include»`)* | **Goal:** Run local countermeasures (`<500ms`) & multi-channel alerts (`<2s`).<br/>**Pre:** Critical hazard or intrusion confirmed.<br/>**Post:** Hazard mitigated locally; residents & responders alerted. | 1. Sound sirens, close gas valve, cut non-essential power, activate sprinklers, unlock exits.<br/>2. Send Push, SMS, & Email alerts to residents.<br/>3. Dispatch distress signal with location to Responder.<br/>4. Log incident (`UC-12`). | التنفيذ المتوازي الفوري لإجراءات الحماية المحلية وإرسال تنبيهات متعددة القنوات واستدعاء الطوارئ. |
+| **UC-11**<br/>**Live Video Verification** | `Homeowner` / `Family Member`<br/>*(`«extend»`)* | **Goal:** Stream live camera feeds & capture snapshots during alerts.<br/>**Pre:** Intrusion/fire alert occurs or user requests feed.<br/>**Post:** Live encrypted video & snapshots displayed. | 1. Triggered on alert or opened by user.<br/>2. Capture automated snapshot of affected zone.<br/>3. Stream encrypted live video to dashboard.<br/>4. Visually verify threat & confirm or dismiss. | فتح بث فيديو مباشر مشفر والتقاط صورة فورية من كاميرا المنطقة المتضررة للتحقق البصري من الخطر. |
+| **UC-12**<br/>**Log Audit & Diagnostics** | `System` / Supporting: `System Admin`<br/>*(`«include»`)* | **Goal:** Record immutable audit logs & monitor sensor health/battery.<br/>**Pre:** System event occurs or diagnostic ping runs.<br/>**Post:** Record stored; offline/low-battery devices flagged. | 1. Capture trigger, alarm, lock, or config event.<br/>2. Store immutable timestamped record in Audit DB.<br/>3. Periodically ping sensors for battery & online health.<br/>4. Notify Homeowner/Admin if fault detected. | حفظ سجلات التدقيق غير القابلة للتعديل وفحص اتصال وبطاريات الحساسات دورياً للتنبيه عند الأعطال. |
 
 ---
 
@@ -689,10 +689,10 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 │   ├── SRS_Document.pdf                        # Problem Statement, Objectives, RBAC, 10 FRs & 7 Quantifiable NFRs
 │   └── Risk_Analysis.md                        # Safety-critical hazard & mitigation matrix
 ├── 02-System-Design-UML/
+│   ├── Class-Diagram/                          # Domain & Architecture Class Model
 │   ├── Use-Case/
 │   │   ├── SafeHome_Use_Case_Diagram.png       # 5 Actors, 12 UCs, Association, «include», «extend», Generalization
 │   │   └── Use_Case_Scenarios_UC01_to_UC12.md  # Full tabular specifications for UC-01 to UC-12
-│   ├── Class-Diagram/                          # Domain & Architecture Class Model
 │   ├── Activity-Diagrams/
 │   │   ├── Activity_1_Login_2FA_RBAC.png       # UC-01, UC-02, UC-03
 │   │   ├── Activity_2_Admin_Config.png         # UC-04, UC-12
@@ -714,7 +714,7 @@ This repository is organized to reflect the **SDLC stages** and **BFCAI Software
 | :--- | :--- | :--- |
 | 📊 `Safety-Home-System-Presentation.pdf` | Official 19-page presentation detailing Overview, Problem Statement, Objectives, RBAC Roles, 10 FRs, 7 NFRs, System Use Case Diagram, 12 Scenarios, and 7 Activity Diagrams. | العرض التقديمي الرسمي (19 صفحة) شامل النظرة العامة، المشكلة، الأهداف، أدوار RBAC، المتطلبات، مخطط وجداول Use Case الـ 12، ومخططات الأنشطة السبعة. |
 | 📁 `01-Requirements/` | Formal SRS specifications (10 FRs & 7 quantifiable NFRs) and safety-critical Risk Analysis matrix. | وثيقة المتطلبات الرسمية (`SRS`) شاملة الـ 10 متطلبات وظيفية والـ 7 غير وظيفية القابلة للقياس وتحليل المخاطر. |
-| 📁 `02-System-Design-UML/` | Visualized & verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), Class Diagram, 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، ومخطط الفئات (`Class Diagram`)، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلد `Sequence` القادم. |
+| 📁 `02-System-Design-UML/` | Visualized & verified UML 2.5 Class Diagram, Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Sequence Diagrams. | مخطط الفئات (`Class Diagram`)، ومخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلد `Sequence` القادم. |
 | 📁 `04-Testing-and-QA/` | Verification and test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار والتحقق من الأداء والأمان وفق دورة الاختبار الخمسية. |
 | 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Recorded video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
 | 📜 **[`LICENSE`](LICENSE)** | MIT Open-Source License governing reuse and attribution of the documentation and architecture artifacts. | رخصة المصدر المفتوح (`MIT License`) المنظمة لإعادة الاستخدام وحقوق الملكية الفكرية للفريق. |
