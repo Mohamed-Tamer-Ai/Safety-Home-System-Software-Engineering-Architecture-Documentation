@@ -10,7 +10,7 @@
 
 [![Platform](https://img.shields.io/badge/Architecture-IoT%20Edge%20Hub%20%7C%20MQTT%20%7C%20Web%20%26%20Mobile-blue)](#)
 [![Security](https://img.shields.io/badge/Security-RBAC%20%7C%202FA%20%7C%20TLS%201.3%20%26%20AES--256-00C7B7)](#)
-[![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%207%20Activity%20Diagrams-purple)](#)
+[![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%207%20Activity%20%7C%2013%20Class%20%7C%207%20Sequence%20%7C%208%20State%20Diagrams-purple)](#)
 [![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
@@ -25,8 +25,8 @@
 - **Institution (الكلية):** Faculty of Computers and Artificial Intelligence — Benha University (BFCAI) • *Third Year (Artificial Intelligence Department)*
 
 📌 **Current Deliverable Milestone (التسليم الحالي — Team #5):**
-- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, and **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**.
-- 🔄 **Next Sprint (Upcoming):** UML Sequence Diagrams & Refinement.
+- ✅ **Completed & Verified:** Project Scope, Problem Statement, Objectives, RBAC Stakeholders, **10 Functional Requirements**, **7 Quantifiable Non-Functional Requirements**, **System Use Case Diagram + 12 Detailed Scenarios (`UC-01` to `UC-12`)**, **7 Verified UML Activity Diagrams (`Activity 1` to `Activity 7`)**, **13 UML Class Models (`Class Model 02` to `Class Model 14` — 18 Integrated Classes)**, **7 UML Sequence Diagrams (`Sequence 01` to `Sequence 07`)**, and **8 UML State Machine Diagrams (`SM-01` to `SM-08`)**.
+- 🔄 **Next Sprint (Upcoming):** Full-Stack & IoT Edge Prototype Implementation, Hardware Simulation & QA Testing.
 
 🔗 **Quick Project Links (روابط المشروع السريعة):**
 - 💻 **Documentation Repository (مستودع التوثيق الهندسي):** [Safety-Home-System-Software-Engineering-Architecture-Documentation](https://github.com/Mohamed-Tamer-Ai/Safety-Home-System-Software-Engineering-Architecture-Documentation)
@@ -43,10 +43,13 @@
 4. [Requirements Engineering — 10 FRs & 7 NFRs (هندسة المتطلبات)](#-4-requirements-engineering--10-frs--7-nfrs-هندسة-المتطلبات)
 5. [UML Use Case Model & 12 Detailed Scenarios (مخطط وجداول حالات الاستخدام)](#-5-uml-use-case-model--12-detailed-scenarios-مخطط-وجداول-حالات-الاستخدام)
 6. [UML Activity Diagrams Suite — 7 Verified Workflows (مخططات الأنشطة السبعة)](#-6-uml-activity-diagrams-suite--7-verified-workflows-مخططات-الأنشطة-السبعة)
-7. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-7-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
-8. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-8-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
-9. [Project Team — Team #5 (أعضاء الفريق)](#-9-project-team--team-5-أعضاء-الفريق)
-10. [License (الترخيص)](#-10-license-الترخيص)
+7. [UML Class Diagrams — Domain, Subsystem & 18-Class Architecture (مخططات الفئات)](#-7-uml-class-diagrams--domain-subsystem--18-class-architecture-مخططات-الفئات)
+8. [UML Sequence Diagrams Suite — 7 Interaction Workflows (مخططات التتابع السبعة)](#-8-uml-sequence-diagrams-suite--7-interaction-workflows-مخططات-التتابع-السبعة)
+9. [UML State Machine Diagrams Suite — 8 Object Lifecycles (مخططات آلة الحالة الثمانية)](#-9-uml-state-machine-diagrams-suite--8-object-lifecycles-مخططات-آلة-الحالة-الثمانية)
+10. [Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)](#-10-software-engineering-artifacts--repository-structure-هيكل-المستودع-والمخرجات)
+11. [Course References & Section Drives (مصادر ودرايف سكاشن المادة)](#-11-course-references--section-drives-مصادر-ودرايف-سكاشن-المادة)
+12. [Project Team — Team #5 (أعضاء الفريق)](#-12-project-team--team-5-أعضاء-الفريق)
+13. [License (الترخيص)](#-13-license-الترخيص)
 
 ---
 
@@ -523,62 +526,974 @@ Every Use Case (`UC-01` through `UC-12`) is mapped to **7 complete, multi-swimla
 
 ---
 
-## 📐 7. Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)
+## 🏛️ 7. UML Class Diagrams — Domain, Subsystem & 18-Class Architecture (مخططات الفئات)
+
+### 7.1 Integrated System Architecture (`Class Model 14` — Complete 18-Class SafeHome Diagram)
+
+```mermaid
+classDiagram
+    class Role {
+        -String roleId
+        -String roleName
+        +getPermissions() List
+    }
+
+    class User {
+        -String userId
+        -String email
+        +authenticate() bool
+    }
+
+    class TemporaryAccess {
+        -String pinCode
+        -DateTime validTo
+        +validatePin() bool
+    }
+
+    class Home {
+        -String homeId
+        -String address
+        +getZones() List
+    }
+
+    class Zone {
+        -String zoneId
+        -String name
+        +getStatus() String
+    }
+
+    class Camera {
+        -String cameraId
+        -String streamUrl
+        +captureSnapshot() Image
+    }
+
+    class SecurityMode {
+        -String modeId
+        -ModeType modeName
+        +activate() void
+    }
+
+    class SecurityController {
+        -String controllerId
+        -ModeType currentMode
+        +setMode() void
+    }
+
+    class Sensor {
+        -String sensorId
+        -DeviceStatus status
+        +readValue() Decimal
+    }
+
+    class SensorReading {
+        -String readingId
+        -Decimal value
+        +validate() bool
+    }
+
+    class AuditLog {
+        -String logId
+        -bool immutable
+        +appendEvent() void
+    }
+
+    class SystemEvent {
+        -String eventId
+        -DateTime timestamp
+        +record() void
+    }
+
+    class ResponseController {
+        -String responseId
+        -String planStatus
+        +executePlan() void
+    }
+
+    class Actuator {
+        -String actuatorId
+        +execute() void
+    }
+
+    class NotificationService {
+        +dispatch() void
+    }
+
+    class HazardIncident {
+        -String incidentId
+        -Severity severity
+        +confirm() void
+    }
+
+    class HazardDetector {
+        -Decimal threshold
+        -Type hazardType
+        +evaluate() bool
+    }
+
+    Role "1" -- "0..*" User : assigned
+    User "1" -- "0..*" TemporaryAccess : issues
+    User "1" -- "1..*" Home : manages
+    Home "1" *-- "1..*" Zone : owns
+    Zone "1" o-- "0..1" Camera : camera
+    Zone "1..*" -- "1" SecurityController : armed by
+    SecurityMode "1" -- "1" SecurityController : selected
+    Zone "1" -- "1..*" Sensor : hosts
+    Sensor "1" -- "0..*" SensorReading : produces
+    SensorReading "0..*" -- "1" HazardDetector : evaluated by
+    HazardDetector "1" -- "0..*" HazardIncident : raises
+    HazardIncident "1" -- "1" ResponseController : triggered by HazardIncident
+    ResponseController "1" -- "1..*" Actuator : cmds
+    ResponseController ..> NotificationService : «use»
+    ResponseController "1" -- "0..*" SystemEvent : logs
+    AuditLog "1" *-- "0..*" SystemEvent : stores
+```
+
+### 7.2 Modular Domain & Subsystem Class Models (`Class Model 02` to `Class Model 12`)
+
+#### A. Core Domain Architecture & Generalization Trees (`Class Models 02, 03, 05 & 06`)
+
+```mermaid
+classDiagram
+    class User {
+        -String userId
+        -String fullName
+        -String email
+        -UserRole role
+        +authenticate() bool
+        +login() bool
+    }
+
+    class Homeowner {
+        -int adminLevel
+        +configureSystem() void
+    }
+
+    class FamilyMember {
+        -String accessLevel
+        +controlDevices() void
+    }
+
+    class GuestUser {
+        -DateTime validFrom
+        -DateTime validTo
+        +useTempPin() bool
+    }
+
+    class EmergencyResponder {
+        -String organization
+        +receiveDistress() void
+    }
+
+    class Home {
+        -String homeId
+        -String address
+        +addZone() void
+    }
+
+    class Zone {
+        -String zoneId
+        -String name
+        -String location
+        +getStatus() String
+    }
+
+    class Device {
+        -String deviceId
+        -DeviceStatus status
+        -DateTime lastSeen
+        +reportStatus() void
+    }
+
+    User <|-- Homeowner
+    User <|-- FamilyMember
+    User <|-- GuestUser
+    User <|-- EmergencyResponder
+
+    User "0..*" -- "1" Home : manages
+    Home "1" *-- "1..*" Zone : contains
+    Zone "1" o-- "0..*" Device : hosts
+```
+
+```mermaid
+classDiagram
+    class Sensor {
+        -String sensorId
+        -DeviceStatus status
+        +readValue() Decimal
+    }
+
+    class SmokeSensor {
+        -Decimal smokeLevel
+        +detect() bool
+    }
+
+    class HeatSensor {
+        -Decimal temperature
+        +detect() bool
+    }
+
+    class GasSensor {
+        -GasType gasType
+        +detect() bool
+    }
+
+    class WaterLeakSensor {
+        -bool leakDetected
+        +detect() bool
+    }
+
+    class MotionSensor {
+        -bool motionDetected
+        +detect() bool
+    }
+
+    class Actuator {
+        -String actuatorId
+        -ActuatorState state
+        +execute() void
+    }
+
+    class Alarm {
+        -int soundLevel
+        +activate() void
+    }
+
+    class GasValve {
+        -String valveState
+        +shutOff() void
+    }
+
+    class SprinklerSystem {
+        -Decimal waterFlow
+        +activate() void
+    }
+
+    class SmartLock {
+        -String lockState
+        +lock() void
+        +unlock() void
+    }
+
+    Sensor <|-- SmokeSensor
+    Sensor <|-- HeatSensor
+    Sensor <|-- GasSensor
+    Sensor <|-- WaterLeakSensor
+    Sensor <|-- MotionSensor
+
+    Actuator <|-- Alarm
+    Actuator <|-- GasValve
+    Actuator <|-- SprinklerSystem
+    Actuator <|-- SmartLock
+```
+
+#### B. RBAC Governance, Security Profiles & Zone Surveillance (`Class Models 04, 07 & 08`)
+
+```mermaid
+classDiagram
+    class User {
+        -String userId
+        -String passwordHash
+        -UserRole role
+        +authenticate() bool
+        +requestMode() void
+    }
+
+    class Role {
+        -String roleId
+        -String roleName
+        +getPermissions() List
+    }
+
+    class Permission {
+        -String permissionId
+        -String action
+        +isAllowed() bool
+    }
+
+    class TemporaryAccess {
+        -String pinCode
+        -DateTime validFrom
+        -DateTime validTo
+        +validatePin() bool
+    }
+
+    class SecurityMode {
+        -String modeId
+        -ModeType modeName
+        +activate() void
+    }
+
+    class SecurityController {
+        -ModeType currentMode
+        +setMode() void
+        +armZones() void
+    }
+
+    class Zone {
+        -String zoneId
+        -String zoneName
+        -bool armed
+        +getDevices() List
+        +arm() void
+        +disarm() void
+    }
+
+    class Camera {
+        -String cameraId
+        -String streamUrl
+        +captureSnapshot() Image
+        +startStream() Stream
+    }
+
+    User "0..*" -- "1" Role : assigned
+    Role "1" -- "1..*" Permission : grants
+    User "1" -- "0..*" TemporaryAccess : creates/validates
+    User "1..*" -- "1" SecurityController : requests
+    SecurityMode "1" -- "1" SecurityController : selected by
+    SecurityController "1" -- "1..*" Zone : controls
+    Zone "1" o-- "0..1" Camera : verifies zone
+```
+
+#### C. Telemetry Pipeline, Mitigation Dispatch, Multi-Channel Alerting & Diagnostics (`Class Models 09, 10, 11 & 12`)
+
+```mermaid
+classDiagram
+    class Sensor {
+        -String sensorId
+        -String zoneId
+        -bool online
+        -int batteryLevel
+        +readValue() Decimal
+        +reportHealth() void
+    }
+
+    class SensorReading {
+        -String readingId
+        -Decimal value
+        -DateTime recordedAt
+        +validate() bool
+    }
+
+    class HazardDetector {
+        -Decimal threshold
+        -HazardType hazardType
+        +evaluate() bool
+    }
+
+    class HazardIncident {
+        -String incidentId
+        -Severity severity
+        -String location
+        +confirm() void
+        +close() void
+    }
+
+    class ResponseController {
+        -String responseId
+        +executePlan() void
+    }
+
+    class EmergencyResponder {
+        -String responderId
+        -String organization
+        +receiveDistress() void
+    }
+
+    class Notification {
+        -String notificationId
+        -String message
+        -DateTime sentAt
+        +send() void
+    }
+
+    class NotificationService {
+        -String provider
+        +dispatch() void
+    }
+
+    class NotificationChannel {
+        -ChannelType channelType
+        +deliver() bool
+    }
+
+    class DiagnosticService {
+        -Duration interval
+        +pingSensors() void
+        +checkBattery() void
+    }
+
+    class SystemEvent {
+        -String eventId
+        -EventType eventType
+        -DateTime timestamp
+        +record() void
+    }
+
+    class AuditLog {
+        -String logId
+        -bool immutable
+        +appendEvent() void
+        +search() List
+    }
+
+    Sensor "1" -- "0..*" SensorReading : produces
+    SensorReading "0..*" -- "1" HazardDetector : evaluated by
+    HazardDetector "1" -- "0..*" HazardIncident : raises
+    HazardIncident "1" -- "1" ResponseController : triggers
+    ResponseController "1" -- "0..*" EmergencyResponder : dispatches alert
+    Notification "0..*" -- "1" NotificationService : handled by
+    NotificationService "1" -- "1..*" NotificationChannel : uses
+    DiagnosticService "1" -- "1..*" Sensor : checks health
+    SystemEvent "0..*" -- "1" AuditLog : stored in
+```
+
+### 7.3 UML 2.5 Relationship Notation Reference (`Class Model 13`)
+
+| # | UML 2.5 Relationship | Notation | SafeHome Example & Multiplicity | المعنى الهندسي بالعربية |
+| :-: | :--- | :---: | :--- | :--- |
+| **1** | **Association** | Solid line (`—`) | `Homeowner` **manages** `Home` (`1 : 1`) | علاقة ارتباط مباشر بين الفئات لإدارة النظام أو التفاعل معه. |
+| **2** | **Aggregation** | Hollow diamond (`◇—`) | `Zone` **has optional** `Camera` (`1 : 0..1`) | علاقة احتواء ضعيف حيث يمكن للكاميرا أو الجهاز الاستقلال عن المنطقة. |
+| **3** | **Composition** | Filled diamond (`◆—`) | `Home` **owns** `Zone` (`1 : 1..*`) | علاقة تركيب واحتواء قوي ترتبط فيها دورة حياة الغرف/المناطق بالمنزل. |
+| **4** | **Generalization** | Hollow triangle (`—▷`) | `SmokeSensor` **is-a (inherits)** `Sensor` | علاقة وراثة بين الفئة الأب والأصناف المتخصصة من المستخدمين والحساسات والمشغلات. |
+| **5** | **Dependency** | Dashed arrow (`--▶`) | `ResponseController` `«use»` `NotificationService` | علاقة اعتماد وظيفي لاستدعاء خدمة الإشعارات متعددة القنوات وقت الاستجابة. |
+
+---
+
+## ⏱️ 8. UML Sequence Diagrams Suite — 7 Interaction Workflows (مخططات التتابع السبعة)
+
+### 8.1 Visualized All 7 Sequence Diagrams (`Sequence Diagram 01` to `Sequence Diagram 07`)
+
+#### Sequence Diagram 01: Secure Login, 2FA & RBAC Verification (`UC-01`, `UC-02`, `UC-03`)
+
+```mermaid
+sequenceDiagram
+    actor U as Homeowner / Family Member
+    participant App as SafeHome App
+    participant Auth as Auth & RBAC Server
+    participant DB as Audit DB
+
+    loop attempts < 3
+        U->>App: openApp()
+        U->>App: submitCredentials(user, pass, 2FA)
+        activate App
+        App->>Auth: submitCredentials(user, pass, 2FA)
+        activate Auth
+        Auth->>Auth: validateHashedPassword()
+        Auth->>Auth: verify2FAToken()
+        alt valid credentials & 2FA
+            Auth->>DB: loadRBACProfile() & logSuccess()
+            activate DB
+            deactivate DB
+            Auth-->>App: verificationResult(RBACRole)
+            App-->>U: displayRoleDashboard()
+        else invalid credentials or expired 2FA
+            Auth->>DB: logFailedAttempt()
+            activate DB
+            deactivate DB
+            Auth-->>App: authenticationError
+            deactivate Auth
+            App-->>U: displayAuthError() -> retry / cancel
+        end
+        deactivate App
+    end
+```
+
+#### Sequence Diagram 02: Admin Sensor, Role & Contact Configuration (`UC-04`, `UC-12`)
+
+```mermaid
+sequenceDiagram
+    actor HO as Homeowner (Primary Admin)
+    participant Hub as Central IoT Hub (MQTT)
+    participant Svc as Sensors & Role Services
+    participant DB as Audit DB
+
+    HO->>Hub: openSystemSettings()
+    activate Hub
+    Hub->>Hub: verifyAdminRBACRole()
+    Hub-->>HO: authorizationResult
+    alt authorized
+        HO->>Hub: submitSystemConfiguration()
+        opt configuration changes submitted
+            Hub->>Svc: setThresholdsAndUserRoles()
+            activate Svc
+            Hub->>Svc: configureEmergencyContacts()
+            Svc-->>Hub: syncMQTTConfig(config: SystemConfig)
+            deactivate Svc
+            Hub->>DB: recordConfigAudit()
+            activate DB
+            deactivate DB
+        end
+    else denied
+        Hub-->>HO: accessDeniedError() (No Changes)
+    end
+    deactivate Hub
+```
+
+#### Sequence Diagram 03: Security Profile & Mode Management (`UC-05`, `UC-12`)
+
+```mermaid
+sequenceDiagram
+    actor U as Homeowner / Family Member
+    participant App as SafeHome App
+    participant Hub as Central IoT Hub
+    participant ZS as Zone Sensors
+    participant DB as Audit DB
+
+    U->>App: openSecurityModesPanel()
+    activate App
+    U->>App: selectSecurityProfile(mode)
+    App->>Hub: applySecurityMode(mode)
+    activate Hub
+    alt mode = Disarmed
+        Hub->>ZS: disarmPerimeterAndPIR()
+        activate ZS
+        deactivate ZS
+    else mode = Home / Away / Night
+        Hub->>ZS: applySelectedZoneState()
+        activate ZS
+        ZS-->>Hub: sensorStateUpdated
+        deactivate ZS
+    end
+    Hub->>DB: logModeChange(mode)
+    activate DB
+    deactivate DB
+    Hub-->>App: activeModeStatus
+    deactivate Hub
+    App-->>U: updateActiveStatusUI()
+    deactivate App
+```
+
+#### Sequence Diagram 04: Smart Door Control, Alarm Silence & Guest PIN (`UC-06`, `UC-07`, `UC-12`)
+
+```mermaid
+sequenceDiagram
+    actor RG as Resident / Guest
+    participant UI as SafeHome App / Keypad
+    participant AC as Access Controller
+    participant SL as Smart Lock / Siren
+    participant DB as Audit DB
+
+    alt resident app command
+        RG->>UI: lock / unlock / silenceAlarm()
+        activate UI
+        UI->>AC: sendEncryptedCmd(TLS 1.3)
+        activate AC
+        AC->>SL: executeLockOrSirenAction()
+        activate SL
+        SL-->>AC: updatedDeviceState
+        deactivate SL
+        deactivate UI
+    else guest PIN entry
+        RG->>UI: enterTemporaryPIN()
+        activate UI
+        UI->>AC: validatePINAndTimeWindow()
+        alt PIN valid & within window
+            AC->>SL: unlockAuthorizedEntryDoor()
+            activate SL
+            deactivate SL
+        else expired / invalid PIN
+            AC-->>RG: denyEntryAndAlertHomeowner()
+        end
+        deactivate UI
+    end
+    AC->>DB: recordAccessEvent()
+    activate DB
+    deactivate DB
+    deactivate AC
+```
+
+#### Sequence Diagram 05: Environmental Hazard Detection & Mitigation (`UC-08`, `UC-10`, `UC-12`)
+
+```mermaid
+sequenceDiagram
+    participant ES as Environmental Sensors (IoT)
+    participant Hub as Edge Central Hub
+    participant Act as Actuators
+    participant NS as Notification Service
+    participant ER as Emergency Responder
+
+    loop continuous monitoring
+        ES->>Hub: streamSensorData(telemetry)
+        activate Hub
+        Hub->>Hub: crossVerifyMultipleSensors()
+        alt normal readings
+            Hub-->>ES: updateSafeStatus()
+        else confirmed hazard
+            par concurrent mitigation & alerts (<500ms / <2s)
+                Hub->>Act: closeGasValveAndCutPower()
+                activate Act
+            and
+                Hub->>Act: activateSprinklersAndSirens()
+                deactivate Act
+            and
+                Hub->>NS: sendPushSMSAndEmail(<2s)
+                activate NS
+                deactivate NS
+            and
+                Hub->>ER: dispatchDistressSignal()
+                activate ER
+                deactivate ER
+            end
+            Hub->>Hub: writeIncidentAuditLog()
+        end
+        deactivate Hub
+    end
+```
+
+#### Sequence Diagram 06: Perimeter Intrusion & Live Video Verification (`UC-09`, `UC-10`, `UC-11`, `UC-12`)
+
+```mermaid
+sequenceDiagram
+    participant PIR as PIR / Door Sensors
+    participant Hub as Central IoT Hub
+    participant Cam as Zone Camera
+    participant Dash as Homeowner Dashboard
+    participant ER as Emergency Responder
+
+    loop perimeter monitoring while security mode is armed
+        PIR->>PIR: detectMotionOrDoorBreach()
+        PIR->>Hub: breachTelemetry(room, ts)
+        activate Hub
+        alt security mode = Armed
+            par capture snapshot || stream live video
+                Hub->>Cam: captureAutomatedSnapshot()
+                activate Cam
+            and
+                Hub->>Cam: startEncryptedLiveStream()
+                Cam-->>Dash: displayVideoAndSnapshot()
+                deactivate Cam
+                activate Dash
+            end
+            alt threat confirmed
+                Dash->>ER: dispatchSecurityResponder()
+                activate ER
+                deactivate ER
+            else false alarm
+                Dash->>Hub: silenceSirenAndLogEvent()
+            end
+            deactivate Dash
+        else security mode = Disarmed
+            Hub->>Hub: ignoreRoutineMotion()
+        end
+        deactivate Hub
+    end
+```
+
+#### Sequence Diagram 07: Automated Diagnostics & Sensor Health Check (`UC-12`)
+
+```mermaid
+sequenceDiagram
+    participant Hub as Central IoT Hub (Scheduler)
+    participant Sens as Connected IoT Sensors
+    participant HM as Health Monitor
+    participant Admin as Homeowner / System Admin
+    participant DB as Audit DB
+
+    loop scheduled diagnostic interval
+        Hub->>Sens: sendDiagnosticPing()
+        activate Sens
+        Sens-->>HM: heartbeatAndBatteryStatus
+        deactivate Sens
+        activate HM
+        HM->>HM: evaluateHealthTelemetry()
+        alt all sensors healthy
+            HM-->>Hub: updateGreenHealthStatus()
+        else sensor offline or low battery
+            HM->>Admin: notifyHomeownerAndAdmin()
+            activate Admin
+            deactivate Admin
+        end
+        HM->>DB: storeDiagnosticAuditLog()
+        activate DB
+        deactivate DB
+        deactivate HM
+    end
+```
+
+### 8.2 Complete 7-Sequence Diagram Reference Matrix (`Sequence 01` to `Sequence 07`)
+
+| # | Sequence Diagram Name | Covered UCs | Lifelines (Participants) | Combined Fragments Used | ملخص التفاعل بالعربية |
+| :-: | :--- | :---: | :--- | :--- | :--- |
+| **01** | **Secure Login, 2FA & RBAC Verification** | `UC-01`, `UC-02`, `UC-03` | `Homeowner / Family Member`, `SafeHome App`, `Auth & RBAC Server`, `Audit DB` | `loop [attempts < 3]`, `alt [valid / invalid]` | التحقق من كلمة المرور المشفرة و`2FA` ضمن $3$ محاولات وتسجيل النجاح أو الفشل. |
+| **02** | **Admin Sensor, Role & Contact Configuration** | `UC-04`, `UC-12` | `Homeowner (Primary Admin)`, `Central IoT Hub (MQTT)`, `Sensors & Role Services`, `Audit DB` | `alt [authorized / denied]`, `opt [changes submitted]` | التحقق من صلاحية الـ Admin أولاً ثم مزامنة `SystemConfig` عبر `MQTT` وتسجيل التعديلات. |
+| **03** | **Security Profile & Mode Management** | `UC-05`, `UC-12` | `Homeowner / Family Member`, `SafeHome App`, `Central IoT Hub`, `Zone Sensors`, `Audit DB` | `alt [Disarmed / Home-Away-Night]` | تطبيق قواعد الحساسات حسب نمط الحماية المختار وتحديث الواجهة وسجل التدقيق. |
+| **04** | **Smart Door Control, Alarm Silence & Guest PIN** | `UC-06`, `UC-07`, `UC-12` | `Resident / Guest`, `SafeHome App / Keypad`, `Access Controller`, `Smart Lock / Siren`, `Audit DB` | Nested `alt` (`resident app` vs `guest PIN` & time window) | تنفيذ أوامر السكان المشفرة بـ `TLS 1.3` أو التحقق من صلاحية رمز الضيف المؤقت. |
+| **05** | **Environmental Hazard Detection & Mitigation** | `UC-08`, `UC-10`, `UC-12` | `Environmental Sensors (IoT)`, `Edge Central Hub`, `Actuators`, `Notification Service`, `Emergency Responder` | `loop`, `alt`, `par` (4 parallel branches) | التنفيذ المتوازي لـ $4$ مسارات استجابة محلية (`<500ms`) وإشعارات واستغاثة (`<2s`). |
+| **06** | **Perimeter Intrusion & Live Video Verification** | `UC-09`, `UC-10`, `UC-11`, `UC-12` | `PIR / Door Sensors`, `Central IoT Hub`, `Zone Camera`, `Homeowner Dashboard`, `Emergency Responder` | `loop`, `alt`, `par [snapshot || live stream]` | التقاط الصور والبث المشفر بالتوازي للتحقق البصري من التسلل قبل استدعاء الطوارئ. |
+| **07** | **Automated Diagnostics & Sensor Health Check** | `UC-12` | `Central IoT Hub (Scheduler)`, `Connected IoT Sensors`, `Health Monitor`, `Homeowner / System Admin`, `Audit DB` | `loop [diagnostic interval]`, `alt [healthy / fault]` | فحص دوري لحالة الاتصال ونسبة البطارية وإخطار المسؤولين فور اكتشاف أي عطل. |
+
+---
+
+## 🔀 9. UML State Machine Diagrams Suite — 8 Object Lifecycles (مخططات آلة الحالة الثمانية)
+
+### 9.1 Visualized All 8 State Machine Diagrams (`SM-01` to `SM-08`)
+
+#### SM-01: User Authentication & RBAC Lifecycle (`Object: UserSession` — `UC-01`, `UC-02`, `UC-03`)
+
+```mermaid
+stateDiagram-v2
+    state "Logged Out" as LoggedOut
+    state "Authenticating" as Authenticating
+    state "Authenticated" as Authenticated
+    state "Auth Error" as AuthError
+    state auth_choice <<choice>>
+
+    LoggedOut : No active RBAC session, Awaiting login
+    Authenticating : entry / encryptPayload, verifyPassword & 2FA
+    Authenticated : RBAC Homeowner / Family / Guest, Role dashboard active
+    AuthError : entry / displayAuthError, logFailedAttempt
+
+    [*] --> LoggedOut
+    LoggedOut --> Authenticating : submitCreds [entered] / sendEncrypted
+    Authenticating --> auth_choice
+    auth_choice --> Authenticated : [pwValid && 2FAValid] / loadRBAC, logSuccess
+    auth_choice --> AuthError : [invalidOrExpired]
+    Authenticated --> LoggedOut : logout / endSession, logLogout
+    AuthError --> Authenticating : retryLogin
+    AuthError --> [*] : cancelLogin / abort
+```
+
+#### SM-02: Security Arming Profiles & Zone Rules (`Object: SecurityProfile` — `UC-05`, `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Disarmed" as Disarmed
+    state "Home Mode" as HomeMode
+    state "Away Mode" as AwayMode
+    state "Night Mode" as NightMode
+
+    Disarmed : Security monitoring OFF, Intrusion sensors inactive
+    HomeMode : Perimeter sensors ACTIVE, Indoor motion ignored
+    AwayMode : ALL perimeter & indoor sensors ACTIVE
+    NightMode : Night profile rules active, Entry & night zones armed
+
+    [*] --> Disarmed
+    Disarmed --> HomeMode : selectHome
+    Disarmed --> AwayMode : selectAway
+    Disarmed --> NightMode : selectNight
+    HomeMode --> AwayMode : selectAway
+    HomeMode --> NightMode : selectNight
+    HomeMode --> Disarmed : disarm
+    AwayMode --> HomeMode : selectHome
+    AwayMode --> NightMode : selectNight
+    AwayMode --> Disarmed : disarm
+    NightMode --> HomeMode : selectHome
+    NightMode --> AwayMode : selectAway
+    NightMode --> Disarmed : disarm
+```
+
+#### SM-03: Smart Door Lock & Guest PIN Validation (`Object: SmartDoorLock` — `UC-06`, `UC-07`, `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Closed / Locked" as ClosedLocked
+    state "Closed / Unlocked" as ClosedUnlocked
+    state "Open" as Open
+    state "Access Denied" as AccessDenied
+
+    ClosedLocked : Door shut & bolt locked, Ready for resident/guest PIN
+    ClosedUnlocked : Door shut, latch unlocked, Can open or lock
+    Open : Door open, Must close before locking
+    AccessDenied : entry / denyEntry, alertOwner, logUnauthorizedAttempt
+
+    [*] --> ClosedLocked
+    ClosedLocked --> ClosedUnlocked : unlock [validAuth || inWindow]
+    ClosedLocked --> AccessDenied : submitPIN [invalid]
+    ClosedUnlocked --> ClosedLocked : lock [doorClosed]
+    ClosedUnlocked --> Open : openDoor
+    Open --> ClosedUnlocked : closeDoor / logDoorClose
+    AccessDenied --> ClosedLocked : timeout
+```
+
+#### SM-04: Hazard Verification & Composite Mitigation (`Object: HazardIncident` — `UC-08` to `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Monitoring" as Monitoring
+    state "Verifying" as Verifying
+    state "Mitigating (Composite State)" as Mitigating {
+        state "Local Response (<500ms)" as LocalResponse
+        LocalResponse : Siren, gas valve, power, exits & sprinklers
+        --
+        state "Remote Alerts (<2s)" as RemoteAlerts
+        RemoteAlerts : Push, SMS, Email & Responder dispatch
+        --
+        state "Audit Logging" as AuditLogging
+        AuditLogging : Immutable timestamped incident record
+    }
+    state "Resolved" as Resolved
+
+    Monitoring : Smoke, Heat, Gas, Water & Perimeter active
+    Verifying : Multi-sensor cross-check (<1% false alarm) & snapshot
+    Resolved : Hazard cleared & reset
+
+    [*] --> Monitoring
+    Monitoring --> Verifying : anomalyDetected
+    Verifying --> Monitoring : [falseAlarm] / clearAlert
+    Verifying --> Mitigating : [confirmedHazard]
+    Mitigating --> Resolved : hazardCleared [safe && reset]
+    Resolved --> [*]
+```
+
+#### SM-05: IoT Sensor Health, Self-Ping & Recovery (`Object: SensorNode` — `UC-08`, `UC-09`, `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Healthy" as Healthy
+    state "Fault Detected" as FaultDetected
+    state "Restoring" as Restoring
+
+    Healthy : Sensor online & battery OK, Streaming telemetry
+    FaultDetected : entry / alertOwnerAndAdmin, logFaultEvent
+    Restoring : Reconnecting / replacing battery, Checking sensor status
+
+    [*] --> Healthy
+    Healthy --> Healthy : diagnosticPing [online && batteryOK]
+    Healthy --> FaultDetected : pingTimeout || lowBattery
+    FaultDetected --> Restoring : initiateRecovery
+    Restoring --> Healthy : diagnosticsPassed
+```
+
+#### SM-06: Temporary Guest PIN Time-Window Lifecycle (`Object: GuestTempPIN` — `UC-07`, `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Pending Activation" as PendingActivation
+    state "Active Window" as ActiveWindow
+    state "Expired" as Expired
+    state "Revoked" as Revoked
+
+    PendingActivation : PIN generated by resident, Awaiting scheduled window
+    ActiveWindow : Within valid time window, Authorized door enabled
+    Expired : entry / revokePIN, logExpiration
+    Revoked : Manual revocation by owner, Access disabled
+
+    [*] --> PendingActivation
+    PendingActivation --> ActiveWindow : windowStart [now >= start] / enablePIN
+    PendingActivation --> Revoked : revokePIN [isHomeowner] / archive
+    ActiveWindow --> ActiveWindow : pinUsed [inWindow] / unlockDoor
+    ActiveWindow --> Expired : windowEnd [now > end] / revokePIN
+    ActiveWindow --> Revoked : revokePIN [isHomeowner] / archive
+    Expired --> [*]
+    Revoked --> [*]
+```
+
+#### SM-07: Hardware Emergency Actuator Lifecycle (`Object: EmergencyActuator` — `UC-10`, `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Standby / Normal" as StandbyNormal
+    state "Engaged (<500ms)" as Engaged
+    state "Silenced / Resetting" as SilencedResetting
+
+    StandbyNormal : Valve open / siren off, Backup battery ready
+    Engaged : entry / closeGasValve, cutPower, soundSiren, unlockExits
+    SilencedResetting : Awaiting safe verification before actuator reset
+
+    [*] --> StandbyNormal
+    StandbyNormal --> Engaged : criticalHazard [confirmed] / actuate
+    Engaged --> SilencedResetting : silenceAlarm
+    SilencedResetting --> StandbyNormal : resetActuators [safe]
+```
+
+#### SM-08: Encrypted Zone Camera Streaming Lifecycle (`Object: ZoneCameraStream` — `UC-11`, `UC-12`)
+
+```mermaid
+stateDiagram-v2
+    state "Idle / Encrypted" as IdleEncrypted
+    state "Capturing & Streaming" as CapturingStreaming
+    state "Stream Error" as StreamError
+
+    IdleEncrypted : Camera powered & encrypted, No active live feed
+    CapturingStreaming : entry / captureSnapshot, startEncryptedStream
+    StreamError : entry / logStreamFault, notifyOwner
+
+    [*] --> IdleEncrypted
+    IdleEncrypted --> CapturingStreaming : alertOrViewRequest [authorized]
+    CapturingStreaming --> IdleEncrypted : stopStream / closeFeed
+    CapturingStreaming --> StreamError : connectionLost
+    StreamError --> CapturingStreaming : reconnect / retryStream
+    StreamError --> IdleEncrypted : resetCamera
+```
+
+### 9.2 Complete 8-Object State Machine Reference Matrix (`SM-01` to `SM-08`)
+
+| ID | Object Class | Clean State Lifecycle & Transitions (EN) | Covered UCs | ملخص دورة حياة الكائن بالعربية |
+| :-: | :--- | :--- | :---: | :--- |
+| **SM-01** | `UserSession` | `Logged Out` ➔ `Authenticating` ➔ Choice ➔ `Authenticated` / `Auth Error` | `UC-01`..`UC-03` | دورة حياة جلسة المستخدم والتحقق من المصادقة الثنائية ومعالجة أخطاء الدخول. |
+| **SM-02** | `SecurityProfile` | `Disarmed`, `Home Mode`, `Away Mode`, `Night Mode` | `UC-05`, `UC-12` | الانتقال بين أنماط الأمان الأربعة وتطبيق قواعد حساسات المحيط والحركة. |
+| **SM-03** | `SmartDoorLock` | `Closed / Locked`, `Closed / Unlocked`, `Open`, `Access Denied` | `UC-06`, `UC-07`, `UC-12` | حالات القفل الذكي من الغلق والفتح والتحقق من رمز الضيف أو رفض الدخول. |
+| **SM-04** | `HazardIncident` | `Monitoring` ➔ `Verifying` ➔ `Mitigating (Composite)` ➔ `Resolved` ➔ `Final` | `UC-08`..`UC-12` | دورة حياة حادث الخطر شاملة الحالة المركبة المتوازية للاستجابة والتنبيه والتسجيل. |
+| **SM-05** | `SensorNode` | `Healthy` (self-ping) ➔ `Fault Detected` ➔ `Restoring` ➔ `Healthy` | `UC-08`, `UC-09`, `UC-12` | مراقبة صحة الحساسات والبطارية واكتشاف الأعطال واستعادة الاتصال. |
+| **SM-06** | `GuestTempPIN` | `Pending Activation` ➔ `Active Window` (self-loop) ➔ `Expired` / `Revoked` | `UC-07`, `UC-12` | دورة حياة رمز الضيف المؤقت المرتبط بنافذة زمنية محددة أو الإلغاء اليدوي. |
+| **SM-07** | `EmergencyActuator` | `Standby / Normal` ➔ `Engaged (<500ms)` ➔ `Silenced / Resetting` | `UC-10`, `UC-12` | حالات مشغلات الطوارئ (محبس الغاز، الكهرباء، السرينة، المخارج) وإعادة الضبط. |
+| **SM-08** | `ZoneCameraStream` | `Idle / Encrypted` ➔ `Capturing & Streaming` ➔ `Stream Error` | `UC-11`, `UC-12` | حالات البث المباشر المشفر للكاميرات والتقاط الصور ومعالجة انقطاع البث. |
+
+---
+
+## 📐 10. Software Engineering Artifacts & Repository Structure (هيكل المستودع والمخرجات)
 
 This repository is organized to reflect the **SDLC stages** and **BFCAI Software Engineering Lab Sections**:
 
 ```text
 ├── Presentation/
-│   └── Safety-Home-System-Presentation.pdf     # Complete 19-slide SE Presentation (Scope, FR/NFR, UCs & 7 Activities)
+│   └── First-Safety-Home-System-Presentation.pdf  # Complete 48-slide SE Presentation (SRS, UC, Activity, Class, Sequence & State Machines)
 ├── 01-Requirements/
-│   ├── SRS_Document.pdf                        # Problem Statement, Objectives, RBAC, 10 FRs & 7 Quantifiable NFRs
-│   └── Risk_Analysis.md                        # Safety-critical hazard & mitigation matrix
+│   ├── SRS_Document.pdf                           # Problem Statement, Objectives, RBAC, 10 FRs & 7 Quantifiable NFRs
+│   └── Risk_Analysis.md                           # Safety-critical hazard & mitigation matrix
 ├── 02-System-Design-UML/
 │   ├── Use-Case/
-│   │   ├── SafeHome_Use_Case_Diagram.png       # 5 Actors, 12 UCs, Association, «include», «extend», Generalization
-│   │   └── Use_Case_Scenarios_UC01_to_UC12.md  # Full tabular specifications for UC-01 to UC-12
+│   │   ├── SafeHome_Use_Case_Diagram.png          # 5 Actors, 12 UCs, Association, «include», «extend», Generalization
+│   │   └── Use_Case_Scenarios_UC01_to_UC12.md     # Full tabular specifications for UC-01 to UC-12
 │   ├── Activity-Diagrams/
-│   │   ├── Activity_1_Login_2FA_RBAC.png       # UC-01, UC-02, UC-03
-│   │   ├── Activity_2_Admin_Config.png         # UC-04, UC-12
-│   │   ├── Activity_3_Security_Modes.png       # UC-05, UC-12
-│   │   ├── Activity_4_Smart_Locks_GuestPIN.png # UC-06, UC-07, UC-12
-│   │   ├── Activity_5_Env_Hazard_Mitigation.png# UC-08, UC-10, UC-12 (4-Way FORK/JOIN)
-│   │   ├── Activity_6_Intrusion_Live_Video.png # UC-09, UC-10, UC-11, UC-12 (2-Way FORK/JOIN)
-│   │   └── Activity_7_Diagnostics_Health.png   # UC-12 (HealthTelemetry)
-│   └── Sequence-Diagrams/                      # Upcoming
+│   │   ├── Activity_1_Login_2FA_RBAC.png          # UC-01, UC-02, UC-03
+│   │   ├── Activity_2_Admin_Config.png            # UC-04, UC-12
+│   │   ├── Activity_3_Security_Modes.png          # UC-05, UC-12
+│   │   ├── Activity_4_Smart_Locks_GuestPIN.png    # UC-06, UC-07, UC-12
+│   │   ├── Activity_5_Env_Hazard_Mitigation.png   # UC-08, UC-10, UC-12 (4-Way FORK/JOIN)
+│   │   ├── Activity_6_Intrusion_Live_Video.png    # UC-09, UC-10, UC-11, UC-12 (2-Way FORK/JOIN)
+│   │   └── Activity_7_Diagnostics_Health.png      # UC-12 (HealthTelemetry)
+│   ├── Class-Diagrams/
+│   │   ├── Class_Models_02_to_13_Subsystems.png   # Core Domain, Inheritance, RBAC, Sensors, Actuators, Surveillance & Telemetry
+│   │   └── Class_Model_14_Integrated_18_Classes.png # Complete 18-Class Integrated System Architecture
+│   ├── Sequence-Diagrams/
+│   │   └── Sequence_01_to_07_Interactions.png     # 7 UML Sequence Diagrams covering UC-01 to UC-12 (loop, alt, opt, par)
+│   └── State-Machine-Diagrams/
+│       └── SM_01_to_08_Object_Lifecycles.png      # 8 UML Object State Machine Diagrams (including SM-04 Composite State)
 ├── 03-UI-and-Prototypes/
-│   └── Landing_Page_&_Dashboard_Previews/      # Web & Mobile UI (EN/AR RTL) previews
+│   └── Landing_Page_&_Dashboard_Previews/         # Web & Mobile UI (EN/AR RTL) previews
 ├── 04-Testing-and-QA/
-│   └── Test_Cases_Report.md                    # Input -> Run -> Observe -> Compare -> Fix
-├── LICENSE                                     # MIT Open-Source License
+│   └── Test_Cases_Report.md                       # Input -> Run -> Observe -> Compare -> Fix
+├── LICENSE                                        # MIT Open-Source License
 └── README.md
 ```
 
 | Deliverable / Folder (المخرج) | Engineering Contents (EN) | محتويات المخرج بالعربية |
 | :--- | :--- | :--- |
-| 📊 `Safety-Home-System-Presentation.pdf` | Official 19-page presentation detailing Overview, Problem Statement, Objectives, RBAC Roles, 10 FRs, 7 NFRs, System Use Case Diagram, 12 Scenarios, and 7 Activity Diagrams. | العرض التقديمي الرسمي (19 صفحة) شامل النظرة العامة، المشكلة، الأهداف، أدوار RBAC، المتطلبات، مخطط وجداول Use Case الـ 12، ومخططات الأنشطة السبعة. |
+| 📊 `First-Safety-Home-System-Presentation.pdf` | Official 48-slide presentation detailing Overview, Problem Statement, Objectives, RBAC Roles, 10 FRs, 7 NFRs, Use Case Diagram & 12 Scenarios, 7 Activity Diagrams, 13 Class Models, 7 Sequence Diagrams, and 8 State Machine Diagrams. | العرض التقديمي الرسمي (48 شريحة) شامل النظرة العامة، المشكلة، الأهداف، أدوار RBAC، المتطلبات، مخطط وجداول Use Case الـ 12، ومخططات الأنشطة والفئات والتتابع وآلة الحالة. |
 | 📁 `01-Requirements/` | Formal SRS specifications (10 FRs & 7 quantifiable NFRs) and safety-critical Risk Analysis matrix. | وثيقة المتطلبات الرسمية (`SRS`) شاملة الـ 10 متطلبات وظيفية والـ 7 غير وظيفية القابلة للقياس وتحليل المخاطر. |
-| 📁 `02-System-Design-UML/` | Visualized & verified UML 2.5 Use Case Diagram (`UC-01`–`UC-12`), 7 Swimlane Activity Diagrams (`Activity 1`–`Activity 7`), plus upcoming Sequence Diagrams. | مخطط وجداول حالات الاستخدام الـ 12، وسبعة مخططات أنشطة كاملة (`Activity 1`–`7`)، بالإضافة لمجلد `Sequence` القادم. |
+| 📁 `02-System-Design-UML/` | Complete UML 2.5 suite: Use Case (`UC-01`–`UC-12`), 7 Activity Diagrams (`Activity 1`–`7`), 13 Class Models (`Class Model 02`–`14`), 7 Sequence Diagrams (`Sequence 01`–`07`), and 8 State Machine Diagrams (`SM-01`–`SM-08`). | حزمة مخططات `UML 2.5` الكاملة: حالات الاستخدام، الأنشطة، الفئات، التتابع، ومخططات آلة الحالة. |
 | 📁 `04-Testing-and-QA/` | Verification and test cases following the 5-step testing lifecycle ($\text{Input} \rightarrow \text{Run} \rightarrow \text{Observe} \rightarrow \text{Compare} \rightarrow \text{Fix}$). | تقرير حالات الاختبار والتحقق من الأداء والأمان وفق دورة الاختبار الخمسية. |
 | 🎥 **[Project Demo Walkthrough (Google Drive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)** | Recorded video demonstration walking through the system architecture, SRS, and UML documentation. | فيديو ديمو مسجل لشرح معمارية النظام ووثيقة المتطلبات ومخططات `UML` الخاصة بالمشروع. |
 | 📜 **[`LICENSE`](LICENSE)** | MIT Open-Source License governing reuse and attribution of the documentation and architecture artifacts. | رخصة المصدر المفتوح (`MIT License`) المنظمة لإعادة الاستخدام وحقوق الملكية الفكرية للفريق. |
 
 ---
 
-## 📚 8. Course References & Section Drives (مصادر ودرايف سكاشن المادة)
+## 📚 11. Course References & Section Drives (مصادر ودرايف سكاشن المادة)
 
 All software engineering methodologies, SRS structures, and UML 2.5 diagrams in this project follow the official course lectures and lab sections taught at **BFCAI**:
 
 | Reference / Resource (المصدر) | Link (الرابط) | Content Summary (EN) | ملخص المحتوى بالعربية |
 | :--- | :--- | :--- | :--- |
-| 📂 **Eng. Sohila Amr — Sections Drive** | [Google Drive — Eng. Sohila Amr](https://drive.google.com/drive/folders/1Cc5uqR_4g4JoxBAv0JILOPmbJsHCVlBW) | Covers Session 1 Intro to SE & SDLC, Section 2 UML Use Case Diagrams & Scenario Tables, Section 3 Activity Diagrams, Section 4 Class Diagrams, and Section 5 Sequence Diagrams. | يحتوي على شرح السكاشن من الأول للخامس: مقدمة هندسة البرمجيات ودورة حياة النظام، مخطط وجداول `Use Case`، ومخططات `Activity` و`Class` و`Sequence`. |
+| 📂 **Eng. Sohila Amr — Sections Drive** | [Google Drive — Eng. Sohila Amr](https://drive.google.com/drive/folders/1Cc5uqR_4g4JoxBAv0JILOPmbJsHCVlBW) | Covers Session 1 Intro to SE & SDLC, Section 2 UML Use Case Diagrams & Scenario Tables, Section 3 Activity Diagrams, Section 4 Class Diagrams, Section 5 Sequence Diagrams, and State Machine Diagrams. | يحتوي على شرح السكاشن: مقدمة هندسة البرمجيات ودورة حياة النظام، مخطط وجداول `Use Case`، ومخططات `Activity` و`Class` و`Sequence` و`State Machine`. |
 | 📂 **Eng. Roaa Ayman — Sections Drive** | [Google Drive — Eng. Roaa Ayman](https://drive.google.com/drive/folders/1G5Roq_Mc2sT9voUAzNUp9cH9soFu9CqV) | Covers Section 3 Activity Diagram, Section 4 Class Diagram, Section 5 Sequence Diagram, and Approved Modeling Tools. | يحتوي على ملفات شرح وتطبيقات السكشن الثالث والرابع والخامس وأدوات النمذجة الهندسية المعتمدة. |
 | 🛠️ **Draw.io (diagrams.net)** | [Open Draw.io Online](https://app.diagrams.net/) | Free web-based UML 2.5 diagramming tool used for building system models. | أداة الرسم الهندسي المجانية عبر المتصفح لبناء مخططات `UML` الخاصة بالمشروع. |
 | 🛠️ **Wondershare EdrawMax UML** | [EdrawMax UML Tool](https://edraw.wondershare.com/edraw-uml.html) | Desktop & online professional UML modeling software recommended in lab sections. | برنامج تصميم مخططات `UML` الاحترافي الموصى به في سكاشن المادة. |
 
 ---
 
-## 👥 9. Project Team — Team #5 (أعضاء الفريق)
+## 👥 12. Project Team — Team #5 (أعضاء الفريق)
 
 **Faculty of Computers and Artificial Intelligence — Benha University (BFCAI)**  
 *Third Year • Artificial Intelligence Department (الفرقة الثالثة — قسم الذكاء الاصطناعي)*
@@ -595,7 +1510,7 @@ All software engineering methodologies, SRS structures, and UML 2.5 diagrams in 
 
 ---
 
-## 📜 10. License (الترخيص)
+## 📜 13. License (الترخيص)
 
 | License | English Summary | الملخص بالعربية |
 | :---: | :--- | :--- |
