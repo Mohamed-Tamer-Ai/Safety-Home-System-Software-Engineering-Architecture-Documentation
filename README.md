@@ -12,7 +12,7 @@
 [![Security](https://img.shields.io/badge/Security-RBAC%20%7C%202FA%20%7C%20TLS%201.3%20%26%20AES--256-00C7B7)](#)
 [![UML](https://img.shields.io/badge/UML%202.5-Use%20Case%20%7C%207%20Activity%20%7C%2013%20Class%20%7C%207%20Sequence%20%7C%208%20State%20Diagrams-purple)](#)
 [![Performance](https://img.shields.io/badge/Latency-Local%20%3C500ms%20%7C%20Cloud%20%3C2s-brightgreen)](#)
-[![Demo Video](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
+[![Project Demo Videos](https://img.shields.io/badge/Demo%20Video-Google%20Drive-red?logo=googledrive)](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 [![Course](https://img.shields.io/badge/Course-Software%20Engineering%20(BFCAI)-orange)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
