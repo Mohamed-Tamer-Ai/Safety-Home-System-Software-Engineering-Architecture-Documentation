@@ -30,7 +30,7 @@
 
 🔗 **Quick Project Links (روابط المشروع السريعة):**
 - 💻 **Documentation Repository (مستودع التوثيق الهندسي):** [Safety-Home-System-Software-Engineering-Architecture-Documentation](https://github.com/Mohamed-Tamer-Ai/Safety-Home-System-Software-Engineering-Architecture-Documentation)
-- 🎥 **Project Documentation Demo Video (فيديو شرح وتوثيق المشروع):** [Watch Demo Walkthrough on Google Drive](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
+- 🎥 **Project Documentation Demo Videos (فيديوهات شرح وتوثيق المشروع):** [Watch Project Demo Videos Walkthrough on Google Drive](https://drive.google.com/drive/folders/1nKRErAWIuAQnNqOH6BSLMFKVWASHBSAZ)
 - 🌐 **Live Product Landing Page (صفحة الويب التعريفية):** [Safety Home Web Portal](https://github.com/mooaz-ebrahiem/safety_home)
 - 📸 **Official Instagram Page (صفحة إنستجرام الرسمية):** [@safety.home.eg](https://www.instagram.com/safety.home.eg/)
 
